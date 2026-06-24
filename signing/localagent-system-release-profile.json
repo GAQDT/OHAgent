@@ -1,0 +1,29 @@
+﻿{
+    "version-name":  "2.0.0",
+    "version-code":  2,
+    "app-distribution-type":  "os_integration",
+    "uuid":  "b2337ff0-4ff6-4e5a-a1d7-111111111111",
+    "validity":  {
+                     "not-before":  1704067200,
+                     "not-after":  2524608000
+                 },
+    "type":  "release",
+    "bundle-info":  {
+                        "developer-id":  "OpenHarmony",
+                        "distribution-certificate":  "-----BEGIN CERTIFICATE-----\nMIICSTCCAc+gAwIBAgIFANZQRRowCgYIKoZIzj0EAwIwYzELMAkGA1UEBhMCQ04x\nFDASBgNVBAoMC09wZW5IYXJtb255MRkwFwYDVQQLDBBPcGVuSGFybW9ueSBUZWFt\nMSMwIQYDVQQDDBpPcGVuSGFybW9ueSBBcHBsaWNhdGlvbiBDQTAeFw0yNjA2MTYx\nMTE1NDZaFw0zNjA2MTMxMTE1NDZaMGgxCzAJBgNVBAYTAkNOMRQwEgYDVQQKDAtP\ncGVuSGFybW9ueTEZMBcGA1UECwwQT3Blbkhhcm1vbnkgVGVhbTEoMCYGA1UEAwwf\nT3Blbkhhcm1vbnkgQXBwbGljYXRpb24gUmVsZWFzZTBZMBMGByqGSM49AgEGCCqG\nSM49AwEHA0IABNtg4JBClbl92Rgc3jm/RfcAdrHXaM8F0QOiwVEhnV5ebE5jNIYn\nAx+weFRT3QTyUjRNdhmc2aAzWyi+5t5CoBOjazBpMB0GA1UdDgQWBBT7ca7oZXEQ\nULCXcHGai7vaDVFYGjAJBgNVHRMEAjAAMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUE\nDDAKBggrBgEFBQcDAzAYBgwrBgEEAY9bAoJ4AQMECDAGAgEBCgEAMAoGCCqGSM49\nBAMCA2gAMGUCMQCqlmgSvZ71bwcvbGki3/Dqm9SqAJ4yBLfExporEJnCwvXbqLNr\nDdK0XDlsBCjMmNACMAF55Kq9aDZqhxqcNwror4X+R5Ou6C6lZet7aqpRY0o90qLV\nTBGGyALdVRDY6HcF7A==\n-----END CERTIFICATE-----\n",
+                        "bundle-name":  "edu.csdi.localagent",
+                        "apl":  "system_core",
+                        "app-feature":  "hos_system_app"
+                    },
+    "acls":  {
+                 "allowed-acls":  [
+                                      "ohos.permission.CAPTURE_SCREEN"
+                                  ]
+             },
+    "permissions":  {
+                        "restricted-permissions":  [
+
+                                                   ]
+                    },
+    "issuer":  "pki_internal"
+}

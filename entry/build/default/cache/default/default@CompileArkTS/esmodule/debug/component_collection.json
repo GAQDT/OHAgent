@@ -1,0 +1,26 @@
+{
+  "entry\\src\\main\\ets\\entryability\\EntryAbility.ets": [
+    "If"
+  ],
+  "entry\\src\\main\\ets\\pages\\Index.ets": [
+    "Column",
+    "Row",
+    "Text",
+    "Blank",
+    "Button",
+    "TextArea",
+    "TextInput",
+    "List",
+    "ForEach",
+    "ListItem",
+    "Toggle",
+    "Checkbox",
+    "If"
+  ],
+  "entry\\src\\main\\ets\\common\\Base64.ets": [
+    "If"
+  ],
+  "entry\\src\\main\\ets\\common\\WsAgentClient.ets": [
+    "If"
+  ]
+}

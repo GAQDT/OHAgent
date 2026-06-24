@@ -1,0 +1,1003 @@
+Ôr@Ÿªassertions¤code´customTransformCache¬dependencies¢id¤meta±moduleSideEffects¬originalCode±originalSourcemap«resolvedIds®sourcemapChainµsyntheticNamedExportsµtransformDependencies®transformFiles¨cacheAstÔrAÚVÀif (!("finalizeConstruction" in ViewPU.prototype)) {
+    Reflect.set(ViewPU.prototype, "finalizeConstruction", () => { });
+}
+import { ActionExecutor } from '../common/ActionExecutor';
+import { ObservationProvider } from '../common/ObservationProvider';
+import { WsAgentClient } from '../common/WsAgentClient';
+class Index extends ViewPU {
+    constructor(parent, params, __localStorage, elmtId = -1, paramsLambda = undefined, extraInfo) {
+        super(parent, __localStorage, elmtId, extraInfo);
+        if (typeof paramsLambda === "function") {
+            this.paramsGenerator_ = paramsLambda;
+        }
+        this.__serverUrl = new ObservedPropertySimplePU('ws://lash-syrup-humming.ngrok-free.dev', this, "serverUrl");
+        this.__deviceId = new ObservedPropertySimplePU('openharmony-board-01', this, "deviceId");
+        this.__statusText = new ObservedPropertySimplePU('Idle', this, "statusText");
+        this.__autoLoop = new ObservedPropertySimplePU(true, this, "autoLoop");
+        this.__pageMode = new ObservedPropertySimplePU('agent', this, "pageMode");
+        this.__taskText = new ObservedPropertySimplePU('æ‰“å¼€è®¾ç½®ï¼ŒæŸ¥è¯¢å½“å‰æ¿å­çš„å­˜å‚¨ç©ºé—´ä½¿ç”¨æƒ…å†µï¼Œç„¶åå‘Šè¯‰æˆ‘ã€‚', this, "taskText");
+        this.__maxStepsText = new ObservedPropertySimplePU('20', this, "maxStepsText");
+        this.__outputText = new ObservedPropertySimplePU('Connect to the PC controller, then submit a task.', this, "outputText");
+        this.__logs = new ObservedPropertyObjectPU(['Local Agent started'], this, "logs");
+        this.client = new WsAgentClient((message) => {
+            this.handleServerMessage(message);
+        }, (message) => {
+            this.appendLog(message);
+        });
+        this.executor = undefined;
+        this.observer = new ObservationProvider();
+        this.setInitiallyProvidedValue(params);
+        this.finalizeConstruction();
+    }
+    setInitiallyProvidedValue(params) {
+        if (params.serverUrl !== undefined) {
+            this.serverUrl = params.serverUrl;
+        }
+        if (params.deviceId !== undefined) {
+            this.deviceId = params.deviceId;
+        }
+        if (params.statusText !== undefined) {
+            this.statusText = params.statusText;
+        }
+        if (params.autoLoop !== undefined) {
+            this.autoLoop = params.autoLoop;
+        }
+        if (params.pageMode !== undefined) {
+            this.pageMode = params.pageMode;
+        }
+        if (params.taskText !== undefined) {
+            this.taskText = params.taskText;
+        }
+        if (params.maxStepsText !== undefined) {
+            this.maxStepsText = params.maxStepsText;
+        }
+        if (params.outputText !== undefined) {
+            this.outputText = params.outputText;
+        }
+        if (params.logs !== undefined) {
+            this.logs = params.logs;
+        }
+        if (params.client !== undefined) {
+            this.client = params.client;
+        }
+        if (params.executor !== undefined) {
+            this.executor = params.executor;
+        }
+        if (params.observer !== undefined) {
+            this.observer = params.observer;
+        }
+    }
+    updateStateVars(params) {
+    }
+    purgeVariableDependenciesOnElmtId(rmElmtId) {
+        this.__serverUrl.purgeDependencyOnElmtId(rmElmtId);
+        this.__deviceId.purgeDependencyOnElmtId(rmElmtId);
+        this.__statusText.purgeDependencyOnElmtId(rmElmtId);
+        this.__autoLoop.purgeDependencyOnElmtId(rmElmtId);
+        this.__pageMode.purgeDependencyOnElmtId(rmElmtId);
+        this.__taskText.purgeDependencyOnElmtId(rmElmtId);
+        this.__maxStepsText.purgeDependencyOnElmtId(rmElmtId);
+        this.__outputText.purgeDependencyOnElmtId(rmElmtId);
+        this.__logs.purgeDependencyOnElmtId(rmElmtId);
+    }
+    aboutToBeDeleted() {
+        this.__serverUrl.aboutToBeDeleted();
+        this.__deviceId.aboutToBeDeleted();
+        this.__statusText.aboutToBeDeleted();
+        this.__autoLoop.aboutToBeDeleted();
+        this.__pageMode.aboutToBeDeleted();
+        this.__taskText.aboutToBeDeleted();
+        this.__maxStepsText.aboutToBeDeleted();
+        this.__outputText.aboutToBeDeleted();
+        this.__logs.aboutToBeDeleted();
+        SubscriberManager.Get().delete(this.id__());
+        this.aboutToBeDeletedInternal();
+    }
+    get serverUrl() {
+        return this.__serverUrl.get();
+    }
+    set serverUrl(newValue) {
+        this.__serverUrl.set(newValue);
+    }
+    get deviceId() {
+        return this.__deviceId.get();
+    }
+    set deviceId(newValue) {
+        this.__deviceId.set(newValue);
+    }
+    get statusText() {
+        return this.__statusText.get();
+    }
+    set statusText(newValue) {
+        this.__statusText.set(newValue);
+    }
+    get autoLoop() {
+        return this.__autoLoop.get();
+    }
+    set autoLoop(newValue) {
+        this.__autoLoop.set(newValue);
+    }
+    get pageMode() {
+        return this.__pageMode.get();
+    }
+    set pageMode(newValue) {
+        this.__pageMode.set(newValue);
+    }
+    get taskText() {
+        return this.__taskText.get();
+    }
+    set taskText(newValue) {
+        this.__taskText.set(newValue);
+    }
+    get maxStepsText() {
+        return this.__maxStepsText.get();
+    }
+    set maxStepsText(newValue) {
+        this.__maxStepsText.set(newValue);
+    }
+    get outputText() {
+        return this.__outputText.get();
+    }
+    set outputText(newValue) {
+        this.__outputText.set(newValue);
+    }
+    get logs() {
+        return this.__logs.get();
+    }
+    set logs(newValue) {
+        this.__logs.set(newValue);
+    }
+    aboutToAppear() {
+        this.executor = new ActionExecutor(getContext(this));
+        setTimeout(() => {
+            if (!this.client.isConnected()) {
+                this.connect();
+            }
+        }, 600);
+    }
+    initialRender() {
+        this.observeComponentCreation2((elmtId, isInitialRender) => {
+            Column.create({ space: 12 });
+            Column.width('100%');
+            Column.height('100%');
+            Column.padding(16);
+            Column.backgroundColor('#FFFFFF');
+        }, Column);
+        this.observeComponentCreation2((elmtId, isInitialRender) => {
+            Row.create();
+            Row.width('100%');
+        }, Row);
+        this.observeComponentCreation2((elmtId, isInitialRender) => {
+            Text.create('Local Agent');
+            Text.fontSize(26);
+            Text.fontWeight(FontWeight.Bold);
+        }, Text);
+        Text.pop();
+        this.observeComponentCreation2((elmtId, isInitialRender) => {
+            Blank.create();
+        }, Blank);
+        Blank.pop();
+        this.observeComponentCreation2((elmtId, isInitialRender) => {
+            Button.createWithLabel(this.pageMode === 'agent' ? 'Settings' : 'Agent');
+            Button.height(34);
+            Button.onClick(() => {
+                this.pageMode = this.pageMode === 'agent' ? 'settings' : 'agent';
+            });
+        }, Button);
+        Button.pop();
+        this.observeComponentCreation2((elmtId, isInitialRender) => {
+            Text.create(this.statusText);
+            Text.fontSize(13);
+            Text.fontColor(this.statusText === 'Connected' ? '#0A6F3C' : '#8A4B00');
+            Text.margin({ left: 8 });
+        }, Text);
+        Text.pop();
+        Row.pop();
+        this.observeComponentCreation2((elmtId, isInitialRender) => {
+            If.create();
+            if (this.pageMode === 'agent') {
+                this.ifElseBranchUpdateFunction(0, () => {
+                    this.AgentPage.bind(this)();
+                });
+            }
+            else {
+                this.ifElseBranchUpdateFunction(1, () => {
+                    this.ConnectionPage.bind(this)();
+                });
+            }
+        }, If);
+        If.pop();
+        Column.pop();
+    }
+    AgentPage(parent = null) {
+        this.observeComponentCreation2((elmtId, isInitialRender) => {
+            Column.create({ space: 12 });
+            Column.width('100%');
+            Column.layoutWeight(1);
+        }, Column);
+        this.observeComponentCreation2((elmtId, isInitialRender) => {
+            TextArea.create({ text: this.taskText, placeholder: 'Enter a task for the GUI agent' });
+            TextArea.height(96);
+            TextArea.onChange((value) => {
+                this.taskText = value;
+            });
+        }, TextArea);
+        this.observeComponentCreation2((elmtId, isInitialRender) => {
+            Row.create({ space: 8 });
+            Row.width('100%');
+        }, Row);
+        this.observeComponentCreation2((elmtId, isInitialRender) => {
+            TextInput.create({ text: this.maxStepsText, placeholder: 'Max steps' });
+            TextInput.layoutWeight(1);
+            TextInput.height(42);
+            TextInput.onChange((value) => {
+                this.maxStepsText = value;
+            });
+        }, TextInput);
+        this.observeComponentCreation2((elmtId, isInitialRender) => {
+            Button.createWithLabel('Submit');
+            Button.height(42);
+            Button.onClick(() => {
+                this.submitTask();
+            });
+        }, Button);
+        Button.pop();
+        Row.pop();
+        this.observeComponentCreation2((elmtId, isInitialRender) => {
+            Text.create('Agent Output');
+            Text.fontSize(15);
+            Text.fontWeight(FontWeight.Medium);
+            Text.width('100%');
+        }, Text);
+        Text.pop();
+        this.observeComponentCreation2((elmtId, isInitialRender) => {
+            Text.create(this.outputText);
+            Text.fontSize(14);
+            Text.fontColor('#1F2937');
+            Text.padding(12);
+            Text.width('100%');
+            Text.constraintSize({ minHeight: 110 });
+            Text.backgroundColor('#EEF4FF');
+            Text.borderRadius(8);
+        }, Text);
+        Text.pop();
+        this.observeComponentCreation2((elmtId, isInitialRender) => {
+            Text.create('Execution Log');
+            Text.fontSize(15);
+            Text.fontWeight(FontWeight.Medium);
+            Text.width('100%');
+        }, Text);
+        Text.pop();
+        this.observeComponentCreation2((elmtId, isInitialRender) => {
+            List.create();
+            List.layoutWeight(1);
+            List.width('100%');
+            List.backgroundColor('#F2F4F7');
+            List.borderRadius(8);
+        }, List);
+        this.observeComponentCreation2((elmtId, isInitialRender) => {
+            ForEach.create();
+            const forEachItemGenFunction = (_item, index) => {
+                const item = _item;
+                {
+                    const itemCreation = (elmtId, isInitialRender) => {
+                        ViewStackProcessor.StartGetAccessRecordingFor(elmtId);
+                        itemCreation2(elmtId, isInitialRender);
+                        if (!isInitialRender) {
+                            ListItem.pop();
+                        }
+                        ViewStackProcessor.StopGetAccessRecording();
+                    };
+                    const itemCreation2 = (elmtId, isInitialRender) => {
+                        ListItem.create(deepRenderFunction, true);
+                    };
+                    const deepRenderFunction = (elmtId, isInitialRender) => {
+                        itemCreation(elmtId, isInitialRender);
+                        this.observeComponentCreation2((elmtId, isInitialRender) => {
+                            Text.create(item);
+                            Text.fontSize(12);
+                            Text.fontColor('#222222');
+                            Text.padding(8);
+                        }, Text);
+                        Text.pop();
+                        ListItem.pop();
+                    };
+                    this.observeComponentCreation2(itemCreation2, ListItem);
+                    ListItem.pop();
+                }
+            };
+            this.forEachUpdateFunction(elmtId, this.logs, forEachItemGenFunction, (item, index) => `${index}-${item}`, true, true);
+        }, ForEach);
+        ForEach.pop();
+        List.pop();
+        Column.pop();
+    }
+    ConnectionPage(parent = null) {
+        this.observeComponentCreation2((elmtId, isInitialRender) => {
+            Column.create({ space: 12 });
+            Column.width('100%');
+            Column.layoutWeight(1);
+        }, Column);
+        this.observeComponentCreation2((elmtId, isInitialRender) => {
+            TextInput.create({ text: this.serverUrl, placeholder: 'ws://PC-IP:8088/ws' });
+            TextInput.height(44);
+            TextInput.onChange((value) => {
+                this.serverUrl = value;
+            });
+        }, TextInput);
+        this.observeComponentCreation2((elmtId, isInitialRender) => {
+            TextInput.create({ text: this.deviceId, placeholder: 'Device ID' });
+            TextInput.height(44);
+            TextInput.onChange((value) => {
+                this.deviceId = value;
+            });
+        }, TextInput);
+        this.observeComponentCreation2((elmtId, isInitialRender) => {
+            Row.create({ space: 8 });
+            Row.width('100%');
+        }, Row);
+        this.observeComponentCreation2((elmtId, isInitialRender) => {
+            Button.createWithLabel('Connect');
+            Button.onClick(() => {
+                this.connect();
+            });
+        }, Button);
+        Button.pop();
+        this.observeComponentCreation2((elmtId, isInitialRender) => {
+            Button.createWithLabel('Disconnect');
+            Button.onClick(() => {
+                this.disconnect();
+            });
+        }, Button);
+        Button.pop();
+        this.observeComponentCreation2((elmtId, isInitialRender) => {
+            Button.createWithLabel('Observe Once');
+            Button.onClick(() => {
+                this.observeAndUpload(undefined);
+            });
+        }, Button);
+        Button.pop();
+        Row.pop();
+        this.observeComponentCreation2((elmtId, isInitialRender) => {
+            Row.create({ space: 8 });
+            Row.width('100%');
+        }, Row);
+        this.observeComponentCreation2((elmtId, isInitialRender) => {
+            Toggle.create({ type: ToggleType.Checkbox, isOn: this.autoLoop });
+            Toggle.onChange((isOn) => {
+                this.autoLoop = isOn;
+            });
+        }, Toggle);
+        Toggle.pop();
+        this.observeComponentCreation2((elmtId, isInitialRender) => {
+            Text.create('Auto observe/action loop');
+            Text.fontSize(13);
+            Text.fontColor('#333333');
+        }, Text);
+        Text.pop();
+        Row.pop();
+        this.observeComponentCreation2((elmtId, isInitialRender) => {
+            Text.create('This board agent connects to the PC controller over WebSocket, captures local screenshots, executes actions through system APIs, and reports results.');
+            Text.fontSize(13);
+            Text.fontColor('#555555');
+        }, Text);
+        Text.pop();
+        this.observeComponentCreation2((elmtId, isInitialRender) => {
+            List.create();
+            List.layoutWeight(1);
+            List.width('100%');
+            List.backgroundColor('#F2F4F7');
+            List.borderRadius(8);
+        }, List);
+        this.observeComponentCreation2((elmtId, isInitialRender) => {
+            ForEach.create();
+            const forEachItemGenFunction = (_item, index) => {
+                const item = _item;
+                {
+                    const itemCreation = (elmtId, isInitialRender) => {
+                        ViewStackProcessor.StartGetAccessRecordingFor(elmtId);
+                        itemCreation2(elmtId, isInitialRender);
+                        if (!isInitialRender) {
+                            ListItem.pop();
+                        }
+                        ViewStackProcessor.StopGetAccessRecording();
+                    };
+                    const itemCreation2 = (elmtId, isInitialRender) => {
+                        ListItem.create(deepRenderFunction, true);
+                    };
+                    const deepRenderFunction = (elmtId, isInitialRender) => {
+                        itemCreation(elmtId, isInitialRender);
+                        this.observeComponentCreation2((elmtId, isInitialRender) => {
+                            Text.create(item);
+                            Text.fontSize(12);
+                            Text.fontColor('#222222');
+                            Text.padding(8);
+                        }, Text);
+                        Text.pop();
+                        ListItem.pop();
+                    };
+                    this.observeComponentCreation2(itemCreation2, ListItem);
+                    ListItem.pop();
+                }
+            };
+            this.forEachUpdateFunction(elmtId, this.logs, forEachItemGenFunction, (item, index) => `${index}-${item}`, true, true);
+        }, ForEach);
+        ForEach.pop();
+        List.pop();
+        Column.pop();
+    }
+    async connect() {
+        this.statusText = 'Connecting';
+        try {
+            await this.client.connect(this.serverUrl, this.deviceId);
+            this.statusText = 'Connected';
+            this.outputText = 'Connected. Submit a task to start the agent loop.';
+            this.appendLog('connected');
+        }
+        catch (err) {
+            this.statusText = 'Error';
+            this.outputText = `Connect failed: ${JSON.stringify(err)}`;
+            this.appendLog(`connect failed: ${JSON.stringify(err)}`);
+        }
+    }
+    async disconnect() {
+        await this.client.disconnect();
+        this.statusText = 'Idle';
+        this.outputText = 'Disconnected.';
+    }
+    async submitTask() {
+        const task = this.taskText.trim();
+        if (task.length === 0) {
+            this.outputText = 'Task is empty.';
+            return;
+        }
+        if (!this.client.isConnected()) {
+            this.outputText = 'WebSocket is not connected. Open Settings and connect first.';
+            return;
+        }
+        const maxSteps = Number(this.maxStepsText) > 0 ? Number(this.maxStepsText) : 20;
+        try {
+            this.outputText = `Submitted: ${task}`;
+            await this.client.sendTaskRequest(task, maxSteps);
+            this.appendLog(`task submitted: ${task}`);
+        }
+        catch (err) {
+            this.outputText = `Submit failed: ${JSON.stringify(err)}`;
+            this.appendLog(`submit failed: ${JSON.stringify(err)}`);
+        }
+    }
+    handleServerMessage(message) {
+        this.appendLog(`server ${message.type}`);
+        if (message.type === 'task_update') {
+            this.statusText = message.status === 'running' ? 'Connected' : this.statusText;
+            this.outputText = message.message ?? JSON.stringify(message);
+            return;
+        }
+        if (message.type === 'task_done') {
+            this.statusText = 'Connected';
+            this.outputText = `${message.status ?? 'done'}: ${message.message ?? ''}`;
+            return;
+        }
+        if (message.type === 'observe') {
+            if (this.autoLoop) {
+                this.observeAndUpload(message.task_id);
+            }
+            return;
+        }
+        if (message.type === 'action' && message.action) {
+            this.executeAndReport(message.action, message.task_id);
+            return;
+        }
+        if (message.type === 'stop') {
+            this.statusText = 'Stopped';
+            this.appendLog(`task stopped: ${message.reason ?? ''}`);
+        }
+    }
+    async observeAndUpload(taskId) {
+        try {
+            this.statusText = 'Observing';
+            const observation = await this.observer.capture(this.deviceId, taskId);
+            await this.client.sendObservation(observation);
+            this.statusText = 'Connected';
+            this.appendLog(`observation uploaded ${observation.width}x${observation.height}`);
+        }
+        catch (err) {
+            this.statusText = 'Error';
+            this.outputText = `Observe failed: ${JSON.stringify(err)}`;
+            this.appendLog(`observe failed: ${JSON.stringify(err)}`);
+            try {
+                await this.client.sendLog(`observe failed: ${JSON.stringify(err)}`);
+            }
+            catch (_) {
+            }
+        }
+    }
+    async executeAndReport(action, taskId) {
+        try {
+            this.statusText = 'Acting';
+            this.outputText = `Executing ${action.action}`;
+            this.appendLog(`action ${action.action}: ${JSON.stringify(action)}`);
+            if (!this.executor) {
+                this.executor = new ActionExecutor(getContext(this));
+            }
+            const result = await this.executor.execute(action);
+            await this.client.sendResult(result, taskId);
+            this.statusText = 'Connected';
+            this.outputText = `Action result: ${result.status} ${result.message}`;
+            this.appendLog(`result ${result.status}: ${result.message}`);
+        }
+        catch (err) {
+            this.statusText = 'Error';
+            this.outputText = `Action failed: ${JSON.stringify(err)}`;
+            this.appendLog(`action failed: ${JSON.stringify(err)}`);
+        }
+    }
+    appendLog(message) {
+        const time = new Date().toLocaleTimeString();
+        this.logs = [`${time} ${message}`, ...this.logs].slice(0, 100);
+    }
+    rerender() {
+        this.updateDirtyElements();
+    }
+    static getEntryName() {
+        return "Index";
+    }
+}
+registerNamedRoute(() => new Index(undefined, {}), "", { bundleName: "edu.csdi.localagent", moduleName: "entry", pagePath: "pages/Index", pageFullPath: "entry/src/main/ets/pages/Index", integratedHsp: "false", moduleType: "followWithHap" });
+//# sourceMappingURL=Index.js.mapÂ“ÙPD:\codes\CSDI\OpenHarmonyLocalAgent\entry\src\main\ets\common\ActionExecutor.etsÙUD:\codes\CSDI\OpenHarmonyLocalAgent\entry\src\main\ets\common\ObservationProvider.etsÙOD:\codes\CSDI\OpenHarmonyLocalAgent\entry\src\main\ets\common\WsAgentClient.etsÙFD:\codes\CSDI\OpenHarmonyLocalAgent\entry\src\main\ets\pages\Index.etsÔrB›ªmoduleName±isLocalDependency¯isNodeEntryFile§pkgPath±belongProjectPath§pkgNameªpkgVersion±dependencyPkgInfo°belongModulePath¬shouldEmitJs¯hostModulesInfo¥entryÃÂÙ)D:\codes\CSDI\OpenHarmonyLocalAgent\entryÙ#D:\codes\CSDI\OpenHarmonyLocalAgent¥entry¥1.0.0Ô  Ù)D:\codes\CSDI\OpenHarmonyLocalAgent\entryÃÃÚ%import { ActionExecutor } from '../common/ActionExecutor';
+import { AgentAction, WsMessage } from '../common/AgentTypes';
+import { ObservationProvider } from '../common/ObservationProvider';
+import { WsAgentClient } from '../common/WsAgentClient';
+import common from '@ohos.app.ability.common';
+
+@Entry
+@Component
+struct Index {
+  @State serverUrl: string = 'ws://lash-syrup-humming.ngrok-free.dev';
+  @State deviceId: string = 'openharmony-board-01';
+  @State statusText: string = 'Idle';
+  @State autoLoop: boolean = true;
+  @State pageMode: string = 'agent';
+  @State taskText: string = 'æ‰“å¼€è®¾ç½®ï¼ŒæŸ¥è¯¢å½“å‰æ¿å­çš„å­˜å‚¨ç©ºé—´ä½¿ç”¨æƒ…å†µï¼Œç„¶åå‘Šè¯‰æˆ‘ã€‚';
+  @State maxStepsText: string = '20';
+  @State outputText: string = 'Connect to the PC controller, then submit a task.';
+  @State logs: string[] = ['Local Agent started'];
+
+  private client: WsAgentClient = new WsAgentClient(
+    (message: WsMessage) => {
+      this.handleServerMessage(message);
+    },
+    (message: string) => {
+      this.appendLog(message);
+    }
+  );
+  private executor?: ActionExecutor;
+  private observer: ObservationProvider = new ObservationProvider();
+
+  aboutToAppear(): void {
+    this.executor = new ActionExecutor(getContext(this) as common.UIAbilityContext);
+    setTimeout(() => {
+      if (!this.client.isConnected()) {
+        this.connect();
+      }
+    }, 600);
+  }
+
+  build() {
+    Column({ space: 12 }) {
+      Row() {
+        Text('Local Agent')
+          .fontSize(26)
+          .fontWeight(FontWeight.Bold)
+        Blank()
+        Button(this.pageMode === 'agent' ? 'Settings' : 'Agent')
+          .height(34)
+          .onClick(() => {
+            this.pageMode = this.pageMode === 'agent' ? 'settings' : 'agent';
+          })
+        Text(this.statusText)
+          .fontSize(13)
+          .fontColor(this.statusText === 'Connected' ? '#0A6F3C' : '#8A4B00')
+          .margin({ left: 8 })
+      }
+      .width('100%')
+
+      if (this.pageMode === 'agent') {
+        this.AgentPage()
+      } else {
+        this.ConnectionPage()
+      }
+    }
+    .width('100%')
+    .height('100%')
+    .padding(16)
+    .backgroundColor('#FFFFFF')
+  }
+
+  @Builder
+  private AgentPage() {
+    Column({ space: 12 }) {
+      TextArea({ text: this.taskText, placeholder: 'Enter a task for the GUI agent' })
+        .height(96)
+        .onChange((value: string) => {
+          this.taskText = value;
+        })
+
+      Row({ space: 8 }) {
+        TextInput({ text: this.maxStepsText, placeholder: 'Max steps' })
+          .layoutWeight(1)
+          .height(42)
+          .onChange((value: string) => {
+            this.maxStepsText = value;
+          })
+        Button('Submit')
+          .height(42)
+          .onClick(() => {
+            this.submitTask();
+          })
+      }
+      .width('100%')
+
+      Text('Agent Output')
+        .fontSize(15)
+        .fontWeight(FontWeight.Medium)
+        .width('100%')
+
+      Text(this.outputText)
+        .fontSize(14)
+        .fontColor('#1F2937')
+        .padding(12)
+        .width('100%')
+        .constraintSize({ minHeight: 110 })
+        .backgroundColor('#EEF4FF')
+        .borderRadius(8)
+
+      Text('Execution Log')
+        .fontSize(15)
+        .fontWeight(FontWeight.Medium)
+        .width('100%')
+
+      List() {
+        ForEach(this.logs, (item: string, index: number) => {
+          ListItem() {
+            Text(item)
+              .fontSize(12)
+              .fontColor('#222222')
+              .padding(8)
+          }
+        }, (item: string, index: number) => `${index}-${item}`)
+      }
+      .layoutWeight(1)
+      .width('100%')
+      .backgroundColor('#F2F4F7')
+      .borderRadius(8)
+    }
+    .width('100%')
+    .layoutWeight(1)
+  }
+
+  @Builder
+  private ConnectionPage() {
+    Column({ space: 12 }) {
+      TextInput({ text: this.serverUrl, placeholder: 'ws://PC-IP:8088/ws' })
+        .height(44)
+        .onChange((value: string) => {
+          this.serverUrl = value;
+        })
+
+      TextInput({ text: this.deviceId, placeholder: 'Device ID' })
+        .height(44)
+        .onChange((value: string) => {
+          this.deviceId = value;
+        })
+
+      Row({ space: 8 }) {
+        Button('Connect')
+          .onClick(() => {
+            this.connect();
+          })
+        Button('Disconnect')
+          .onClick(() => {
+            this.disconnect();
+          })
+        Button('Observe Once')
+          .onClick(() => {
+            this.observeAndUpload(undefined);
+          })
+      }
+      .width('100%')
+
+      Row({ space: 8 }) {
+        Toggle({ type: ToggleType.Checkbox, isOn: this.autoLoop })
+          .onChange((isOn: boolean) => {
+            this.autoLoop = isOn;
+          })
+        Text('Auto observe/action loop')
+          .fontSize(13)
+          .fontColor('#333333')
+      }
+      .width('100%')
+
+      Text('This board agent connects to the PC controller over WebSocket, captures local screenshots, executes actions through system APIs, and reports results.')
+        .fontSize(13)
+        .fontColor('#555555')
+
+      List() {
+        ForEach(this.logs, (item: string, index: number) => {
+          ListItem() {
+            Text(item)
+              .fontSize(12)
+              .fontColor('#222222')
+              .padding(8)
+          }
+        }, (item: string, index: number) => `${index}-${item}`)
+      }
+      .layoutWeight(1)
+      .width('100%')
+      .backgroundColor('#F2F4F7')
+      .borderRadius(8)
+    }
+    .width('100%')
+    .layoutWeight(1)
+  }
+
+  private async connect(): Promise<void> {
+    this.statusText = 'Connecting';
+    try {
+      await this.client.connect(this.serverUrl, this.deviceId);
+      this.statusText = 'Connected';
+      this.outputText = 'Connected. Submit a task to start the agent loop.';
+      this.appendLog('connected');
+    } catch (err) {
+      this.statusText = 'Error';
+      this.outputText = `Connect failed: ${JSON.stringify(err)}`;
+      this.appendLog(`connect failed: ${JSON.stringify(err)}`);
+    }
+  }
+
+  private async disconnect(): Promise<void> {
+    await this.client.disconnect();
+    this.statusText = 'Idle';
+    this.outputText = 'Disconnected.';
+  }
+
+  private async submitTask(): Promise<void> {
+    const task = this.taskText.trim();
+    if (task.length === 0) {
+      this.outputText = 'Task is empty.';
+      return;
+    }
+    if (!this.client.isConnected()) {
+      this.outputText = 'WebSocket is not connected. Open Settings and connect first.';
+      return;
+    }
+    const maxSteps = Number(this.maxStepsText) > 0 ? Number(this.maxStepsText) : 20;
+    try {
+      this.outputText = `Submitted: ${task}`;
+      await this.client.sendTaskRequest(task, maxSteps);
+      this.appendLog(`task submitted: ${task}`);
+    } catch (err) {
+      this.outputText = `Submit failed: ${JSON.stringify(err)}`;
+      this.appendLog(`submit failed: ${JSON.stringify(err)}`);
+    }
+  }
+
+  private handleServerMessage(message: WsMessage): void {
+    this.appendLog(`server ${message.type}`);
+    if (message.type === 'task_update') {
+      this.statusText = message.status === 'running' ? 'Connected' : this.statusText;
+      this.outputText = message.message ?? JSON.stringify(message);
+      return;
+    }
+    if (message.type === 'task_done') {
+      this.statusText = 'Connected';
+      this.outputText = `${message.status ?? 'done'}: ${message.message ?? ''}`;
+      return;
+    }
+    if (message.type === 'observe') {
+      if (this.autoLoop) {
+        this.observeAndUpload(message.task_id);
+      }
+      return;
+    }
+    if (message.type === 'action' && message.action) {
+      this.executeAndReport(message.action, message.task_id);
+      return;
+    }
+    if (message.type === 'stop') {
+      this.statusText = 'Stopped';
+      this.appendLog(`task stopped: ${message.reason ?? ''}`);
+    }
+  }
+
+  private async observeAndUpload(taskId?: string): Promise<void> {
+    try {
+      this.statusText = 'Observing';
+      const observation = await this.observer.capture(this.deviceId, taskId);
+      await this.client.sendObservation(observation);
+      this.statusText = 'Connected';
+      this.appendLog(`observation uploaded ${observation.width}x${observation.height}`);
+    } catch (err) {
+      this.statusText = 'Error';
+      this.outputText = `Observe failed: ${JSON.stringify(err)}`;
+      this.appendLog(`observe failed: ${JSON.stringify(err)}`);
+      try {
+        await this.client.sendLog(`observe failed: ${JSON.stringify(err)}`);
+      } catch (_) {
+      }
+    }
+  }
+
+  private async executeAndReport(action: AgentAction, taskId?: string): Promise<void> {
+    try {
+      this.statusText = 'Acting';
+      this.outputText = `Executing ${action.action}`;
+      this.appendLog(`action ${action.action}: ${JSON.stringify(action)}`);
+      if (!this.executor) {
+        this.executor = new ActionExecutor(getContext(this) as common.UIAbilityContext);
+      }
+      const result = await this.executor.execute(action);
+      await this.client.sendResult(result, taskId);
+      this.statusText = 'Connected';
+      this.outputText = `Action result: ${result.status} ${result.message}`;
+      this.appendLog(`result ${result.status}: ${result.message}`);
+    } catch (err) {
+      this.statusText = 'Error';
+      this.outputText = `Action failed: ${JSON.stringify(err)}`;
+      this.appendLog(`action failed: ${JSON.stringify(err)}`);
+    }
+  }
+
+  private appendLog(message: string): void {
+    const time = new Date().toLocaleTimeString();
+    this.logs = [`${time} ${message}`, ...this.logs].slice(0, 100);
+  }
+}
+ÀÔrC“¸../common/ActionExecutor·../common/WsAgentClient½../common/ObservationProviderÔrD—ªassertions¨external¢id¤meta±moduleSideEffectsªresolvedByµsyntheticNamedExportsAÂÙPD:\codes\CSDI\OpenHarmonyLocalAgent\entry\src\main\ets\common\ActionExecutor.etsAÃªoh-resolveÂDAÂÙOD:\codes\CSDI\OpenHarmonyLocalAgent\entry\src\main\ets\common\WsAgentClient.etsAÃªoh-resolveÂDAÂÙUD:\codes\CSDI\OpenHarmonyLocalAgent\entry\src\main\ets\common\ObservationProvider.etsAÃªoh-resolveÂ’ÔrE–§version¤fileªsourceRoot§sources¥names¨mappings¨Index.js ‘©Index.etsÜ˜”    ”  ”	  	”  ”  ”  ”9  9”:  :˜”   ” ”	 	” ” ”$ $”ÌC ÌC”ÌD ÌD˜”   ” ”	 	” ” ” ”7 7”8 8’” ” ‘”  ’”8 	”Ì` 	ÌE’”7 
+”ÌM 
+2’”9 ”? $’”7 ”; !’”7 ”> #’”7 ”ÌT 9’”;  ”? $’”9 ”Ìl ÌQ””3 ”4 ”ÌI 0”ÌJ 1˜” "” &”' 3”( ”) ”0 ”2 ”4 ˜” ” 
+” ”$ ”% ”, &”- '”. (—” ”	 ” ” ” ” ” ˜” ” 
+” ” ” ”" ”# ”$ “” ”	 ”
+ ”” *” .”/ ÌA”1 ÌC‘” .’” 		” 	’” 		” 	’” 
+	” 
+’” 
+	” 
+’” 	” ’” 	” ’” 	” ’” 	” ’” 	” ’” 	” ’” 	” ’” 	” ’” 	” ’” 	” ’” 	” ’” 	” ’” 	” ’” 	” ’” ” ” ” ” 	” ” ” ”* &”+ '”5 1”6 2”: 6”; ÌR”< ÌS”= ÌT•”  ”  ”  ”  ”  š” !” !
+” !” !” !” !” !”( !"”* !$”, !&–” "” "” "” "” "” "‘” #–” $”	 $” $” $
+” $” $’” %” %‘” '˜” (” (
+” (” (”! (”# (”% (”' (–” (” (
+” Ì@” Ì@
+” Ì@” Ì@–” (” (
+” ÌA” ÌA” ÌA”  ÌA–” (” (
+” ÌB” ÌB” ÌB” ÌB–” (” (
+” ÌC”" ÌC”# ÌC”, ÌC’” )” )	–” )” )	” 8” 8” 8” 8”” *” *” *”% *–” *” *” +” +” +” +˜” *” *” ,” ,” ,”& , ”' ,!”+ ,%’” *” *’” -” -’” -” -Ü ” .” .”# .”' .”( .”0 .”5 .!”< .(”= .)”> .*”? .+”ÌI .5”ÌJ .6”ÌK .7”ÌL .8”ÌS .?–” .” .” /” /” /” /—” .” .” 0” 0” 0” 0”  0Ü ” 1” 1” 1” 1”  1”$ 1 ”% 1!”- 1)”2 1.”9 15”: 16”; 17”< 18”ÌF 1ÌB”ÌG 1ÌC”ÌH 1ÌD”ÌI 1ÌE”ÌP 1ÌL”ÌQ 1ÌM’” 2
+” 2’” .” .–” 3” 3” 3” 3” 3”' 3–” 3” 3” 4” 4” 4” 4Ü ” 3” 3” 5” 5” 5” 5”  5”* 5$”/ 5)”: 54”; 55”< 56”= 57”ÌF 5Ì@”ÌG 5ÌA”ÌH 5ÌB”ÌI 5ÌC”ÌR 5ÌLš” 3” 3” 6” 6” 6” 6” 6”  6”! 6”# 6’” 3” 3’” )” )	˜” :” :
+” :” :” :”" :”) :#”+ :%•” ;” ;” ;”" ;”/ ;‘” <‘” <•” =” =” =”' =”4 =‘” >’” (” (
+‘” ÌD’” ÌG
+” ÌG˜” ÌH” ÌH
+” ÌH” ÌH”! ÌH”# ÌH”% ÌH”' ÌH–” ÌH” ÌH
+” Ì€” Ì€
+” Ì€” Ì€–” ÌH” ÌH
+” Ì” Ì”  Ì”! Ì” ÌI” ÌI” ÌI” ÌI”" ÌI”$ ÌI”( ÌI”) ÌI”1 ÌI$”3 ÌI&”> ÌI1”Ì@ ÌI3”Ì` ÌIÌS”Ìb ÌIÌU–” ÌI” ÌI” ÌJ	” ÌJ” ÌJ” ÌJ™” ÌI” ÌI” ÌK	” ÌK” ÌK” ÌK”$ ÌK ”& ÌK"”( ÌK$—” ÌL
+” ÌL” ÌL” ÌL”  ÌL”% ÌL”& ÌL ’” ÌM” ÌM	˜” ÌO” ÌO	” ÌO
+” ÌO” ÌO”  ÌO”! ÌO”# ÌO–” ÌO” ÌO	” Ì\” Ì\” Ì\” Ì\” ÌP” ÌP” ÌP” ÌP”# ÌP”% ÌP”) ÌP”* ÌP”6 ÌP+”8 ÌP-”ÌC ÌP8”ÌE ÌP:”ÌP ÌPÌE”ÌR ÌPÌG–” ÌP” ÌP” ÌQ”" ÌQ”# ÌQ”$ ÌQ–” ÌP” ÌP” ÌR” ÌR” ÌR” ÌR™” ÌP” ÌP” ÌS” ÌS” ÌS”  ÌS”% ÌS"”' ÌS$”) ÌS&—” ÌT” ÌT” ÌT”! ÌT”$ ÌT ”) ÌT%”* ÌT&’” ÌU
+” ÌU”” ÌV” ÌV”# ÌV”+ ÌV–” ÌV” ÌV” ÌW” ÌW” ÌW” ÌW—” ÌV” ÌV” ÌX” ÌX” ÌX” ÌX”  ÌX–” ÌY” ÌY” ÌY” ÌY”! ÌY”" ÌY’” ÌZ
+” ÌZ’” ÌV” ÌV’” ÌO” ÌO	”” Ì^” Ì^
+” Ì^”& Ì^–” Ì^” Ì^
+” Ì_	” Ì_” Ì_” Ì_˜” Ì^” Ì^
+” Ì`	” Ì`” Ì`”& Ì`”' Ì`”- Ì`%–” Ì^” Ì^
+” Ìa	” Ìa” Ìa” Ìa’” Ì^” Ì^
+–” Ìc” Ìc
+” Ìc” Ìc” Ìc”' Ìc–” Ìc” Ìc
+” Ìd	” Ìd” Ìd” Ìd–” Ìc” Ìc
+” Ìe	” Ìe” Ìe”$ Ìe–” Ìc” Ìc
+” Ìf	” Ìf” Ìf” Ìf–” Ìc” Ìc
+” Ìg	” Ìg” Ìg” Ìgš” Ìc” Ìc
+” Ìh	” Ìh”  Ìh”" Ìh”+ Ìh#”- Ìh%”0 Ìh(”2 Ìh*–” Ìc” Ìc
+” Ìi	”  Ìi”! Ìi”* Ìi"–” Ìc” Ìc
+” Ìj	” Ìj” Ìj” Ìj’” Ìc” Ìc
+”” Ìl” Ìl
+” Ìl”' Ìl–” Ìl” Ìl
+” Ìm	” Ìm” Ìm” Ìm˜” Ìl” Ìl
+” Ìn	” Ìn” Ìn”& Ìn”' Ìn”- Ìn%–” Ìl” Ìl
+” Ìo	” Ìo” Ìo” Ìo’” Ìl” Ìl
+’” Ìq” Ìq
+–” Ìq” Ìq
+” Ì{” Ì{” Ì{” Ì{–” Ìq” Ìq
+” Ì|” Ì|” Ì|” Ì|–” Ìq” Ìq
+” Ì}”  Ì}”! Ì}”* Ì} –” Ìq” Ìq
+” Ì~” Ì~” Ì~” Ì~’” Ìr” Ìr’”3 Ìr*”8 Ìr7’” Ìs
+”$ Ìs”” Ìt”  Ìt”( Ìt”, Ìt–” Ìt”  Ìt”! Ìu”) Ìu”* Ìu”, Ìu–” Ìt”  Ìt”! Ìv”* Ìv”+ Ìv”4 Ìv"–” Ìt”  Ìt”! Ìw”( Ìw”) Ìw”* Ìw’” Ìt” Ìt’” Ìs
+”  Ìs’” Ìs
+” ÌsÜ ”/ Ìr”3 Ìr”4 Ìr”8 Ìr”ÌR Ìy”ÌS Ìy”ÌW Ìy”ÌY Ìy”Ì^ Ìy'”Ì` Ìy)”Ìb Ìy+”Ìc Ìy,”Ìf Ìy/”Ìk Ìy4”Ìo Ìy8”Ìs Ìy<”Ìu Ìy>’” Ìr” Ìr’” Ìq” Ìq
+’” ÌH” ÌH
+‘” Ì‚’” Ì…
+” Ì…˜” Ì†” Ì†
+” Ì†” Ì†”! Ì†”# Ì†”% Ì†”' Ì†–” Ì†” Ì†
+” ÌÁ” ÌÁ
+” ÌÁ” ÌÁ–” Ì†” Ì†
+” ÌÂ” ÌÂ”  ÌÂ”! ÌÂ” Ì‡” Ì‡” Ì‡” Ì‡”# Ì‡”% Ì‡”) Ì‡”* Ì‡”3 Ì‡&”5 Ì‡(”Ì@ Ì‡3”ÌB Ì‡5”ÌV Ì‡ÌI”ÌX Ì‡ÌK–” Ì‡” Ì‡” Ìˆ	” Ìˆ” Ìˆ” Ìˆ™” Ì‡” Ì‡” Ì‰	” Ì‰” Ì‰”  Ì‰”% Ì‰ ”' Ì‰"”) Ì‰$—” ÌŠ
+” ÌŠ” ÌŠ” ÌŠ”! ÌŠ”& ÌŠ ”' ÌŠ!’” Ì‹” Ì‹	” Ì” Ì” Ì” Ì”# Ì”% Ì”) Ì”* Ì”2 Ì%”4 Ì'”? Ì2”ÌA Ì4”ÌL Ì?”ÌN ÌÌA–” Ì” Ì” Ì	” Ì” Ì” Ì™” Ì” Ì” Ì	” Ì” Ì”  Ì”% Ì ”' Ì"”) Ì$—” Ì
+” Ì” Ì” Ì”  Ì”% Ì”& Ì ’” Ì‘” Ì‘	˜” Ì“” Ì“	” Ì“
+” Ì“” Ì“”  Ì“”! Ì“”# Ì“–” Ì“” Ì“	” Ì¡” Ì¡” Ì¡” Ì¡”” Ì”” Ì””# Ì””, Ì”—” Ì”” Ì”” Ì•” Ì•” Ì•” Ì•”  Ì•–” Ì–” Ì–” Ì–” Ì–” Ì–” Ì–’” Ì—
+” Ì—’” Ì”” Ì””” Ì˜” Ì˜”# Ì˜”/ Ì˜—” Ì˜” Ì˜” Ì™” Ì™” Ì™” Ì™”  Ì™–” Ìš” Ìš” Ìš” Ìš”! Ìš”" Ìš’” Ì›
+” Ì›’” Ì˜” Ì˜”” Ìœ” Ìœ”# Ìœ”1 Ìœ—” Ìœ” Ìœ” Ì” Ì” Ì” Ì”  Ì˜” Ì” Ì” Ì”% Ì!”& Ì"”/ Ì+”0 Ì,”1 Ì-’” ÌŸ
+” ÌŸ’” Ìœ” Ìœ’” Ì“” Ì“	˜” Ì£” Ì£	” Ì£
+” Ì£” Ì£”  Ì£”! Ì£”# Ì£–” Ì£” Ì£	” Ì¬” Ì¬” Ì¬” Ì¬Ü ” Ì¤” Ì¤” Ì¤” Ì¤”  Ì¤”" Ì¤”, Ì¤!”- Ì¤"”5 Ì¤*”7 Ì¤,”; Ì¤0”= Ì¤2”ÌA Ì¤6”ÌB Ì¤7”ÌJ Ì¤?”ÌL Ì¤ÌA™” Ì¤” Ì¤” Ì¥” Ì¥” Ì¥” Ì¥”! Ì¥"”# Ì¥$”% Ì¥&—” Ì¦” Ì¦” Ì¦” Ì¦”  Ì¦”$ Ì¦ ”% Ì¦!’” Ì§
+” Ì§’” Ì¤” Ì¤”” Ì¨” Ì¨” Ì¨”2 Ì¨'–” Ì¨” Ì¨” Ì©” Ì©” Ì©” Ì©–” Ì¨” Ì¨” Ìª” Ìª” Ìª”$ Ìª’” Ì¨” Ì¨’” Ì£” Ì£	”” Ì®” Ì®
+” Ì®”Ì¯ Ì®Ì¢–” Ì®” Ì®
+” Ì¯	” Ì¯” Ì¯” Ì¯–” Ì®” Ì®
+” Ì°	” Ì°” Ì°”$ Ì°’” Ì®” Ì®
+’” Ì²” Ì²
+–” Ì²” Ì²
+” Ì¼” Ì¼” Ì¼” Ì¼–” Ì²” Ì²
+” Ì½” Ì½” Ì½” Ì½–” Ì²” Ì²
+” Ì¾”  Ì¾”! Ì¾”* Ì¾ –” Ì²” Ì²
+” Ì¿” Ì¿” Ì¿” Ì¿’” Ì³” Ì³’”3 Ì³*”8 Ì³7’” Ì´
+”$ Ì´”” Ìµ”  Ìµ”( Ìµ”, Ìµ–” Ìµ”  Ìµ”! Ì¶”) Ì¶”* Ì¶”, Ì¶–” Ìµ”  Ìµ”! Ì·”* Ì·”+ Ì·”4 Ì·"–” Ìµ”  Ìµ”! Ì¸”( Ì¸”) Ì¸”* Ì¸’” Ìµ” Ìµ’” Ì´
+”  Ì´’” Ì´
+” Ì´Ü ”/ Ì³”3 Ì³”4 Ì³”8 Ì³”ÌR Ìº”ÌS Ìº”ÌW Ìº”ÌY Ìº”Ì^ Ìº'”Ì` Ìº)”Ìb Ìº+”Ìc Ìº,”Ìf Ìº/”Ìk Ìº4”Ìo Ìº8”Ìs Ìº<”Ìu Ìº>’” Ì³” Ì³’” Ì²” Ì²
+’” Ì†” Ì†
+‘” ÌÃ”” ÌÅ
+”	 ÌÅ”
+ ÌÅ” ÌÅ—” ÌÆ” ÌÆ” ÌÆ	” ÌÆ” ÌÆ”& ÌÆ"”' ÌÆ#’” ÌÇ” ÌÇÜ ” ÌÈ” ÌÈ” ÌÈ” ÌÈ” ÌÈ” ÌÈ”% ÌÈ”& ÌÈ ”* ÌÈ$”+ ÌÈ%”4 ÌÈ.”6 ÌÈ0”: ÌÈ4”; ÌÈ5”ÌC ÌÈ=”ÌD ÌÈ>”ÌE ÌÈ?—” ÌÉ” ÌÉ
+” ÌÉ” ÌÉ” ÌÉ”) ÌÉ#”* ÌÉ$—” ÌÊ” ÌÊ
+” ÌÊ” ÌÊ” ÌÊ”ÌQ ÌÊÌK”ÌR ÌÊÌL˜” ÌË” ÌË
+” ÌË” ÌË” ÌË”& ÌË ”' ÌË!”( ÌË"‘”	 ÌÌ”” ÌÌ” ÌÌ” ÌÌ” ÌÌ—” ÌÍ” ÌÍ
+” ÌÍ” ÌÍ” ÌÍ”% ÌÍ”& ÌÍ ” ÌÎ” ÌÎ
+” ÌÎ” ÌÎ” ÌÎ”1 ÌÎ+”5 ÌÎ/”6 ÌÎ0”? ÌÎ9”Ì@ ÌÎ:”ÌC ÌÎ=”ÌD ÌÎ>”ÌF ÌÎÌ@”ÌG ÌÎÌAŸ” ÌÏ” ÌÏ
+” ÌÏ” ÌÏ” ÌÏ”. ÌÏ(”2 ÌÏ,”3 ÌÏ-”< ÌÏ6”= ÌÏ7”Ì@ ÌÏ:”ÌA ÌÏ;”ÌC ÌÏ=”ÌD ÌÏ>”ÌE ÌÏ?‘”	 ÌĞ’” ÌÑ” ÌÑ”” ÌÓ
+”	 ÌÓ”
+ ÌÓ” ÌÓ™” ÌÔ” ÌÔ
+” ÌÔ” ÌÔ” ÌÔ” ÌÔ”$ ÌÔ ”& ÌÔ"”' ÌÔ#—” ÌÕ” ÌÕ” ÌÕ	” ÌÕ” ÌÕ”  ÌÕ”! ÌÕ—” ÌÖ” ÌÖ” ÌÖ	” ÌÖ” ÌÖ”) ÌÖ%”* ÌÖ&’” Ì×” Ì×”” ÌÙ
+”	 ÌÙ”
+ ÌÙ” ÌÙ›” ÌÚ” ÌÚ
+” ÌÚ” ÌÚ” ÌÚ” ÌÚ”" ÌÚ”# ÌÚ”' ÌÚ#”) ÌÚ%”* ÌÚ&˜” ÌÛ” ÌÛ” ÌÛ” ÌÛ” ÌÛ” ÌÛ” ÌÛ” ÌÛ—” ÌÜ” ÌÜ
+” ÌÜ” ÌÜ” ÌÜ”. ÌÜ(”/ ÌÜ)’” Ìİ” Ìİ‘”	 ÌŞš” Ìß” Ìß” Ìß	” Ìß” Ìß” Ìß” Ìß”$ Ìß ”& Ìß"”( Ìß$—” Ìà” Ìà
+” Ìà” Ìà” Ìà”Ì\ ÌàÌV”Ì] ÌàÌW’” Ìá” Ìá‘”	 ÌâÜ ” Ìã” Ìã
+” Ìã” Ìã” Ìã”  Ìã”$ Ìã ”% Ìã!”1 Ìã-”2 Ìã.”5 Ìã1”6 Ìã2”7 Ìã3”8 Ìã4”9 Ìã5”? Ìã;”Ì@ Ìã<”ÌD ÌãÌ@”ÌE ÌãÌA”ÌQ ÌãÌM”ÌR ÌãÌN”ÌS ÌãÌO”ÌT ÌãÌP”ÌU ÌãÌQ”ÌW ÌãÌS”ÌX ÌãÌT’” Ìä” Ìä™” Ìå” Ìå
+” Ìå” Ìå” Ìå”, Ìå&”0 Ìå*”2 Ìå,”3 Ìå-” Ìæ” Ìæ” Ìæ” Ìæ” Ìæ” Ìæ”- Ìæ'”. Ìæ(”2 Ìæ,”4 Ìæ.”< Ìæ6”= Ìæ7”> Ìæ8š” Ìç” Ìç
+” Ìç” Ìç” Ìç”. Ìç(”2 Ìç,”4 Ìç.”5 Ìç/”6 Ìç0‘”	 Ìè”” Ìè” Ìè” Ìè” Ìè” Ìé” Ìé
+” Ìé” Ìé” Ìé”0 Ìé*”4 Ìé.”5 Ìé/”> Ìé8”? Ìé9”ÌB Ìé<”ÌC Ìé=”ÌE Ìé?”ÌF ÌéÌ@Ÿ” Ìê” Ìê
+” Ìê” Ìê” Ìê”- Ìê'”1 Ìê+”2 Ìê,”; Ìê5”< Ìê6”? Ìê9”Ì@ Ìê:”ÌB Ìê<”ÌC Ìê=”ÌD Ìê>‘”	 Ìë’” Ìì” Ìì”” Ìî
+” Ìî” Ìî” Ìî0œ” Ìï” Ìï” Ìï	” Ìï” Ìï”! Ìï”( Ìï$”) Ìï%”- Ìï)”/ Ìï+”0 Ìï,”1 Ìï-˜” Ìğ” Ìğ” Ìğ” Ìğ” Ìğ” Ìğ”* Ìğ&”, Ìğ(Ü ” Ìñ” Ìñ
+” Ìñ” Ìñ” Ìñ”% Ìñ”& Ìñ ”, Ìñ&”1 Ìñ+”: Ìñ4”; Ìñ5”< Ìñ6”= Ìñ7”ÌH ÌñÌB”ÌI ÌñÌC”ÌJ ÌñÌD”ÌK ÌñÌE”ÌO ÌñÌI”ÌP ÌñÌJ”ÌZ ÌñÌT”Ì[ ÌñÌUÜ ” Ìò” Ìò
+” Ìò” Ìò” Ìò”% Ìò”& Ìò ”- Ìò'”1 Ìò+”5 Ìò/”6 Ìò0”? Ìò9”Ì@ Ìò:”ÌG ÌòÌA”ÌH ÌòÌB”ÌI ÌòÌC’” Ìó” Ìó‘”	 Ìô˜” Ìõ” Ìõ” Ìõ” Ìõ” Ìõ” Ìõ”( Ìõ$”* Ìõ&—” Ìö” Ìö
+” Ìö” Ìö” Ìö”) Ìö#”* Ìö$Ü ” Ì÷” Ì÷
+” Ì÷” Ì÷” Ì÷”! Ì÷”( Ì÷"”) Ì÷#”/ Ì÷)”3 Ì÷-”9 Ì÷3”> Ì÷8”ÌE Ì÷?”ÌF Ì÷Ì@”ÌM Ì÷ÌG”ÌQ Ì÷ÌK”ÌS Ì÷ÌM”ÌU Ì÷ÌO”ÌV Ì÷ÌP’” Ìø” Ìø‘”	 Ìù˜” Ìú” Ìú” Ìú” Ìú” Ìú” Ìú”& Ìú"”( Ìú$–” Ìû” Ìû
+” Ìû” Ìû” Ìû” Ìûš” Ìü” Ìü” Ìü”% Ìü”& Ìü”- Ìü%”. Ìü&”5 Ìü-”6 Ìü.”7 Ìü/‘” Ìı’” Ìş” Ìş‘”	 Ìÿœ” Í ” Í ” Í ” Í ” Í ” Í ”% Í !”) Í %”0 Í ,”1 Í -”7 Í 3”9 Í 5” Í” Í
+” Í”! Í”" Í”) Í#”* Í$”0 Í*”2 Í,”9 Í3”: Í4”ÌA Í;”ÌB Í<”ÌC Í=’” Í” Í‘”	 Í˜” Í” Í” Í” Í” Í” Í”# Í”% Í!—” Í” Í
+” Í” Í” Í”' Í!”( Í"” Í” Í
+” Í” Í” Í”, Í&”3 Í-”4 Í.”: Í4”> Í8”Ì@ Í:”ÌB Í<”ÌC Í=”ÌD Í>‘”	 Í’” Í” Í–” Í
+
+”	 Í
+”
+ Í
+” Í
+ ” Í
+!”! Í
+0’” Í” Í—” Í” Í
+” Í” Í” Í”) Í#”* Í$Ü ” Í” Í” Í”  Í”& Í ”* Í$”+ Í%”3 Í-”4 Í.”; Í5”< Í6”Ì@ Í:”ÌA Í;”ÌI ÍÌC”ÌK ÍÌE”ÌQ ÍÌK”ÌR ÍÌL”ÌS ÍÌM›” Í” Í” Í” Í” Í” Í”- Í'”. Í(”9 Í3”: Í4”; Í5—” Í” Í
+” Í” Í” Í”) Í#”* Í$Ü ” Í” Í
+” Í” Í” Í”3 Í-”> Í8”? Í9”ÌD Í>”ÌH ÍÌB”ÌS ÍÌM”ÌT ÍÌN”ÌZ ÍÌT”Ì\ ÍÌV”Ì] ÍÌW”Ì^ ÍÌX‘”	 Í”” Í” Í” Í” Í—” Í” Í
+” Í” Í” Í”% Í”& Í ” Í” Í
+” Í” Í” Í”1 Í+”5 Í/”6 Í0”? Í9”Ì@ Í:”ÌC Í=”ÌD Í>”ÌF ÍÌ@”ÌG ÍÌAŸ” Í” Í
+” Í” Í” Í”. Í(”2 Í,”3 Í-”< Í6”= Í7”Ì@ Í:”ÌA Í;”ÌC Í=”ÌD Í>”ÌE Í?’” Í” Í
+Ü ” Í” Í” Í” Í”! Í”" Í”) Í!”* Í"”= Í5”ÌA Í9”ÌB Í:”ÌK ÍÌC”ÌL ÍÌD”ÌO ÍÌG”ÌP ÍÌH”ÌR ÍÌJ”ÌS ÍÌK”ÌT ÍÌL‘” Í”” Í” Í” Í” Í‘” Í‘”	 Í’” Í” Í˜” Í
+”	 Í”
+ Í” Í ” Í!”! Í4”# Í6”) ÍÌE’” Í” Í—” Í” Í
+” Í” Í” Í”& Í ”' Í!›” Í” Í
+” Í” Í” Í”+ Í%”1 Í+”2 Í,”8 Í2”: Í4”; Í5Ü ” Í ” Í 
+” Í ” Í ” Í ”% Í ”+ Í %”, Í &”2 Í ,”7 Í 1”; Í 5”< Í 6”ÌE Í ?”ÌF Í Ì@”ÌL Í ÌF”ÌM Í ÌG”ÌO Í ÌI”ÌP Í ÌJ”ÌQ Í ÌK—” Í!” Í!
+” Í!” Í!” Í!” Í!”  Í!” Í"” Í"” Í"” Í"”  Í"”$ Í"”2 Í"*”3 Í"+”= Í"5”> Í"6”ÌB Í":”ÌC Í"ÌV”ÌD Í"ÌW”ÌE Í"ÌX‘” Í#” Í$” Í$” Í$” Í$”! Í$”% Í$”& Í$ ”. Í$(”/ Í$)”6 Í$0”7 Í$1”= Í$7”> Í$8”? Í$9” Í%” Í%” Í%” Í%” Í%” Í%”( Í%"”) Í%#”/ Í%)”1 Í%+”7 Í%1”8 Í%2”9 Í%3—” Í&” Í&
+” Í&” Í&” Í&”) Í&#”* Í&$Ÿ” Í'” Í'
+” Í'” Í'” Í'”0 Í'*”6 Í'0”7 Í'1”= Í'7”ÌA Í';”ÌG Í'ÌA”ÌH Í'ÌB”ÌO Í'ÌI”ÌQ Í'ÌK”ÌR Í'ÌLÜ ” Í(” Í(
+” Í(” Í(” Í(”% Í(”+ Í(%”, Í(&”2 Í(,”7 Í(1”= Í(7”> Í(8”ÌE Í(?”ÌG Í(ÌA”ÌH Í(ÌB”ÌI Í(ÌC‘”	 Í)”” Í)” Í)” Í)” Í)—” Í*” Í*
+” Í*” Í*” Í*”% Í*”& Í* ” Í+” Í+
+” Í+” Í+” Í+”0 Í+*”4 Í+.”5 Í+/”> Í+8”? Í+9”ÌB Í+<”ÌC Í+=”ÌE Í+?”ÌF Í+Ì@Ÿ” Í,” Í,
+” Í,” Í,” Í,”- Í,'”1 Í,+”2 Í,,”; Í,5”< Í,6”? Í,9”Ì@ Í,:”ÌB Í,<”ÌC Í,=”ÌD Í,>‘”	 Í-’” Í.” Í.”” Í0
+” Í0” Í0” Í0#›” Í1” Í1
+” Í1” Í1” Í1” Í1” Í1”  Í1”2 Í1.”4 Í10”5 Í11Ü ” Í2” Í2” Í2	” Í2” Í2” Í2” Í2” Í2”  Í2”' Í2#”) Í2%”+ Í2'”. Í2*”2 Í2.”3 Í2/”7 Í23”8 Í24”9 Í25”> Í2:”? Í2;”Ì@ Í2<”ÌB Í2>”ÌE Í2ÌA”ÌF Í2ÌB”ÌG Í2ÌC’” Í3” Í3ÔrF–§version¤file§sources®sourcesContent¥names¨mappingsÀ‘À‘ÀÜ#‘”    ‘”   ‘”   ‘”   ‘”   ‘”   ‘”   ‘”   ‘”   ‘”  	 ‘”  
+ ‘”   ‘”   ‘”   ‘”   ‘”   ‘”   ‘”   ‘”   ‘”   ‘”   ‘”   ‘”   ‘”   ‘”   ‘”   ‘”   ‘”   ‘”   ‘”   ‘”   ‘”   ‘”    ‘”  ! ‘”  " ‘”  # ‘”  $ ‘”  % ‘”  & ‘”  ' ‘”  ( ‘”  ) ‘”  * ‘”  + ‘”  , ‘”  - ‘”  . ‘”  / ‘”  0 ‘”  1 ‘”  2 ‘”  3 ‘”  4 ‘”  5 ‘”  6 ‘”  7 ‘”  8 ‘”  9 ‘”  : ‘”  ; ‘”  < ‘”  = ‘”  > ‘”  ? ‘”  Ì@ ‘”  ÌA ‘”  ÌB ‘”  ÌC ‘”  ÌD ‘”  ÌE ‘”  ÌF ‘”  ÌG ‘”  ÌH ‘”  ÌI ‘”  ÌJ ‘”  ÌK ‘”  ÌL ‘”  ÌM ‘”  ÌN ‘”  ÌO ‘”  ÌP ‘”  ÌQ ‘”  ÌR ‘”  ÌS ‘”  ÌT ‘”  ÌU ‘”  ÌV ‘”  ÌW ‘”  ÌX ‘”  ÌY ‘”  ÌZ ‘”  Ì[ ‘”  Ì\ ‘”  Ì] ‘”  Ì^ ‘”  Ì_ ‘”  Ì` ‘”  Ìa ‘”  Ìb ‘”  Ìc ‘”  Ìd ‘”  Ìe ‘”  Ìf ‘”  Ìg ‘”  Ìh ‘”  Ìi ‘”  Ìj ‘”  Ìk ‘”  Ìl ‘”  Ìm ‘”  Ìn ‘”  Ìo ‘”  Ìp ‘”  Ìq ‘”  Ìr ‘”  Ìs ‘”  Ìt ‘”  Ìu ‘”  Ìv ‘”  Ìw ‘”  Ìx ‘”  Ìy ‘”  Ìz ‘”  Ì{ ‘”  Ì| ‘”  Ì} ‘”  Ì~ ‘”  Ì ‘”  Ì€ ‘”  Ì ‘”  Ì‚ ‘”  Ìƒ ‘”  Ì„ ‘”  Ì… ‘”  Ì† ‘”  Ì‡ ‘”  Ìˆ ‘”  Ì‰ ‘”  ÌŠ ‘”  Ì‹ ‘”  ÌŒ ‘”  Ì ‘”  Ì ‘”  Ì ‘”  Ì ‘”  Ì‘ ‘”  Ì’ ‘”  Ì“ ‘”  Ì” ‘”  Ì• ‘”  Ì– ‘”  Ì— ‘”  Ì˜ ‘”  Ì™ ‘”  Ìš ‘”  Ì› ‘”  Ìœ ‘”  Ì ‘”  Ì ‘”  ÌŸ ‘”  Ì  ‘”  Ì¡ ‘”  Ì¢ ‘”  Ì£ ‘”  Ì¤ ‘”  Ì¥ ‘”  Ì¦ ‘”  Ì§ ‘”  Ì¨ ‘”  Ì© ‘”  Ìª ‘”  Ì« ‘”  Ì¬ ‘”  Ì­ ‘”  Ì® ‘”  Ì¯ ‘”  Ì° ‘”  Ì± ‘”  Ì² ‘”  Ì³ ‘”  Ì´ ‘”  Ìµ ‘”  Ì¶ ‘”  Ì· ‘”  Ì¸ ‘”  Ì¹ ‘”  Ìº ‘”  Ì» ‘”  Ì¼ ‘”  Ì½ ‘”  Ì¾ ‘”  Ì¿ ‘”  ÌÀ ‘”  ÌÁ ‘”  ÌÂ ‘”  ÌÃ ‘”  ÌÄ ‘”  ÌÅ ‘”  ÌÆ ‘”  ÌÇ ‘”  ÌÈ ‘”  ÌÉ ‘”  ÌÊ ‘”  ÌË ‘”  ÌÌ ‘”  ÌÍ ‘”  ÌÎ ‘”  ÌÏ ‘”  ÌĞ ‘”  ÌÑ ‘”  ÌÒ ‘”  ÌÓ ‘”  ÌÔ ‘”  ÌÕ ‘”  ÌÖ ‘”  Ì× ‘”  ÌØ ‘”  ÌÙ ‘”  ÌÚ ‘”  ÌÛ ‘”  ÌÜ ‘”  Ìİ ‘”  ÌŞ ‘”  Ìß ‘”  Ìà ‘”  Ìá ‘”  Ìâ ‘”  Ìã ‘”  Ìä ‘”  Ìå ‘”  Ìæ ‘”  Ìç ‘”  Ìè ‘”  Ìé ‘”  Ìê ‘”  Ìë ‘”  Ìì ‘”  Ìí ‘”  Ìî ‘”  Ìï ‘”  Ìğ ‘”  Ìñ ‘”  Ìò ‘”  Ìó ‘”  Ìô ‘”  Ìõ ‘”  Ìö ‘”  Ì÷ ‘”  Ìø ‘”  Ìù ‘”  Ìú ‘”  Ìû ‘”  Ìü ‘”  Ìı ‘”  Ìş ‘”  Ìÿ ‘”  Í  ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í	 ‘”  Í
+ ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í  ‘”  Í! ‘”  Í" ‘”  Í# ‘”  Í$ ‘”  Í% ‘”  Í& ‘”  Í' ‘”  Í( ‘”  Í) ‘”  Í* ‘”  Í+ ‘”  Í, ‘”  Í- ‘”  Í. ‘”  Í/ ‘”  Í0 ‘”  Í1 ‘”  Í2 ‘”  Í3 ‘”  Í4 ‘”  Í5 ‘”  Í6 ‘”  Í7 ‘”  Í8 ‘”  Í9 ‘”  Í: ‘”  Í; ‘”  Í< ‘”  Í= ‘”  Í> ‘”  Í? ‘”  Í@ ‘”  ÍA ‘”  ÍB ‘”  ÍC ‘”  ÍD ‘”  ÍE ‘”  ÍF ‘”  ÍG ‘”  ÍH ‘”  ÍI ‘”  ÍJ ‘”  ÍK ‘”  ÍL ‘”  ÍM ‘”  ÍN ‘”  ÍO ‘”  ÍP ‘”  ÍQ ‘”  ÍR ‘”  ÍS ‘”  ÍT ‘”  ÍU ‘”  ÍV ‘”  ÍW ‘”  ÍX ‘”  ÍY ‘”  ÍZ ‘”  Í[ ‘”  Í\ ‘”  Í] ‘”  Í^ ‘”  Í_ ‘”  Í` ‘”  Ía ‘”  Íb ‘”  Íc ‘”  Íd ‘”  Íe ‘”  Íf ‘”  Íg ‘”  Íh ‘”  Íi ‘”  Íj ‘”  Ík ‘”  Íl ‘”  Ím ‘”  Ín ‘”  Ío ‘”  Íp ‘”  Íq ‘”  Ír ‘”  Ís ‘”  Ít ‘”  Íu ‘”  Ív ‘”  Íw ‘”  Íx ‘”  Íy ‘”  Íz ‘”  Í{ ‘”  Í| ‘”  Í} ‘”  Í~ ‘”  Í ‘”  Í€ ‘”  Í ‘”  Í‚ ‘”  Íƒ ‘”  Í„ ‘”  Í… ‘”  Í† ‘”  Í‡ ‘”  Íˆ ‘”  Í‰ ‘”  ÍŠ ‘”  Í‹ ‘”  ÍŒ ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í‘ ‘”  Í’ ‘”  Í“ ‘”  Í” ‘”  Í• ‘”  Í– ‘”  Í— ‘”  Í˜ ‘”  Í™ ‘”  Íš ‘”  Í› ‘”  Íœ ‘”  Í ‘”  Í ‘”  ÍŸ ‘”  Í  ‘”  Í¡ ‘”  Í¢ ‘”  Í£ ‘”  Í¤ ‘”  Í¥ ‘”  Í¦ ‘”  Í§ ‘”  Í¨ ‘”  Í© ‘”  Íª ‘”  Í« ‘”  Í¬ ‘”  Í­ ‘”  Í® ‘”  Í¯ ‘”  Í° ‘”  Í± ‘”  Í² ‘”  Í³ ‘”  Í´ ‘”  Íµ ‘”  Í¶ ‘”  Í· ‘”  Í¸ ‘”  Í¹ ‘”  Íº ‘”  Í» ‘”  Í¼ ‘”  Í½ ‘”  Í¾ ‘”  Í¿ ‘”  ÍÀ ‘”  ÍÁ ‘”  ÍÂ ‘”  ÍÃ ‘”  ÍÄ ‘”  ÍÅ ‘”  ÍÆ ‘”  ÍÇ ‘”  ÍÈ ‘”  ÍÉ ‘”  ÍÊ ‘”  ÍË ‘”  ÍÌ ‘”  ÍÍ ‘”  ÍÎ ‘”  ÍÏ ‘”  ÍĞ ‘”  ÍÑ ‘”  ÍÒ ‘”  ÍÓ ‘”  ÍÔ ‘”  ÍÕ ‘”  ÍÖ ‘”  Í× ‘”  ÍØ ‘”  ÍÙ ‘”  ÍÚ ‘”  ÍÛ ‘”  ÍÜ ‘”  Íİ ‘”  ÍŞ ‘”  Íß ‘”  Íà ‘”  Íá ‘”  Íâ ‘”  Íã ‘”  Íä ‘”  Íå ‘”  Íæ ‘”  Íç ‘”  Íè ‘”  Íé ‘”  Íê ‘”  Íë ‘”  Íì ‘”  Íí ‘”  Íî ‘”  Íï ‘”  Íğ ‘”  Íñ ‘”  Íò ‘”  Íó ‘”  Íô ‘”  Íõ ‘”  Íö ‘”  Í÷ ‘”  Íø ‘”  Íù ‘”  Íú ‘”  Íû ‘”  Íü ‘”  Íı ‘”  Íş ‘”  Íÿ ‘”  Í  ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í	 ‘”  Í
+ ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í ‘”  Í  ‘”  Í! ‘”  Í" ÂÔ  ÔrG”²dynamicImportCache¹exportAllDeclarationCache»exportNamedDeclarationCache«importCache“ÔrH•¤type¥start£endªspecifiers¦source±ImportDeclarationÌ€Ìº‘ÔrI•¤type¥start£end¨imported¥local¯ImportSpecifierÌ‰Ì—ÔrJ”¤type¥start£end¤nameªIdentifierÌ‰Ì—®ActionExecutorJªIdentifierÌ‰Ì—®ActionExecutorÔrK•¤type¥start£end¥value£raw§LiteralÌŸÌ¹¸../common/ActionExecutorº'../common/ActionExecutor'H±ImportDeclarationÌ¼Í ‘I¯ImportSpecifierÌÅÌØJªIdentifierÌÅÌØ³ObservationProviderJªIdentifierÌÅÌØ³ObservationProviderK§LiteralÌàÌÿ½../common/ObservationProvider¿'../common/ObservationProvider'H±ImportDeclarationÍÍ:‘I¯ImportSpecifierÍÍJªIdentifierÍÍ­WsAgentClientJªIdentifierÍÍ­WsAgentClientK§LiteralÍ Í9·../common/WsAgentClient¹'../common/WsAgentClient'

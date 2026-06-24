@@ -1,0 +1,5 @@
+{
+  "entry\\src\\main\\ets\\common\\WsAgentClient.ets": [
+    "ohos.net.webSocket"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "Local Agent"
+    },
+    {
+      "name": "entry_desc",
+      "value": "OpenHarmony local proxy for GUI-Agent experiments."
+    },
+    {
+      "name": "entryability_desc",
+      "value": "Local proxy ability."
+    }
+  ]
+}

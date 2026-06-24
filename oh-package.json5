@@ -1,0 +1,8 @@
+{
+  "modelVersion": "5.0.0",
+  "name": "openharmony_local_agent",
+  "version": "1.0.0",
+  "description": "A lightweight OpenHarmony local proxy app for GUI-Agent endpoint experiments.",
+  "dependencies": {},
+  "devDependencies": {}
+}

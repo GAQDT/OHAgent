@@ -1,0 +1,38 @@
+{
+  "HVIGOR_OHOS_PLUGIN": {
+    "MODULES": [
+      {
+        "MODULE_NAME": "1043bfc77febe75fafec0c4309faccf1",
+        "API_TYPE": "stageMode",
+        "INCREMENTAL_TASKS": {
+          "COMPILE_ARKTS": true
+        }
+      }
+    ],
+    "BUILD_MODE": "debug"
+  },
+  "HVIGOR": {
+    "IS_INCREMENTAL": true,
+    "IS_DAEMON": false,
+    "IS_PARALLEL": true,
+    "IS_HVIGORFILE_TYPE_CHECK": false,
+    "TASK_TIME": {
+      "1043bfc77febe75fafec0c4309faccf1": {
+        "ConfigureCmake": 684500,
+        "PreCheckSyscap": 487900,
+        "GeneratePkgContextInfo": 778700,
+        "ProcessIntegratedHsp": 3433000,
+        "BuildNativeWithCmake": 487000,
+        "BuildNativeWithNinja": 1848700,
+        "BuildJS": 11135300,
+        "CompileArkTS": 9141708800,
+        "PackageHap": 727966200,
+        "SignHap": 2912500,
+        "CollectDebugSymbol": 5755800,
+        "assembleHap": 263900
+      }
+    },
+    "BUILD_ID": "202606241251283860",
+    "TOTAL_TIME": 13963081400
+  }
+}
