@@ -77,20 +77,12 @@ struct Index {
           this.taskText = value;
         })
 
-      Row({ space: 8 }) {
-        TextInput({ text: this.maxStepsText, placeholder: 'Max steps' })
-          .layoutWeight(1)
-          .height(42)
-          .onChange((value: string) => {
-            this.maxStepsText = value;
-          })
-        Button('Submit')
-          .height(42)
-          .onClick(() => {
-            this.submitTask();
-          })
-      }
-      .width('100%')
+      Button('Submit')
+        .height(42)
+        .width('100%')
+        .onClick(() => {
+          this.submitTask();
+        })
 
       Text('Agent Output')
         .fontSize(15)
@@ -144,6 +136,21 @@ struct Index {
         .onChange((value: string) => {
           this.deviceId = value;
         })
+
+      Row({ space: 12 }) {
+        Text('Max Steps')
+          .fontSize(14)
+          .fontColor('#344054')
+          .layoutWeight(1)
+        TextInput({ text: this.maxStepsText, placeholder: '20' })
+          .width(120)
+          .height(44)
+          .onChange((value: string) => {
+            this.maxStepsText = value;
+          })
+      }
+      .width('100%')
+      .alignItems(VerticalAlign.Center)
 
       Row({ space: 8 }) {
         Button('Connect')

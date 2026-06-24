@@ -9,10 +9,10 @@
     "Blank",
     "Button",
     "TextArea",
-    "TextInput",
     "List",
     "ForEach",
     "ListItem",
+    "TextInput",
     "Toggle",
     "Checkbox",
     "If"

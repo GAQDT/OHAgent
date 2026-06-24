@@ -1,5 +1,17 @@
 {
+  "entry\\src\\main\\ets\\entryability\\EntryAbility.ets": [
+    "ohos.app.ability.UIAbility"
+  ],
+  "entry\\src\\main\\ets\\common\\ActionExecutor.ets": [
+    "ohos.multimodalInput.inputEventClient",
+    "ohos.multimodalInput.touchEvent",
+    "ohos.multimodalInput.keyCode"
+  ],
   "entry\\src\\main\\ets\\common\\WsAgentClient.ets": [
     "ohos.net.webSocket"
+  ],
+  "entry\\src\\main\\ets\\common\\ObservationProvider.ets": [
+    "ohos.screenshot",
+    "ohos.multimedia.image"
   ]
 }

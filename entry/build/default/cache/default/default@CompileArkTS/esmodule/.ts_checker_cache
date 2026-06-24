@@ -16,7 +16,8 @@
         "D:\\codes\\CSDI\\OpenHarmonyLocalAgent\\entry\\src\\main\\ets\\entryability\\EntryAbility.ets",
         "D:\\codes\\CSDI\\SDK\\windows\\ets\\api\\application\\UIAbilityContext.d.ts",
         "D:\\codes\\CSDI\\SDK\\windows\\ets\\api\\@ohos.app.ability.AbilityLifecycleCallback.d.ts",
-        "D:\\codes\\CSDI\\SDK\\windows\\ets\\api\\application\\ServiceExtensionContext.d.ts"
+        "D:\\codes\\CSDI\\SDK\\windows\\ets\\api\\application\\ServiceExtensionContext.d.ts",
+        "D:\\codes\\CSDI\\OHAgent\\entry\\src\\main\\ets\\entryability\\EntryAbility.ets"
       ],
       "error": false
     },
@@ -43,7 +44,9 @@
         "D:\\codes\\CSDI\\SDK\\windows\\ets\\build-tools\\ets-loader\\declarations\\form_component.d.ts",
         "D:\\codes\\CSDI\\SDK\\windows\\ets\\build-tools\\ets-loader\\declarations\\ui_extension_component.d.ts",
         "D:\\codes\\CSDI\\SDK\\windows\\ets\\build-tools\\ets-loader\\declarations\\isolated_component.d.ts",
-        "D:\\codes\\CSDI\\OpenHarmonyLocalAgent\\entry\\src\\main\\ets\\common\\ActionExecutor.ets"
+        "D:\\codes\\CSDI\\OpenHarmonyLocalAgent\\entry\\src\\main\\ets\\common\\ActionExecutor.ets",
+        "D:\\codes\\CSDI\\OHAgent\\entry\\src\\main\\ets\\entryability\\EntryAbility.ets",
+        "D:\\codes\\CSDI\\OHAgent\\entry\\src\\main\\ets\\common\\ActionExecutor.ets"
       ],
       "error": false
     },
@@ -65,7 +68,8 @@
         "D:\\codes\\CSDI\\SDK\\windows\\ets\\component\\navigation.d.ts",
         "D:\\codes\\CSDI\\SDK\\windows\\ets\\api\\@ohos.ability.featureAbility.d.ts",
         "D:\\codes\\CSDI\\SDK\\windows\\ets\\build-tools\\ets-loader\\declarations\\folder_stack.d.ts",
-        "D:\\codes\\CSDI\\SDK\\windows\\ets\\build-tools\\ets-loader\\declarations\\navigation.d.ts"
+        "D:\\codes\\CSDI\\SDK\\windows\\ets\\build-tools\\ets-loader\\declarations\\navigation.d.ts",
+        "D:\\codes\\CSDI\\OHAgent\\entry\\src\\main\\ets\\entryability\\EntryAbility.ets"
       ],
       "error": false
     },
@@ -353,7 +357,8 @@
         "D:\\codes\\CSDI\\SDK\\windows\\ets\\build-tools\\ets-loader\\declarations\\image.d.ts",
         "D:\\codes\\CSDI\\SDK\\windows\\ets\\api\\@ohos.web.webview.d.ts",
         "D:\\codes\\CSDI\\OpenHarmonyLocalAgent\\entry\\src\\main\\ets\\common\\ObservationProvider.ets",
-        "D:\\codes\\CSDI\\SDK\\windows\\ets\\api\\@ohos.screenshot.d.ts"
+        "D:\\codes\\CSDI\\SDK\\windows\\ets\\api\\@ohos.screenshot.d.ts",
+        "D:\\codes\\CSDI\\OHAgent\\entry\\src\\main\\ets\\common\\ObservationProvider.ets"
       ],
       "error": false
     },
@@ -902,7 +907,9 @@
       "parent": [
         "D:\\codes\\CSDI\\SDK\\windows\\ets\\api\\@ohos.arkui.UIContext.d.ts",
         "D:\\codes\\CSDI\\OpenHarmonyLocalAgent\\entry\\src\\main\\ets\\pages\\Index.ets",
-        "D:\\codes\\CSDI\\OpenHarmonyLocalAgent\\entry\\src\\main\\ets\\common\\ActionExecutor.ets"
+        "D:\\codes\\CSDI\\OpenHarmonyLocalAgent\\entry\\src\\main\\ets\\common\\ActionExecutor.ets",
+        "D:\\codes\\CSDI\\OHAgent\\entry\\src\\main\\ets\\pages\\Index.ets",
+        "D:\\codes\\CSDI\\OHAgent\\entry\\src\\main\\ets\\common\\ActionExecutor.ets"
       ],
       "error": false
     },
@@ -2123,7 +2130,8 @@
         "D:\\codes\\CSDI\\SDK\\windows\\ets\\api\\@ohos.multimodalInput.touchEvent.d.ts"
       ],
       "parent": [
-        "D:\\codes\\CSDI\\OpenHarmonyLocalAgent\\entry\\src\\main\\ets\\common\\ActionExecutor.ets"
+        "D:\\codes\\CSDI\\OpenHarmonyLocalAgent\\entry\\src\\main\\ets\\common\\ActionExecutor.ets",
+        "D:\\codes\\CSDI\\OHAgent\\entry\\src\\main\\ets\\common\\ActionExecutor.ets"
       ],
       "error": false
     },
@@ -2134,7 +2142,8 @@
       ],
       "parent": [
         "D:\\codes\\CSDI\\OpenHarmonyLocalAgent\\entry\\src\\main\\ets\\common\\ActionExecutor.ets",
-        "D:\\codes\\CSDI\\SDK\\windows\\ets\\api\\@ohos.multimodalInput.inputEventClient.d.ts"
+        "D:\\codes\\CSDI\\SDK\\windows\\ets\\api\\@ohos.multimodalInput.inputEventClient.d.ts",
+        "D:\\codes\\CSDI\\OHAgent\\entry\\src\\main\\ets\\common\\ActionExecutor.ets"
       ],
       "error": false
     },
@@ -2143,7 +2152,8 @@
       "children": [],
       "parent": [
         "D:\\codes\\CSDI\\OpenHarmonyLocalAgent\\entry\\src\\main\\ets\\common\\ActionExecutor.ets",
-        "D:\\codes\\CSDI\\SDK\\windows\\ets\\api\\@ohos.multimodalInput.mouseEvent.d.ts"
+        "D:\\codes\\CSDI\\SDK\\windows\\ets\\api\\@ohos.multimodalInput.mouseEvent.d.ts",
+        "D:\\codes\\CSDI\\OHAgent\\entry\\src\\main\\ets\\common\\ActionExecutor.ets"
       ],
       "error": false
     },
@@ -2174,7 +2184,8 @@
         "D:\\codes\\CSDI\\SDK\\windows\\ets\\api\\@ohos.multimedia.image.d.ts"
       ],
       "parent": [
-        "D:\\codes\\CSDI\\OpenHarmonyLocalAgent\\entry\\src\\main\\ets\\common\\ObservationProvider.ets"
+        "D:\\codes\\CSDI\\OpenHarmonyLocalAgent\\entry\\src\\main\\ets\\common\\ObservationProvider.ets",
+        "D:\\codes\\CSDI\\OHAgent\\entry\\src\\main\\ets\\common\\ObservationProvider.ets"
       ],
       "error": false
     },
@@ -2193,7 +2204,94 @@
         "D:\\codes\\CSDI\\SDK\\windows\\ets\\api\\@ohos.net.connection.d.ts"
       ],
       "parent": [
-        "D:\\codes\\CSDI\\OpenHarmonyLocalAgent\\entry\\src\\main\\ets\\common\\WsAgentClient.ets"
+        "D:\\codes\\CSDI\\OpenHarmonyLocalAgent\\entry\\src\\main\\ets\\common\\WsAgentClient.ets",
+        "D:\\codes\\CSDI\\OHAgent\\entry\\src\\main\\ets\\common\\WsAgentClient.ets"
+      ],
+      "error": false
+    },
+    "D:\\codes\\CSDI\\OHAgent\\entry\\src\\main\\ets\\entryability\\EntryAbility.ets": {
+      "mtimeMs": 1781606633087.958,
+      "children": [
+        "D:\\codes\\CSDI\\SDK\\windows\\ets\\api\\@ohos.app.ability.UIAbility.d.ts",
+        "D:\\codes\\CSDI\\SDK\\windows\\ets\\api\\@ohos.app.ability.Want.d.ts",
+        "D:\\codes\\CSDI\\SDK\\windows\\ets\\api\\@ohos.window.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "D:\\codes\\CSDI\\OHAgent\\entry\\src\\main\\ets\\common\\ActionExecutor.ets": {
+      "mtimeMs": 1782214620505.6123,
+      "children": [
+        "D:\\codes\\CSDI\\SDK\\windows\\ets\\api\\@ohos.multimodalInput.inputEventClient.d.ts",
+        "D:\\codes\\CSDI\\SDK\\windows\\ets\\api\\@ohos.multimodalInput.touchEvent.d.ts",
+        "D:\\codes\\CSDI\\SDK\\windows\\ets\\api\\@ohos.multimodalInput.keyCode.d.ts",
+        "D:\\codes\\CSDI\\SDK\\windows\\ets\\api\\@ohos.app.ability.common.d.ts",
+        "D:\\codes\\CSDI\\SDK\\windows\\ets\\api\\@ohos.app.ability.Want.d.ts",
+        "D:\\codes\\CSDI\\OHAgent\\entry\\src\\main\\ets\\common\\AgentTypes.ets"
+      ],
+      "parent": [
+        "D:\\codes\\CSDI\\OHAgent\\entry\\src\\main\\ets\\pages\\Index.ets"
+      ],
+      "error": true,
+      "errorCodes": [
+        28007
+      ]
+    },
+    "D:\\codes\\CSDI\\OHAgent\\entry\\src\\main\\ets\\common\\AgentTypes.ets": {
+      "mtimeMs": 1782276676866.0417,
+      "children": [],
+      "parent": [
+        "D:\\codes\\CSDI\\OHAgent\\entry\\src\\main\\ets\\pages\\Index.ets",
+        "D:\\codes\\CSDI\\OHAgent\\entry\\src\\main\\ets\\common\\ActionExecutor.ets",
+        "D:\\codes\\CSDI\\OHAgent\\entry\\src\\main\\ets\\common\\ObservationProvider.ets",
+        "D:\\codes\\CSDI\\OHAgent\\entry\\src\\main\\ets\\common\\WsAgentClient.ets"
+      ],
+      "error": false
+    },
+    "D:\\codes\\CSDI\\OHAgent\\entry\\src\\main\\ets\\common\\ObservationProvider.ets": {
+      "mtimeMs": 1781612679207.4287,
+      "children": [
+        "D:\\codes\\CSDI\\SDK\\windows\\ets\\api\\@ohos.screenshot.d.ts",
+        "D:\\codes\\CSDI\\SDK\\windows\\ets\\api\\@ohos.multimedia.image.d.ts",
+        "D:\\codes\\CSDI\\OHAgent\\entry\\src\\main\\ets\\common\\AgentTypes.ets",
+        "D:\\codes\\CSDI\\OHAgent\\entry\\src\\main\\ets\\common\\Base64.ets"
+      ],
+      "parent": [
+        "D:\\codes\\CSDI\\OHAgent\\entry\\src\\main\\ets\\pages\\Index.ets"
+      ],
+      "error": true,
+      "errorCodes": [
+        28007
+      ]
+    },
+    "D:\\codes\\CSDI\\OHAgent\\entry\\src\\main\\ets\\common\\WsAgentClient.ets": {
+      "mtimeMs": 1782276676867.043,
+      "children": [
+        "D:\\codes\\CSDI\\SDK\\windows\\ets\\api\\@ohos.net.webSocket.d.ts",
+        "D:\\codes\\CSDI\\OHAgent\\entry\\src\\main\\ets\\common\\AgentTypes.ets"
+      ],
+      "parent": [
+        "D:\\codes\\CSDI\\OHAgent\\entry\\src\\main\\ets\\pages\\Index.ets"
+      ],
+      "error": false
+    },
+    "D:\\codes\\CSDI\\OHAgent\\entry\\src\\main\\ets\\pages\\Index.ets": {
+      "mtimeMs": 1782285337397.3765,
+      "children": [
+        "D:\\codes\\CSDI\\OHAgent\\entry\\src\\main\\ets\\common\\ActionExecutor.ets",
+        "D:\\codes\\CSDI\\OHAgent\\entry\\src\\main\\ets\\common\\AgentTypes.ets",
+        "D:\\codes\\CSDI\\OHAgent\\entry\\src\\main\\ets\\common\\ObservationProvider.ets",
+        "D:\\codes\\CSDI\\OHAgent\\entry\\src\\main\\ets\\common\\WsAgentClient.ets",
+        "D:\\codes\\CSDI\\SDK\\windows\\ets\\api\\@ohos.app.ability.common.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "D:\\codes\\CSDI\\OHAgent\\entry\\src\\main\\ets\\common\\Base64.ets": {
+      "mtimeMs": 1781612679205.9326,
+      "children": [],
+      "parent": [
+        "D:\\codes\\CSDI\\OHAgent\\entry\\src\\main\\ets\\common\\ObservationProvider.ets"
       ],
       "error": false
     }

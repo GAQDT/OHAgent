@@ -251,26 +251,14 @@ class Index extends ViewPU {
             });
         }, TextArea);
         this.observeComponentCreation2((elmtId, isInitialRender) => {
-            Row.create({ space: 8 });
-            Row.width('100%');
-        }, Row);
-        this.observeComponentCreation2((elmtId, isInitialRender) => {
-            TextInput.create({ text: this.maxStepsText, placeholder: 'Max steps' });
-            TextInput.layoutWeight(1);
-            TextInput.height(42);
-            TextInput.onChange((value: string) => {
-                this.maxStepsText = value;
-            });
-        }, TextInput);
-        this.observeComponentCreation2((elmtId, isInitialRender) => {
             Button.createWithLabel('Submit');
             Button.height(42);
+            Button.width('100%');
             Button.onClick(() => {
                 this.submitTask();
             });
         }, Button);
         Button.pop();
-        Row.pop();
         this.observeComponentCreation2((elmtId, isInitialRender) => {
             Text.create('Agent Output');
             Text.fontSize(15);
@@ -360,6 +348,27 @@ class Index extends ViewPU {
                 this.deviceId = value;
             });
         }, TextInput);
+        this.observeComponentCreation2((elmtId, isInitialRender) => {
+            Row.create({ space: 12 });
+            Row.width('100%');
+            Row.alignItems(VerticalAlign.Center);
+        }, Row);
+        this.observeComponentCreation2((elmtId, isInitialRender) => {
+            Text.create('Max Steps');
+            Text.fontSize(14);
+            Text.fontColor('#344054');
+            Text.layoutWeight(1);
+        }, Text);
+        Text.pop();
+        this.observeComponentCreation2((elmtId, isInitialRender) => {
+            TextInput.create({ text: this.maxStepsText, placeholder: '20' });
+            TextInput.width(120);
+            TextInput.height(44);
+            TextInput.onChange((value: string) => {
+                this.maxStepsText = value;
+            });
+        }, TextInput);
+        Row.pop();
         this.observeComponentCreation2((elmtId, isInitialRender) => {
             Row.create({ space: 8 });
             Row.width('100%');
