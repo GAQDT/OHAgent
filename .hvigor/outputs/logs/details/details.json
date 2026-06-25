@@ -18,36 +18,23 @@
     "IS_HVIGORFILE_TYPE_CHECK": false,
     "TASK_TIME": {
       "1043bfc77febe75fafec0c4309faccf1": {
-        "PreBuild": 446217300,
-        "GenerateMetadata": 12489000,
-        "ConfigureCmake": 930800,
-        "MergeProfile": 53085200,
-        "CreateBuildProfile": 9877400,
-        "PreCheckSyscap": 1274200,
-        "GeneratePkgContextInfo": 1781300,
-        "ProcessIntegratedHsp": 6997100,
-        "BuildNativeWithCmake": 1112500,
-        "MakePackInfo": 17296200,
-        "ProcessProfile": 348907200,
-        "ProcessRouterMap": 13852700,
-        "BuildNativeWithNinja": 6068000,
-        "ProcessResource": 33590300,
-        "GenerateLoaderJson": 97259100,
-        "CompileResource": 464104300,
-        "BuildJS": 26778500,
-        "SyscapTransform": 4995298900,
-        "ProcessLibs": 5450069600,
-        "DoNativeStrip": 944710900,
-        "CacheNativeLibs": 5576620800,
-        "CompileArkTS": 28957091300,
-        "GeneratePkgModuleJson": 6036300,
-        "PackageHap": 1390113500,
-        "SignHap": 7372600,
-        "CollectDebugSymbol": 23595600,
-        "assembleHap": 801000
+        "ConfigureCmake": 1021800,
+        "PreCheckSyscap": 552700,
+        "GeneratePkgContextInfo": 1110100,
+        "ProcessIntegratedHsp": 3111500,
+        "BuildNativeWithCmake": 1681000,
+        "BuildNativeWithNinja": 3241300,
+        "CompileResource": 398802900,
+        "BuildJS": 8610300,
+        "CompileArkTS": 10512552900,
+        "GeneratePkgModuleJson": 3125000,
+        "PackageHap": 795558200,
+        "SignHap": 2459600,
+        "CollectDebugSymbol": 5668200,
+        "assembleHap": 853100
       }
     },
-    "BUILD_ID": "202606241515598230",
-    "TOTAL_TIME": 44800987500
+    "BUILD_ID": "202606242100407420",
+    "TOTAL_TIME": 17420815900
   }
 }

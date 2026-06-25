@@ -10060,3 +10060,1595 @@ at D:\codes\CSDI\OHAgent\entry\build\default\intermediates\res\default\opt-compr
 [2026-06-24T15:16:44.773] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:D:\codes\CSDI\OHAgent\entry\src\main\ets cache by regenerate.
 [2026-06-24T15:16:44.785] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:D:\codes\CSDI\OHAgent\entry\build\default\generated\profile\default\BuildProfile.ets cache by regenerate.
 [2026-06-24T15:16:45.124] [DEBUG] debug-file - worker[4] exits with exit code 1.
+[2026-06-24T17:30:23.412] [DEBUG] debug-file - env: nodejsVersion=v18.20.1
+[2026-06-24T17:30:25.977] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: true,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: false,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' }
+}
+[2026-06-24T17:30:26.075] [DEBUG] debug-file - hvigorfile, resolving D:\codes\CSDI\OHAgent\hvigorfile.js
+[2026-06-24T17:30:37.684] [DEBUG] debug-file - hvigorfile, require result:  [Function: appTasks]
+[2026-06-24T17:30:38.180] [DEBUG] debug-file - Start initialize project's product build option map with build mode debug.
+[2026-06-24T17:30:38.203] [DEBUG] debug-file - Product 'default' using build option: {
+  "debuggable": true
+} in this build.
+[2026-06-24T17:30:38.290] [DEBUG] debug-file - Start recording SDK configuration permission data.
+[2026-06-24T17:30:38.478] [DEBUG] debug-file - Project task initialization takes 120 ms 
+[2026-06-24T17:30:38.522] [DEBUG] debug-file - hvigorfile, resolving D:\codes\CSDI\OHAgent\entry\hvigorfile.js
+[2026-06-24T17:30:38.573] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=entry, buildMode=debug
+[2026-06-24T17:30:38.604] [DEBUG] debug-file - Module entry task initialization takes 14 ms 
+[2026-06-24T17:30:38.620] [DEBUG] debug-file - project has submodules:entry
+[2026-06-24T17:30:38.698] [DEBUG] debug-file - Configuration task cost before running: 12 s 793 ms 
+[2026-06-24T17:30:38.708] [DEBUG] debug-file - Since there is no instance or instance is terminated, create a new worker pool.
+[2026-06-24T17:30:38.714] [DEBUG] debug-file - Create  resident worker with id: 0.
+[2026-06-24T17:30:39.145] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:38.746] [DEBUG] debug-file - Executing task :entry:default@PreBuild
+[2026-06-24T17:30:39.150] [DEBUG] debug-file - Executing task :entry:default@GenerateMetadata
+[2026-06-24T17:30:39.174] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:39.186] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:39.218] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:39.223] [DEBUG] debug-file - Executing task :entry:default@CreateBuildProfile
+[2026-06-24T17:30:39.252] [DEBUG] debug-file - Executing task :entry:default@PreCheckSyscap
+[2026-06-24T17:30:39.247] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:39.263] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:39.284] [DEBUG] debug-file - Executing task :entry:default@GeneratePkgContextInfo
+[2026-06-24T17:30:39.296] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:39.305] [DEBUG] debug-file - Executing task :entry:default@ProcessIntegratedHsp
+[2026-06-24T17:30:39.325] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:39.331] [DEBUG] debug-file - Executing task :entry:default@BuildNativeWithCmake
+[2026-06-24T17:30:39.348] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:39.353] [DEBUG] debug-file - Executing task :entry:default@MakePackInfo
+[2026-06-24T17:30:39.382] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:39.389] [DEBUG] debug-file - Executing task :entry:default@SyscapTransform
+[2026-06-24T17:30:39.472] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:39.992] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:39.974] [DEBUG] debug-file - 12.0.6.0
+[2026-06-24T17:30:40.000] [DEBUG] debug-file - Executing task :entry:default@ProcessRouterMap
+[2026-06-24T17:30:40.027] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:40.032] [DEBUG] debug-file - Executing task :entry:default@BuildNativeWithNinja
+[2026-06-24T17:30:40.050] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:40.095] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:40.108] [DEBUG] debug-file - Executing task :entry:default@GenerateLoaderJson
+[2026-06-24T17:30:40.159] [DEBUG] debug-file - entry:default@GenerateLoaderJson is not up-to-date, since the input file 'D:\codes\CSDI\OHAgent\entry\build\default\intermediates\router_map\default\temp-router-map.json' has been changed.
+[2026-06-24T17:30:40.201] [INFO] debug-file - Finished :entry:default@GenerateLoaderJson... after 74 ms 
+[2026-06-24T17:30:40.182] [DEBUG] debug-file - entry : default@GenerateLoaderJson cost memory 0.9981765747070312
+[2026-06-24T17:30:40.210] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:40.215] [DEBUG] debug-file - Executing task :entry:default@ProcessLibs
+[2026-06-24T17:30:40.239] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:23.425] [DEBUG] debug-file - env: hvigor-config.json5 content = { modelVersion: '5.0.0', dependencies: {} }
+[2026-06-24T17:30:40.458] [DEBUG] debug-file - Use tool [D:\codes\CSDI\SDK\windows\13\toolchains\restool.exe]
+ [
+  'D:\\codes\\CSDI\\SDK\\windows\\13\\toolchains\\restool.exe',
+  '-l',
+  'D:\\codes\\CSDI\\OHAgent\\entry\\build\\default\\intermediates\\res\\default\\resConfig.json'
+]
+[2026-06-24T17:30:40.250] [DEBUG] debug-file - Executing task :entry:default@CompileResource
+[2026-06-24T17:30:25.999] [DEBUG] debug-file - Cache service initialization finished in 21 ms 
+[2026-06-24T17:30:37.685] [DEBUG] debug-file - hvigorfile, binding system plugins [Function: appTasks]
+[2026-06-24T17:30:38.181] [DEBUG] debug-file - Picking option from product 'default' with build mode 'debug'.
+[2026-06-24T17:30:38.206] [DEBUG] debug-file - not found resModel json file in : D:\codes\CSDI\OHAgent\entry\src\ohosTest\module.json5
+[2026-06-24T17:30:38.339] [DEBUG] debug-file - Sdk init in 107 ms 
+[2026-06-24T17:30:38.479] [DEBUG] debug-file - hvigorfile, resolve finished D:\codes\CSDI\OHAgent\hvigorfile.js
+[2026-06-24T17:30:38.529] [DEBUG] debug-file - hvigorfile, require result:  [Function: hapTasks]
+[2026-06-24T17:30:38.574] [DEBUG] debug-file - Target 'default' config: {}
+[2026-06-24T17:30:38.604] [DEBUG] debug-file - hvigorfile, resolve finished D:\codes\CSDI\OHAgent\entry\hvigorfile.js
+[2026-06-24T17:30:38.628] [DEBUG] debug-file - start to load updatedOhPackageInfo to the disk
+[2026-06-24T17:30:38.709] [DEBUG] debug-file - Worker pool is initialized with config:  {
+  minPoolNum: 2,
+  maxPoolNum: undefined,
+  maxCoreSize: undefined,
+  cacheCapacity: undefined,
+  cacheTtl: undefined
+}
+[2026-06-24T17:30:38.724] [DEBUG] debug-file - Create  resident worker with id: 1.
+[2026-06-24T17:30:39.145] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:38.770] [DEBUG] debug-file - entry:default@PreBuild is not up-to-date, since the input file 'D:\codes\CSDI\OHAgent\entry\src\main\module.json5' has been changed.
+[2026-06-24T17:30:39.154] [DEBUG] debug-file - Task 'entry:default@GenerateMetadata' cost while wrapping incremental declarations: 4 ms 
+[2026-06-24T17:30:39.174] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:39.186] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:39.218] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:39.227] [DEBUG] debug-file - Task 'entry:default@CreateBuildProfile' cost while wrapping incremental declarations: 4 ms 
+[2026-06-24T17:30:39.252] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:39.247] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:39.263] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:39.284] [DEBUG] debug-file - Task 'entry:default@GeneratePkgContextInfo' cost while wrapping incremental declarations: 1 ms 
+[2026-06-24T17:30:39.296] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:39.311] [DEBUG] debug-file - entry:default@ProcessIntegratedHsp is not up-to-date, since the output file 'D:\codes\CSDI\OHAgent\build\cache\default\integrated_hsp\integratedHspCache.json' does not exist.
+[2026-06-24T17:30:39.325] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:39.331] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:39.348] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:39.360] [DEBUG] debug-file - entry:default@MakePackInfo is not up-to-date, since the input file 'D:\codes\CSDI\OHAgent\entry\src\main\module.json5' has been changed.
+[2026-06-24T17:30:39.382] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:39.389] [DEBUG] debug-file - File: 'D:\codes\CSDI\OHAgent\entry\src\main\syscap.json' from 'sysCapJsonPath' is not exists, just ignore.
+[2026-06-24T17:30:39.472] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:39.992] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:39.981] [DEBUG] debug-file - entry : default@ProcessProfile cost memory 2.1082534790039062
+[2026-06-24T17:30:40.009] [DEBUG] debug-file - entry:default@ProcessRouterMap is not up-to-date, since the input file 'D:\codes\CSDI\OHAgent\entry\src\main\module.json5' has been changed.
+[2026-06-24T17:30:40.027] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:40.032] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:40.050] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:40.095] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:40.160] [DEBUG] debug-file - Incremental task entry:default@GenerateLoaderJson pre-execution cost: 30 ms .
+[2026-06-24T17:30:40.182] [DEBUG] debug-file - runTaskFromQueue task cost before running: 14 s 278 ms 
+[2026-06-24T17:30:40.210] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:40.227] [DEBUG] debug-file - Incremental task entry:default@ProcessLibs pre-execution cost: 6 ms .
+[2026-06-24T17:30:40.239] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:23.431] [DEBUG] debug-file - env: daemon=false
+[2026-06-24T17:30:40.470] [DEBUG] debug-file - current process  memoryUsage: {
+  rss: 233848832,
+  heapTotal: 153956352,
+  heapUsed: 108084760,
+  external: 3171830,
+  arrayBuffers: 157892
+} os memoryUsage :11.838275909423828
+[2026-06-24T17:30:40.271] [DEBUG] debug-file - entry:default@CompileResource is not up-to-date, since the input file 'D:\codes\CSDI\OHAgent\entry\build\default\intermediates\process_profile\default\module.json' has been changed.
+[2026-06-24T17:30:38.182] [DEBUG] debug-file - Product 'default' build option: {}
+[2026-06-24T17:30:38.230] [DEBUG] debug-file - No signingConfig found, initRemoteHspCache failed.
+[2026-06-24T17:30:38.529] [DEBUG] debug-file - hvigorfile, binding system plugins [Function: hapTasks]
+[2026-06-24T17:30:38.574] [DEBUG] debug-file - Target 'ohosTest' config: {}
+[2026-06-24T17:30:38.651] [DEBUG] debug-file - load to the disk finished
+[2026-06-24T17:30:38.731] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:39.145] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T17:30:38.771] [DEBUG] debug-file - Incremental task entry:default@PreBuild pre-execution cost: 14 ms .
+[2026-06-24T17:30:39.156] [DEBUG] debug-file - entry:default@GenerateMetadata is not up-to-date, since the input file 'D:\codes\CSDI\OHAgent\entry\src\main\module.json5' has been changed.
+[2026-06-24T17:30:39.174] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T17:30:39.187] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T17:30:39.218] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T17:30:39.235] [DEBUG] debug-file - Incremental task entry:default@CreateBuildProfile pre-execution cost: 8 ms .
+[2026-06-24T17:30:39.252] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:39.248] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T17:30:39.263] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T17:30:39.284] [DEBUG] debug-file - entry : default@GeneratePkgContextInfo cost memory 0.02855682373046875
+[2026-06-24T17:30:39.296] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T17:30:39.311] [DEBUG] debug-file - Incremental task entry:default@ProcessIntegratedHsp pre-execution cost: 5 ms .
+[2026-06-24T17:30:39.325] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T17:30:39.331] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:39.348] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T17:30:39.361] [DEBUG] debug-file - Incremental task entry:default@MakePackInfo pre-execution cost: 5 ms .
+[2026-06-24T17:30:39.382] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T17:30:39.392] [DEBUG] debug-file - Task 'entry:default@SyscapTransform' cost while wrapping incremental declarations: 4 ms 
+[2026-06-24T17:30:39.472] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T17:30:39.992] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T17:30:39.981] [DEBUG] debug-file - runTaskFromQueue task cost before running: 14 s 77 ms 
+[2026-06-24T17:30:40.009] [DEBUG] debug-file - Incremental task entry:default@ProcessRouterMap pre-execution cost: 7 ms .
+[2026-06-24T17:30:40.027] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T17:30:40.032] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:40.050] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T17:30:40.095] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T17:30:40.210] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T17:30:40.227] [DEBUG] debug-file - entry : default@ProcessLibs cost memory 0.11301422119140625
+[2026-06-24T17:30:40.239] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T17:30:23.431] [DEBUG] debug-file - no-daemon, use the parent process.execArgv --max-old-space-size=8192,--expose-gc
+[2026-06-24T17:30:40.271] [DEBUG] debug-file - Incremental task entry:default@CompileResource pre-execution cost: 16 ms .
+[2026-06-24T17:30:38.182] [DEBUG] debug-file - End initialize project's product build option map with build mode 'debug'.
+[2026-06-24T17:30:38.575] [DEBUG] debug-file - Module 'entry' target 'default' build option: {
+  "debuggable": true,
+  "copyFrom": "default"
+}
+[2026-06-24T17:30:38.661] [DEBUG] debug-file - Module OHAgent Collected Dependency: 
+[2026-06-24T17:30:38.731] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:38.771] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:39.157] [DEBUG] debug-file - Incremental task entry:default@GenerateMetadata pre-execution cost: 2 ms .
+[2026-06-24T17:30:39.175] [DEBUG] debug-file - Executing task :entry:default@ConfigureCmake
+[2026-06-24T17:30:39.189] [DEBUG] debug-file - Executing task :entry:default@MergeProfile
+[2026-06-24T17:30:39.236] [DEBUG] debug-file - entry : default@CreateBuildProfile cost memory 0.09326934814453125
+[2026-06-24T17:30:39.252] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T17:30:39.285] [DEBUG] debug-file - runTaskFromQueue task cost before running: 13 s 380 ms 
+[2026-06-24T17:30:39.311] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:39.331] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T17:30:39.361] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:39.460] [DEBUG] debug-file - Incremental task entry:default@SyscapTransform pre-execution cost: 68 ms .
+[2026-06-24T17:30:39.476] [DEBUG] debug-file - Executing task :entry:default@ProcessProfile
+[2026-06-24T17:30:39.982] [INFO] debug-file - Finished :entry:default@ProcessProfile... after 506 ms 
+[2026-06-24T17:30:40.010] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:40.032] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T17:30:40.054] [DEBUG] debug-file - restool module names: entry; moduleName=entry, taskName=default@ProcessResource
+[2026-06-24T17:30:40.229] [INFO] debug-file - UP-TO-DATE :entry:default@ProcessLibs...  
+[2026-06-24T17:30:40.242] [DEBUG] debug-file - restool module names: entry; moduleName=entry, taskName=default@CompileResource
+[2026-06-24T17:30:38.575] [DEBUG] debug-file - Module 'entry' target 'ohosTest' build option: {
+  "debuggable": true
+}
+[2026-06-24T17:30:38.661] [DEBUG] debug-file - Module OHAgent's total dependency: 0
+[2026-06-24T17:30:38.731] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T17:30:38.771] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:39.157] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:39.175] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:39.194] [DEBUG] debug-file - entry:default@MergeProfile is not up-to-date, since the input file 'D:\codes\CSDI\OHAgent\entry\src\main\module.json5' has been changed.
+[2026-06-24T17:30:39.236] [INFO] debug-file - UP-TO-DATE :entry:default@CreateBuildProfile...  
+[2026-06-24T17:30:39.253] [DEBUG] debug-file - entry : default@PreCheckSyscap cost memory 0.0340576171875
+[2026-06-24T17:30:39.285] [INFO] debug-file - Finished :entry:default@GeneratePkgContextInfo... after 2 ms 
+[2026-06-24T17:30:39.311] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:39.331] [DEBUG] debug-file - entry : default@BuildNativeWithCmake cost memory 0.03089141845703125
+[2026-06-24T17:30:39.361] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:39.460] [DEBUG] debug-file - entry : default@SyscapTransform cost memory 0.38643646240234375
+[2026-06-24T17:30:39.478] [DEBUG] debug-file - entry:default@ProcessProfile is not up-to-date, since the input file 'D:\codes\CSDI\OHAgent\entry\build\default\intermediates\merge_profile\default\module.json' has been changed.
+[2026-06-24T17:30:40.010] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:40.035] [DEBUG] debug-file - entry : default@BuildNativeWithNinja cost memory 0.04540252685546875
+[2026-06-24T17:30:40.065] [DEBUG] debug-file - Executing task :entry:default@ProcessResource
+[2026-06-24T17:30:38.575] [DEBUG] debug-file - End initialize module-target build option map, moduleName=entry
+[2026-06-24T17:30:38.670] [DEBUG] debug-file - Module entry Collected Dependency: 
+[2026-06-24T17:30:38.772] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T17:30:39.157] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:39.175] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:39.194] [DEBUG] debug-file - Incremental task entry:default@MergeProfile pre-execution cost: 5 ms .
+[2026-06-24T17:30:39.253] [DEBUG] debug-file - runTaskFromQueue task cost before running: 13 s 349 ms 
+[2026-06-24T17:30:39.311] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T17:30:39.332] [DEBUG] debug-file - runTaskFromQueue task cost before running: 13 s 427 ms 
+[2026-06-24T17:30:39.361] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T17:30:39.461] [INFO] debug-file - UP-TO-DATE :entry:default@SyscapTransform...  
+[2026-06-24T17:30:39.478] [DEBUG] debug-file - Incremental task entry:default@ProcessProfile pre-execution cost: 2 ms .
+[2026-06-24T17:30:40.010] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T17:30:40.035] [DEBUG] debug-file - runTaskFromQueue task cost before running: 14 s 131 ms 
+[2026-06-24T17:30:40.072] [DEBUG] debug-file - Incremental task entry:default@ProcessResource pre-execution cost: 6 ms .
+[2026-06-24T17:30:38.576] [DEBUG] debug-file - Module 'entry' target 'default' using build option: {
+  "debuggable": true,
+  "copyFrom": "default"
+} in this build.
+[2026-06-24T17:30:38.671] [DEBUG] debug-file - Module entry's total dependency: 0
+[2026-06-24T17:30:39.122] [DEBUG] debug-file - current product is not Atomic service.
+[2026-06-24T17:30:39.175] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T17:30:39.157] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T17:30:39.195] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:39.253] [INFO] debug-file - Finished :entry:default@PreCheckSyscap... after 2 ms 
+[2026-06-24T17:30:39.312] [DEBUG] debug-file - entry : default@ProcessIntegratedHsp cost memory 0.09140777587890625
+[2026-06-24T17:30:39.332] [INFO] debug-file - Finished :entry:default@BuildNativeWithCmake... after 1 ms 
+[2026-06-24T17:30:39.365] [DEBUG] debug-file - Module Pack Info:  {
+  summary: {
+    app: { bundleName: 'e***t', bundleType: 'app', version: [Object] },
+    modules: [ [Object] ]
+  },
+  packages: [
+    {
+      deviceType: [Array],
+      moduleType: 'entry',
+      deliveryWithInstall: true,
+      name: 'entry-default'
+    }
+  ]
+}
+[2026-06-24T17:30:39.478] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:40.014] [DEBUG] debug-file - entry : default@ProcessRouterMap cost memory 0.141754150390625
+[2026-06-24T17:30:40.037] [INFO] debug-file - Finished :entry:default@BuildNativeWithNinja... after 4 ms 
+[2026-06-24T17:30:40.072] [DEBUG] debug-file - entry : default@ProcessResource cost memory 0.1314849853515625
+[2026-06-24T17:30:38.686] [DEBUG] debug-file - Configuration phase cost:12 s 656 ms 
+[2026-06-24T17:30:39.123] [DEBUG] debug-file - Use tool [win32: JAVA_HOME, CLASSPATH]
+ [ { JAVA_HOME: undefined }, { CLASSPATH: undefined } ]
+[2026-06-24T17:30:39.163] [DEBUG] debug-file - entry : default@GenerateMetadata cost memory 0.11182403564453125
+[2026-06-24T17:30:39.195] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:39.175] [DEBUG] debug-file - entry : default@ConfigureCmake cost memory 0.02935028076171875
+[2026-06-24T17:30:39.312] [DEBUG] debug-file - runTaskFromQueue task cost before running: 13 s 408 ms 
+[2026-06-24T17:30:39.367] [DEBUG] debug-file - entry : default@MakePackInfo cost memory 0.15583038330078125
+[2026-06-24T17:30:39.479] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:40.014] [DEBUG] debug-file - runTaskFromQueue task cost before running: 14 s 110 ms 
+[2026-06-24T17:30:40.084] [INFO] debug-file - UP-TO-DATE :entry:default@ProcessResource...  
+[2026-06-24T17:30:39.123] [DEBUG] debug-file - Use tool [win32: NODE_HOME]
+ [ { NODE_HOME: undefined } ]
+[2026-06-24T17:30:39.163] [DEBUG] debug-file - runTaskFromQueue task cost before running: 13 s 259 ms 
+[2026-06-24T17:30:39.195] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T17:30:39.175] [DEBUG] debug-file - runTaskFromQueue task cost before running: 13 s 271 ms 
+[2026-06-24T17:30:39.314] [INFO] debug-file - Finished :entry:default@ProcessIntegratedHsp... after 8 ms 
+[2026-06-24T17:30:39.367] [DEBUG] debug-file - runTaskFromQueue task cost before running: 13 s 463 ms 
+[2026-06-24T17:30:39.479] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T17:30:40.016] [INFO] debug-file - Finished :entry:default@ProcessRouterMap... after 15 ms 
+[2026-06-24T17:30:39.164] [INFO] debug-file - Finished :entry:default@GenerateMetadata... after 13 ms 
+[2026-06-24T17:30:39.125] [DEBUG] debug-file - entry : default@PreBuild cost memory -3.0120697021484375
+[2026-06-24T17:30:39.196] [DEBUG] debug-file - Change app api release type with 'Release'
+[2026-06-24T17:30:39.176] [INFO] debug-file - Finished :entry:default@ConfigureCmake... after 1 ms 
+[2026-06-24T17:30:39.369] [INFO] debug-file - Finished :entry:default@MakePackInfo... after 14 ms 
+[2026-06-24T17:30:39.483] [DEBUG] debug-file - [
+  'D:\\Program Files\\DevEco Studio\\tools\\node\\node.exe',
+  'D:\\codes\\CSDI\\SDK\\windows\\13\\ets\\build-tools\\ets-loader\\bin\\ark\\ts2abc.js',
+  '--target-api-version',
+  '13'
+]
+[2026-06-24T17:30:39.125] [DEBUG] debug-file - runTaskFromQueue task cost before running: 13 s 221 ms 
+[2026-06-24T17:30:39.196] [DEBUG] debug-file - Change app compile API version with '5.0.1.115'
+[2026-06-24T17:30:39.135] [INFO] debug-file - Finished :entry:default@PreBuild... after 380 ms 
+[2026-06-24T17:30:39.197] [DEBUG] debug-file - Change app target API version with '13'
+[2026-06-24T17:30:39.197] [DEBUG] debug-file - Change app minimum API version with '13'
+[2026-06-24T17:30:39.197] [DEBUG] debug-file - Use cli appEnvironment
+[2026-06-24T17:30:39.207] [DEBUG] debug-file - entry : default@MergeProfile cost memory 0.22745513916015625
+[2026-06-24T17:30:39.207] [DEBUG] debug-file - runTaskFromQueue task cost before running: 13 s 303 ms 
+[2026-06-24T17:30:39.208] [INFO] debug-file - Finished :entry:default@MergeProfile... after 19 ms 
+[2026-06-24T17:30:40.767] [DEBUG] debug-file - Warning: 'extensionPath' value cannot be empty.
+at D:\codes\CSDI\OHAgent\entry\build\default\intermediates\res\default\opt-compression.json
+
+[2026-06-24T17:30:40.942] [DEBUG] debug-file - Info: scale icon is not enable.
+
+[2026-06-24T17:30:40.965] [DEBUG] debug-file - Info: restool resources compile success.
+
+[2026-06-24T17:30:40.993] [DEBUG] debug-file - entry : default@CompileResource cost memory -17.853614807128906
+[2026-06-24T17:30:40.993] [DEBUG] debug-file - runTaskFromQueue task cost before running: 15 s 89 ms 
+[2026-06-24T17:30:41.007] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:41.018] [DEBUG] debug-file - Executing task :entry:default@DoNativeStrip
+[2026-06-24T17:30:41.034] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:41.048] [DEBUG] debug-file - Executing task :entry:default@CompileArkTS
+[2026-06-24T17:30:41.084] [DEBUG] debug-file - entry:default@CompileArkTS is not up-to-date, since the input file 'D:\codes\CSDI\OHAgent\entry\build\default\intermediates\loader\default' has been changed.
+[2026-06-24T17:30:41.134] [DEBUG] debug-file - build config:
+[2026-06-24T17:30:41.145] [DEBUG] debug-file - default@CompileArkTS work[0] is pushed to ready queue.
+[2026-06-24T17:30:41.156] [DEBUG] debug-file - default@CompileArkTS work[1] is pushed to ready queue.
+[2026-06-24T17:30:41.171] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:41.185] [DEBUG] debug-file - Executing task :entry:default@BuildJS
+[2026-06-24T17:30:41.204] [DEBUG] debug-file - entry : default@BuildJS cost memory 0.39459228515625
+[2026-06-24T17:30:40.997] [INFO] debug-file - Finished :entry:default@CompileResource... after 743 ms 
+[2026-06-24T17:30:41.007] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:41.018] [DEBUG] debug-file - Task 'entry:default@DoNativeStrip' cost while wrapping incremental declarations: 1 ms 
+[2026-06-24T17:30:41.034] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:41.084] [DEBUG] debug-file - Incremental task entry:default@CompileArkTS pre-execution cost: 19 ms .
+[2026-06-24T17:30:41.146] [DEBUG] debug-file - A work dispatched to worker[11] failed because unable to get work from ready queue.
+[2026-06-24T17:30:41.156] [DEBUG] debug-file - A work dispatched to worker[11] failed because unable to get work from ready queue.
+[2026-06-24T17:30:41.134] [DEBUG] debug-file - {
+  moduleType: 'entry',
+  perf: 0,
+  targetName: '.default',
+  packageManagerType: 'ohpm',
+  localPropertiesPath: 'D:\\codes\\CSDI\\OHAgent\\local.properties',
+  isPreview: false,
+  isOhosTest: false,
+  isLocalTest: false,
+  buildMode: 'Debug',
+  watchMode: 'false',
+  aceProfilePath: 'D:\\codes\\CSDI\\OHAgent\\entry\\build\\default\\intermediates\\res\\default\\resources\\base\\profile',
+  etsLoaderPath: 'D:\\codes\\CSDI\\SDK\\windows\\ets\\build-tools\\ets-loader',
+  modulePath: 'D:\\codes\\CSDI\\OHAgent\\entry',
+  testFrameworkPar: {
+    testMode: undefined,
+    coveragePathFilter: undefined,
+    coverageMode: undefined
+  },
+  needCoverageInsert: false,
+  debugLine: false,
+  projectTopDir: 'D:\\codes\\CSDI\\OHAgent',
+  compileSdkVersion: 13,
+  compatibleSdkVersion: 13,
+  compatibleSdkVersionStage: undefined,
+  bundleName: 'e***t',
+  etsLoaderVersion: '5.0.1.115',
+  etsLoaderReleaseType: 'Release',
+  aotCompileMode: 'type',
+  apPath: 'D:\\codes\\CSDI\\OHAgent\\entry\\modules.ap',
+  entryModuleName: 'entry',
+  entryModuleVersion: '1.0.0',
+  entryPackageName: 'entry',
+  allModuleNameHash: '3498074db07490a97c4f75199492b018',
+  externalApiPaths: [],
+  compilerTypes: undefined,
+  isCrossplatform: false,
+  hvigorPluginFile: undefined,
+  compilePluginPath: undefined,
+  buildGeneratedProfilePath: 'D:\\codes\\CSDI\\OHAgent\\entry\\build\\default\\generated\\profile\\default',
+  bundleType: 'app',
+  arkTSVersion: undefined,
+  apiVersion: 13,
+  needCompleteSourcesMap: false,
+  isFaMode: false,
+  strictMode: undefined,
+  buildDir: 'D:\\codes\\CSDI\\OHAgent\\entry\\build',
+  deviceTypes: [ 'default' ],
+  useNormalizedOHMUrl: false,
+  pkgContextInfo: undefined,
+  ohPackagePathMap: {},
+  dependencyAliasMap: {},
+  permission: {
+    requestPermissions: [ [Object], [Object], [Object], [Object] ],
+    definePermissions: undefined
+  },
+  integratedHsp: false,
+  projectArkOption: undefined,
+  sourceMapDir: undefined,
+  branchElimination: false,
+  transformLib: undefined,
+  caseSensitiveCheck: false,
+  tsImportSendable: false,
+  resolveConflictMode: true,
+  depName2RootPath: {},
+  depName2DepInfo: {},
+  rootPathSet: [ 'D:\\codes\\CSDI\\OHAgent' ],
+  useNativeResolver: true,
+  shouldEmitJs: true,
+  autoLazyImport: undefined,
+  aceModuleJsonPath: 'D:\\codes\\CSDI\\OHAgent\\entry\\build\\default\\intermediates\\res\\default\\ark_module.json',
+  appResource: 'D:\\codes\\CSDI\\OHAgent\\entry\\build\\default\\intermediates\\res\\default\\ResourceTable.txt',
+  rawFileResource: 'D:\\codes\\CSDI\\OHAgent\\entry\\build\\default\\intermediates\\res\\default\\resources\\rawfile',
+  resourceTableHash: '148b654b12aad927d1774edc09566e2f',
+  runtimeOS: 'OpenHarmony',
+  sdkInfo: 'true:13:5.0.1.115:Release',
+  aceModuleRoot: 'D:\\codes\\CSDI\\OHAgent\\entry\\src\\main\\ets',
+  compileMode: 'esmodule',
+  aceSuperVisualPath: 'D:\\codes\\CSDI\\OHAgent\\entry\\src\\main\\supervisual',
+  aceBuildJson: 'D:\\codes\\CSDI\\OHAgent\\entry\\build\\default\\intermediates\\loader\\default\\loader.json',
+  cachePath: 'D:\\codes\\CSDI\\OHAgent\\entry\\build\\default\\cache\\default\\default@CompileArkTS\\esmodule\\debug',
+  aceModuleBuild: 'D:\\codes\\CSDI\\OHAgent\\entry\\build\\default\\intermediates\\loader_out\\default\\ets',
+  supportChunks: true,
+  declaredFilesPath: undefined,
+  pkgNameToPkgBriefInfo: {
+    entry: {
+      pkgRoot: 'D:\\codes\\CSDI\\OHAgent\\entry',
+      originalSourceRoots: undefined,
+      sourceRoots: [Array],
+      pkgName: 'entry'
+    }
+  },
+  projectModel: {
+    'D:\\codes\\CSDI\\OHAgent\\entry\\src\\main': {
+      moduleName: 'entry',
+      modulePkgPath: 'D:\\codes\\CSDI\\OHAgent\\entry',
+      belongProjectPath: 'D:\\codes\\CSDI\\OHAgent'
+    },
+    'D:\\codes\\CSDI\\OHAgent\\entry\\build\\default\\intermediates\\src\\ohosTest\\ets': {
+      moduleName: 'entry',
+      modulePkgPath: 'D:\\codes\\CSDI\\OHAgent\\entry',
+      belongProjectPath: 'D:\\codes\\CSDI\\OHAgent'
+    },
+    'D:\\codes\\CSDI\\OHAgent\\entry\\src\\ohosTest': {
+      moduleName: 'entry',
+      modulePkgPath: 'D:\\codes\\CSDI\\OHAgent\\entry',
+      belongProjectPath: 'D:\\codes\\CSDI\\OHAgent'
+    },
+    'D:\\codes\\CSDI\\OHAgent\\entry': {
+      moduleName: 'entry',
+      modulePkgPath: 'D:\\codes\\CSDI\\OHAgent\\entry',
+      belongProjectPath: 'D:\\codes\\CSDI\\OHAgent'
+    },
+    'D:\\codes\\CSDI\\OHAgent': {
+      moduleName: 'OHAgent',
+      modulePkgPath: 'D:\\codes\\CSDI\\OHAgent',
+      belongProjectPath: 'D:\\codes\\CSDI\\OHAgent'
+    }
+  },
+  pkgJsonFileHash: '93321d2e4afa7b04c40eaba398e5d0fd',
+  allModulePaths: [ 'D:\\codes\\CSDI\\OHAgent\\entry' ],
+  routerMap: {},
+  obfuscationOptions: undefined,
+  compileBlockPkg: [],
+  mockParams: {
+    decorator: '@MockSetup',
+    packageName: '@ohos/hamock',
+    etsSourceRootPath: 'src/main/ets',
+    mockConfigPath: undefined,
+    mockConfigKey2ModuleInfo: {}
+  },
+  otherPaths: {
+    'entry/*': [
+      '..\\*',
+      '..\\..\\..\\build\\default\\generated\\profile\\default\\*'
+    ]
+  },
+  collectImportersConfig: undefined
+}
+[2026-06-24T17:30:41.171] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:41.205] [DEBUG] debug-file - runTaskFromQueue task cost before running: 15 s 300 ms 
+[2026-06-24T17:30:41.007] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T17:30:41.022] [DEBUG] debug-file - Incremental task entry:default@DoNativeStrip pre-execution cost: 4 ms .
+[2026-06-24T17:30:41.214] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:41.034] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T17:30:41.223] [DEBUG] debug-file - Executing task :entry:default@CacheNativeLibs
+[2026-06-24T17:30:41.146] [DEBUG] debug-file - A work dispatched to worker[10] failed because unable to get work from ready queue.
+[2026-06-24T17:30:41.156] [DEBUG] debug-file - Create  resident worker with id: 10.
+[2026-06-24T17:30:41.141] [DEBUG] debug-file - default@CompileArkTS work[0] is submitted.
+[2026-06-24T17:30:41.171] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T17:30:41.205] [INFO] debug-file - Finished :entry:default@BuildJS... after 20 ms 
+[2026-06-24T17:30:41.022] [DEBUG] debug-file - entry : default@DoNativeStrip cost memory 0.069610595703125
+[2026-06-24T17:30:41.214] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:30:41.224] [DEBUG] debug-file - Task 'entry:default@CacheNativeLibs' cost while wrapping incremental declarations: 1 ms 
+[2026-06-24T17:30:41.146] [DEBUG] debug-file - A work dispatched to worker[9] failed because unable to get work from ready queue.
+[2026-06-24T17:30:41.158] [DEBUG] debug-file - default@CompileArkTS work[1] has been dispatched to worker[10].
+[2026-06-24T17:30:41.023] [INFO] debug-file - UP-TO-DATE :entry:default@DoNativeStrip...  
+[2026-06-24T17:30:41.215] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T17:30:41.230] [DEBUG] debug-file - Incremental task entry:default@CacheNativeLibs pre-execution cost: 6 ms .
+[2026-06-24T17:30:41.146] [DEBUG] debug-file - A work dispatched to worker[8] failed because unable to get work from ready queue.
+[2026-06-24T17:30:41.159] [DEBUG] debug-file - default@CompileArkTS work[1] is dispatched.
+[2026-06-24T17:30:41.230] [DEBUG] debug-file - entry : default@CacheNativeLibs cost memory 0.0836944580078125
+[2026-06-24T17:30:41.146] [DEBUG] debug-file - A work dispatched to worker[7] failed because unable to get work from ready queue.
+[2026-06-24T17:30:41.159] [DEBUG] debug-file - entry : default@CompileArkTS cost memory 1.6548309326171875
+[2026-06-24T17:30:41.230] [INFO] debug-file - UP-TO-DATE :entry:default@CacheNativeLibs...  
+[2026-06-24T17:30:41.146] [DEBUG] debug-file - A work dispatched to worker[6] failed because unable to get work from ready queue.
+[2026-06-24T17:30:41.234] [DEBUG] debug-file - hvigor start cli arguments:{
+  prop: [ 'product=default' ],
+  mode: 'module',
+  daemon: false,
+  _: [ 'assembleHap' ],
+  env: {
+    ALLUSERSPROFILE: 'C:\\ProgramData',
+    APPDATA: 'C:\\Users\\23788\\AppData\\Roaming',
+    ARMCONF: 'D:\\ARM\\ADSv1_2\\BIN',
+    ARMDLL: 'D:\\ARM\\ADSv1_2\\BIN',
+    ARMHOME: 'D:\\ARM\\ADSv1_2',
+    ARMINC: 'D:\\ARM\\ADSv1_2\\INCLUDE',
+    ARMLIB: 'D:\\ARM\\ADSv1_2\\LIB',
+    CCHZPATH: 'E:\\CTEX\\CTeX\\cct\\fonts',
+    CCPKPATH: 'E:\\CTEX\\CTeX\\fonts\\pk\\modeless\\cct\\dpi$d',
+    ChocolateyInstall: 'C:\\ProgramData\\chocolatey',
+    ChocolateyLastPathUpdate: '133692499014146608',
+    CHROME_CRASHPAD_PIPE_NAME: '\\\\.\\pipe\\crashpad_4964_MVHBAFOSNTNCTBWR',
+    CODEX_INTERNAL_ORIGINATOR_OVERRIDE: 'codex_vscode',
+    CODEX_THREAD_ID: '019eceef-3739-77d3-aefd-7c92cfcbb0bc',
+    CommonProgramFiles: 'C:\\Program Files\\Common Files',
+    'CommonProgramFiles(x86)': 'C:\\Program Files (x86)\\Common Files',
+    CommonProgramW6432: 'C:\\Program Files\\Common Files',
+    COMPUTERNAME: 'LAPTOP-K613AKU3',
+    ComSpec: 'C:\\WINDOWS\\system32\\cmd.exe',
+    CONDA_DEFAULT_ENV: 'base',
+    CONDA_EXE: 'C:\\Users\\23788\\miniconda3\\Scripts\\conda.exe',
+    CONDA_PREFIX: 'C:\\Users\\23788\\miniconda3',
+    CONDA_PROMPT_MODIFIER: '(base) ',
+    CONDA_PYTHON_EXE: 'C:\\Users\\23788\\miniconda3\\python.exe',
+    CONDA_SHLVL: '1',
+    config: '{"product":"default"}',
+    CUDA_PATH: 'C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v11.2',
+    CUDA_PATH_V11_2: 'C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v11.2',
+    CUDA_PATH_V12_6: 'C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6',
+    DEBUG: 'release',
+    DriverData: 'C:\\Windows\\System32\\Drivers\\DriverData',
+    EFC_13904_1592913036: '1',
+    EFC_13904_4126798990: '1',
+    ELECTRON_RUN_AS_NODE: '1',
+    GOPATH: 'C:\\Users\\23788\\go',
+    HDC_SERVER_PORT: '65037',
+    HOMEDRIVE: 'C:',
+    HOMEPATH: '\\Users\\23788',
+    HTTPS_PROXY: 'http://127.0.0.1:7890',
+    HTTP_PROXY: 'http://127.0.0.1:7890',
+    'IntelliJ IDEA': 'D:\\JetBrains\\IntelliJ IDEA 2024.1.4\\bin;',
+    KMP_DUPLICATE_LIB_OK: 'TRUE',
+    LOCALAPPDATA: 'C:\\Users\\23788\\AppData\\Local',
+    LOGONSERVER: '\\\\LAPTOP-K613AKU3',
+    MinGW_HOME: 'C:\\MinGW\\mingw64',
+    MKL_SERIAL: 'YES',
+    MYSQL_HOME: 'D:\\MySQL\\Files\\MySQL\\MySQL Server 8.0',
+    NIEXTCCOMPILERSUPP: 'C:\\Program Files (x86)\\National Instruments\\Shared\\ExternalCompilerSupport\\C\\',
+    NODE_PATH: 'C:\\Users\\23788\\.hvigor\\project_caches\\83fa63e2e15e8eba285c324d67b6a9a2\\workspace\\node_modules',
+    'npm_config_auto-install-peers': 'false',
+    'npm_config_update-notifier': 'false',
+    NUMBER_OF_PROCESSORS: '12',
+    NVCUDASAMPLES11_2_ROOT: 'C:\\ProgramData\\NVIDIA Corporation\\CUDA Samples\\v11.2',
+    NVCUDASAMPLES_ROOT: 'C:\\ProgramData\\NVIDIA Corporation\\CUDA Samples\\v11.2',
+    NVM_HOME: 'C:\\Users\\23788\\AppData\\Roaming\\nvm',
+    NVM_SYMLINK: 'C:\\Program Files\\nodejs',
+    NVTOOLSEXT_PATH: 'C:\\Program Files\\NVIDIA Corporation\\NvToolsExt\\',
+    OHOS_SDK_NATIVE: 'D:\\codes\\CSDI\\SDK\\windows\\13\\native',
+    ohpmBin: 'D:\\Program Files\\DevEco Studio\\tools\\ohpm\\bin\\ohpm.bat',
+    OneDrive: 'C:\\Users\\23788\\OneDrive',
+    OneDriveConsumer: 'C:\\Users\\23788\\OneDrive',
+    OS: 'Windows_NT',
+    PATH: 'C:\\Users\\23788\\miniconda3;C:\\Users\\23788\\miniconda3\\Library\\mingw-w64\\bin;C:\\Users\\23788\\miniconda3\\Library\\usr\\bin;C:\\Users\\23788\\miniconda3\\Library\\bin;C:\\Users\\23788\\miniconda3\\Scripts;C:\\Users\\23788\\miniconda3\\bin;C:\\Users\\23788\\miniconda3\\condabin;C:\\Users\\23788\\.codex\\tmp\\arg0\\codex-arg05zLPvz;C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v11.2\\bin;C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v11.2\\libnvvp;C:\\Program Files\\NVIDIA\\CUDNN\\v9.6\\bin;C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\bin;C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\libnvvp;C:\\Program Files\\Common Files\\Oracle\\Java\\javapath;D:\\ARM\\ADSv1_2\\bin;C:\\Program Files\\ARM\\ADSv1_2\\bin;C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath;D:\\VMware\\bin;C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0;C:\\Windows\\System32\\OpenSSH;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0;C:\\WINDOWS\\System32\\OpenSSH;C:\\Program Files\\MEGA11;C:\\Program Files\\Graphviz\\bin;C:\\ProgramData\\chocolatey\\bin;C:\\Users\\23788\\AppData\\Roaming\\nvm;C:\\Program Files\\nodejs;C:\\Program Files\\Git\\cmd;C:\\Program Files\\TortoiseGit\\bin;C:\\MinGW\\mingw64\\bin;D:\\tools\\win_flex_bison-latest;D:\\MySQL\\Files\\MySQL\\MySQL Server 8.0\\bin;E:\\CTEX\\UserData\\miktex\\bin;E:\\CTEX\\MiKTeX\\miktex\\bin\\x64;E:\\CTEX\\CTeX\\ctex\\bin;E:\\CTEX\\CTeX\\cct\\bin;E:\\CTEX\\CTeX\\ty\\bin;E:\\CTEX\\Ghostscript\\gs10.01.1\\bin;E:\\CTEX\\WinEdt;C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn;C:\\minikube;C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2020.3.1;E:\\MATLAB\\R2024a\\runtime\\win64;E:\\MATLAB\\R2024a\\bin;C:\\Program Files\\WireGuard;C:\\Program Files\\dotnet;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0;C:\\WINDOWS\\System32\\OpenSSH;C:\\Program Files\\PuTTY;C:\\Program Files\\Go\\bin;C:\\Users\\23788\\AppData\\Local\\Microsoft\\WindowsApps;D:\\PyCharm Community Edition 2023.3.2\\bin;.;C:\\Users\\23788\\AppData\\Local\\Programs\\Microsoft VS Code\\bin;C:\\Users\\23788\\AppData\\Roaming\\nvm;C:\\Program Files\\nodejs;C:\\Users\\23788\\AppData\\Roaming\\nvm\\v18.19.0\\node_modules\\vite;C:\\Program Files (x86)\\Nmap;D:\\JetBrains\\IntelliJ IDEA 2024.1.4\\bin;.;C:\\Users\\23788\\miniconda3;C:\\Users\\23788\\miniconda3\\Scripts;C:\\Users\\23788\\miniconda3\\Library\\bin;C:\\Program Files\\Multipass\\bin;E:\\w64devkit\\w64devkit\\bin;C:\\Users\\23788\\go\\bin;C:\\Users\\23788\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Ngrok.Ngrok_Microsoft.Winget.Source_8wekyb3d8bbwe;.;c:\\Users\\23788\\.vscode\\extensions\\openai.chatgpt-26.616.81150-win32-x64\\bin\\windows-x86_64',
+    PATHEXT: '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL',
+    PROCESSOR_ARCHITECTURE: 'AMD64',
+    PROCESSOR_IDENTIFIER: 'AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD',
+    PROCESSOR_LEVEL: '25',
+    PROCESSOR_REVISION: '5000',
+    ProgramData: 'C:\\ProgramData',
+    ProgramFiles: 'C:\\Program Files',
+    'ProgramFiles(x86)': 'C:\\Program Files (x86)',
+    ProgramW6432: 'C:\\Program Files',
+    PSModulePath: 'C:\\Users\\23788\\Documents\\WindowsPowerShell\\Modules;C:\\Program Files\\WindowsPowerShell\\Modules;C:\\WINDOWS\\system32\\WindowsPowerShell\\v1.0\\Modules',
+    PUBLIC: 'C:\\Users\\Public',
+    'PyCharm Community Edition': 'D:\\PyCharm Community Edition 2023.3.2\\bin;',
+    PYENV: '%USERPROFILE%\\.pyenv\\pyenv-win\\',
+    PYENV_VERSION: '3.9.7',
+    RUST_LOG: 'warn',
+    SESSIONNAME: 'Console',
+    SSL_CERT_DIR: 'C:\\Users\\23788\\miniconda3\\Library\\ssl\\certs',
+    SSL_CERT_FILE: 'C:\\Users\\23788\\miniconda3\\Library\\ssl\\cacert.pem',
+    SystemDrive: 'C:',
+    SystemRoot: 'C:\\WINDOWS',
+    TEMP: 'C:\\Users\\23788\\AppData\\Local\\Temp',
+    TMP: 'C:\\Users\\23788\\AppData\\Local\\Temp',
+    USERDOMAIN: 'LAPTOP-K613AKU3',
+    USERDOMAIN_ROAMINGPROFILE: 'LAPTOP-K613AKU3',
+    USERNAME: '23788',
+    USERPROFILE: 'C:\\Users\\23788',
+    VBOX_MSI_INSTALL_PATH: 'C:\\Program Files\\Oracle\\VirtualBox\\',
+    VSCODE_CODE_CACHE_PATH: 'C:\\Users\\23788\\AppData\\Roaming\\Code\\CachedData\\fcf604774b9f2674b473065736ee75077e256353',
+    VSCODE_CRASH_REPORTER_PROCESS_TYPE: 'extensionHost',
+    VSCODE_CWD: 'C:\\Users\\23788\\AppData\\Local\\Programs\\Microsoft VS Code',
+    VSCODE_ESM_ENTRYPOINT: 'vs/workbench/api/node/extensionHostProcess',
+    VSCODE_HANDLES_UNCAUGHT_ERRORS: 'true',
+    VSCODE_IPC_HOOK: '\\\\.\\pipe\\0f47b70e-1.125.1-main-sock',
+    VSCODE_NLS_CONFIG: '{"userLocale":"en","osLocale":"zh-cn","resolvedLanguage":"en","defaultMessagesFile":"C:\\\\Users\\\\23788\\\\AppData\\\\Local\\\\Programs\\\\Microsoft VS Code\\\\fcf604774b\\\\resources\\\\app\\\\out\\\\nls.messages.json","locale":"en","availableLanguages":{}}',
+    VSCODE_PID: '4964',
+    windir: 'C:\\WINDOWS',
+    WORKSPACE_DIR: 'C:\\Users\\23788\\.hvigor\\project_caches\\83fa63e2e15e8eba285c324d67b6a9a2\\workspace',
+    _CONDA_EXE: 'C:\\Users\\23788\\miniconda3\\Scripts\\conda.exe',
+    _CONDA_ROOT: 'C:\\Users\\23788\\miniconda3',
+    __CONDA_OPENSSL_CERT_DIR_SET: '1',
+    __CONDA_OPENSSL_CERT_FILE_SET: '1'
+  }
+}
+[2026-06-24T17:30:41.146] [DEBUG] debug-file - A work dispatched to worker[5] failed because unable to get work from ready queue.
+[2026-06-24T17:30:41.146] [DEBUG] debug-file - Create  resident worker with id: 4.
+[2026-06-24T17:30:41.150] [DEBUG] debug-file - default@CompileArkTS work[0] has been dispatched to worker[4].
+[2026-06-24T17:30:41.150] [DEBUG] debug-file - default@CompileArkTS work[0] is dispatched.
+[2026-06-24T17:30:41.151] [DEBUG] debug-file - CopyResources startTime: 10046289385400
+[2026-06-24T17:30:41.151] [DEBUG] debug-file - default@CompileArkTS work[1] is submitted.
+[2026-06-24T17:30:44.467] [DEBUG] debug-file - worker[10] has one work done.
+[2026-06-24T17:30:44.467] [DEBUG] debug-file - CopyResources is end, endTime: 10049605572700
+[2026-06-24T17:30:44.468] [DEBUG] debug-file - default@CompileArkTS work[1] done.
+[2026-06-24T17:30:44.578] [DEBUG] debug-file - A work dispatched to worker[10] failed because unable to get work from ready queue.
+[2026-06-24T17:31:06.189] [INFO] debug-file - [33mWARN: [33mArkTS:WARN File: D:/codes/CSDI/OHAgent/entry/src/main/ets/common/ActionExecutor.ets:111:5
+ 'inputEventClient' is system api
+[39m
+[33mWARN: [33mArkTS:WARN File: D:/codes/CSDI/OHAgent/entry/src/main/ets/common/ActionExecutor.ets:111:22
+ 'injectTouchEvent' is system api
+[39m
+[33mWARN: [33mArkTS:WARN File: D:/codes/CSDI/OHAgent/entry/src/main/ets/common/ActionExecutor.ets:124:5
+ 'inputEventClient' is system api
+[39m
+[33mWARN: [33mArkTS:WARN File: D:/codes/CSDI/OHAgent/entry/src/main/ets/common/ActionExecutor.ets:124:22
+ 'injectKeyEvent' is system api
+[39m
+[33mWARN: [33mArkTS:WARN File: D:/codes/CSDI/OHAgent/entry/src/main/ets/common/ActionExecutor.ets:132:5
+ 'inputEventClient' is system api
+[39m
+[33mWARN: [33mArkTS:WARN File: D:/codes/CSDI/OHAgent/entry/src/main/ets/common/ActionExecutor.ets:132:22
+ 'injectKeyEvent' is system api
+[39m
+[33mWARN: [33mArkTS:WARN File: D:/codes/CSDI/OHAgent/entry/src/main/ets/common/ObservationProvider.ets:8:39
+ 'save' is system api
+[39m
+
+[2026-06-24T17:31:06.191] [DEBUG] debug-file - Ark compile task finished.finished time is 10071329117900
+[2026-06-24T17:31:06.191] [DEBUG] debug-file - worker[4] has one work done.
+[2026-06-24T17:31:06.245] [DEBUG] debug-file - default@CompileArkTS work[0] done.
+[2026-06-24T17:31:06.260] [INFO] debug-file - Finished :entry:default@CompileArkTS... after 16 s 80 ms 
+[2026-06-24T17:31:06.271] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:31:06.330] [DEBUG] debug-file - Executing task :entry:default@PackageHap
+[2026-06-24T17:31:06.353] [DEBUG] debug-file - entry:default@PackageHap is not up-to-date, since the input file 'D:\codes\CSDI\OHAgent\entry\build\default\intermediates\res\default\module.json' has been changed.
+[2026-06-24T17:31:06.301] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:31:06.367] [DEBUG] debug-file - Use tool [D:\codes\CSDI\SDK\windows\13\toolchains\lib\app_packing_tool.jar]
+ [
+  'java',
+  '-Dfile.encoding=GBK',
+  '-jar',
+  'D:\\codes\\CSDI\\SDK\\windows\\13\\toolchains\\lib\\app_packing_tool.jar',
+  '--mode',
+  'hap',
+  '--force',
+  'true',
+  '--lib-path',
+  'D:\\codes\\CSDI\\OHAgent\\entry\\build\\default\\intermediates\\stripped_native_libs\\default',
+  '--json-path',
+  'D:\\codes\\CSDI\\OHAgent\\entry\\build\\default\\intermediates\\package\\default\\module.json',
+  '--resources-path',
+  'D:\\codes\\CSDI\\OHAgent\\entry\\build\\default\\intermediates\\res\\default\\resources',
+  '--index-path',
+  'D:\\codes\\CSDI\\OHAgent\\entry\\build\\default\\intermediates\\res\\default\\resources.index',
+  '--pack-info-path',
+  'D:\\codes\\CSDI\\OHAgent\\entry\\build\\default\\outputs\\default\\pack.info',
+  '--out-path',
+  'D:\\codes\\CSDI\\OHAgent\\entry\\build\\default\\outputs\\default\\entry-default-unsigned.hap',
+  '--rpcid-path',
+  'D:\\codes\\CSDI\\OHAgent\\entry\\build\\default\\intermediates\\syscap\\default\\rpcid.sc',
+  '--ets-path',
+  'D:\\codes\\CSDI\\OHAgent\\entry\\build\\default\\intermediates\\loader_out\\default\\ets'
+]
+[2026-06-24T17:31:06.380] [DEBUG] debug-file - default@PackageHap work[2] is submitted.
+[2026-06-24T17:31:06.245] [DEBUG] debug-file - A work dispatched to worker[4] failed because unable to get work from ready queue.
+[2026-06-24T17:31:06.271] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:31:06.353] [DEBUG] debug-file - Incremental task entry:default@PackageHap pre-execution cost: 18 ms .
+[2026-06-24T17:31:06.302] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:31:06.384] [DEBUG] debug-file - default@PackageHap work[2] is pushed to ready queue.
+[2026-06-24T17:31:06.272] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T17:31:06.353] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:31:06.302] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T17:31:06.384] [DEBUG] debug-file - A work dispatched to worker[11] failed because unable to get work from ready queue.
+[2026-06-24T17:31:06.275] [DEBUG] debug-file - Executing task :entry:default@GeneratePkgModuleJson
+[2026-06-24T17:31:06.353] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:31:06.385] [DEBUG] debug-file - default@PackageHap work[2] has been dispatched to worker[10].
+[2026-06-24T17:31:06.276] [DEBUG] debug-file - Task 'entry:default@GeneratePkgModuleJson' cost while wrapping incremental declarations: 1 ms 
+[2026-06-24T17:31:06.353] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T17:31:06.385] [DEBUG] debug-file - default@PackageHap work[2] is dispatched.
+[2026-06-24T17:31:06.278] [DEBUG] debug-file - entry:default@GeneratePkgModuleJson is not up-to-date, since the input file 'D:\codes\CSDI\OHAgent\entry\build\default\intermediates\res\default\module.json' has been changed.
+[2026-06-24T17:31:06.400] [DEBUG] debug-file - entry : default@PackageHap cost memory 0.14959716796875
+[2026-06-24T17:31:06.278] [DEBUG] debug-file - Incremental task entry:default@GeneratePkgModuleJson pre-execution cost: 2 ms .
+[2026-06-24T17:31:06.278] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:31:06.278] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:31:06.278] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T17:31:06.283] [DEBUG] debug-file - entry : default@GeneratePkgModuleJson cost memory 0.09104156494140625
+[2026-06-24T17:31:06.283] [DEBUG] debug-file - runTaskFromQueue task cost before running: 40 s 379 ms 
+[2026-06-24T17:31:06.284] [INFO] debug-file - Finished :entry:default@GeneratePkgModuleJson... after 9 ms 
+[2026-06-24T17:31:06.993] [DEBUG] debug-file - current process  memoryUsage: {
+  rss: 579403776,
+  heapTotal: 45604864,
+  heapUsed: 42388576,
+  external: 2134531,
+  arrayBuffers: 41194
+} os memoryUsage :12.10421371459961
+[2026-06-24T17:31:08.152] [DEBUG] debug-file - worker[10] has one work done.
+[2026-06-24T17:31:08.153] [DEBUG] debug-file - default@PackageHap work[2] done.
+[2026-06-24T17:31:08.184] [DEBUG] debug-file - Executing task :entry:default@SignHap
+[2026-06-24T17:31:08.169] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:31:08.212] [DEBUG] debug-file - Executing task :entry:default@CollectDebugSymbol
+[2026-06-24T17:31:08.205] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:31:08.238] [DEBUG] debug-file - Executing task :entry:assembleHap
+[2026-06-24T17:31:08.281] [DEBUG] debug-file - BUILD SUCCESSFUL in 42 s 377 ms 
+[2026-06-24T17:31:08.153] [DEBUG] debug-file - A work dispatched to worker[10] failed because unable to get work from ready queue.
+[2026-06-24T17:31:08.371] [DEBUG] debug-file - Update task entry:default@CompileArkTS output file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\loader_out\default\ets cache.
+[2026-06-24T17:31:08.186] [WARN] debug-file - No signingConfig found for product default
+[2026-06-24T17:31:08.390] [DEBUG] debug-file - Update task entry:default@BuildJS output file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\loader_out\default\js cache.
+[2026-06-24T17:31:08.169] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:31:08.227] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:31:08.206] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:31:08.239] [DEBUG] debug-file - entry : assembleHap cost memory 0.01551055908203125
+[2026-06-24T17:31:08.287] [DEBUG] debug-file - Update task entry:default@PreBuild input file:D:\codes\CSDI\OHAgent\AppScope\app.json5 cache by regenerate.
+[2026-06-24T17:31:08.157] [INFO] debug-file - Finished :entry:default@PackageHap... after 1 s 238 ms 
+[2026-06-24T17:31:08.373] [DEBUG] debug-file - Incremental task entry:default@CompileArkTS post-execution cost:28 ms .
+[2026-06-24T17:31:08.390] [DEBUG] debug-file - Incremental task entry:default@BuildJS post-execution cost:18 ms .
+[2026-06-24T17:31:08.189] [DEBUG] debug-file - entry:default@SignHap is not up-to-date, since the input file 'D:\codes\CSDI\OHAgent\entry\build\default\outputs\default\entry-default-unsigned.hap' has been changed.
+[2026-06-24T17:31:08.169] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T17:31:08.206] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T17:31:08.227] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:31:08.239] [DEBUG] debug-file - runTaskFromQueue task cost before running: 42 s 335 ms 
+[2026-06-24T17:31:08.288] [DEBUG] debug-file - Update task entry:default@PreBuild input file:D:\codes\CSDI\OHAgent\entry\src\main\module.json5 cache from map.
+[2026-06-24T17:31:08.378] [DEBUG] debug-file - Update task entry:default@BuildJS input file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\loader\default cache by regenerate.
+[2026-06-24T17:31:08.391] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@CacheNativeLibs is up-to-date.
+[2026-06-24T17:31:08.189] [DEBUG] debug-file - Incremental task entry:default@SignHap pre-execution cost: 3 ms .
+[2026-06-24T17:31:08.227] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T17:31:08.239] [INFO] debug-file - Finished :entry:assembleHap... after 1 ms 
+[2026-06-24T17:31:08.288] [DEBUG] debug-file - Update task entry:default@PreBuild input file:D:\codes\CSDI\OHAgent\build-profile.json5 cache by regenerate.
+[2026-06-24T17:31:08.380] [DEBUG] debug-file - Update task entry:default@BuildJS input file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\res\default\ResourceTable.txt cache by regenerate.
+[2026-06-24T17:31:08.391] [DEBUG] debug-file - Update task entry:default@GeneratePkgModuleJson input file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\res\default\module.json cache from map.
+[2026-06-24T17:31:08.189] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:31:08.289] [DEBUG] debug-file - Update task entry:default@PreBuild input file:D:\codes\CSDI\OHAgent\entry\build-profile.json5 cache by regenerate.
+[2026-06-24T17:31:08.227] [DEBUG] debug-file - entry : default@CollectDebugSymbol cost memory 0.1794281005859375
+[2026-06-24T17:31:08.381] [DEBUG] debug-file - Update task entry:default@BuildJS input file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\res\default\ark_module.json cache by regenerate.
+[2026-06-24T17:31:08.391] [DEBUG] debug-file - Update task entry:default@GeneratePkgModuleJson output file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\package\default\module.json cache.
+[2026-06-24T17:31:08.189] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T17:31:08.290] [DEBUG] debug-file - Update task entry:default@PreBuild input file:D:\codes\CSDI\OHAgent\entry\src\main\resources\base\profile\main_pages.json cache by regenerate.
+[2026-06-24T17:31:08.227] [DEBUG] debug-file - runTaskFromQueue task cost before running: 42 s 323 ms 
+[2026-06-24T17:31:08.382] [DEBUG] debug-file - Update task entry:default@BuildJS input file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\res\default\resources\base\profile cache by regenerate.
+[2026-06-24T17:31:08.189] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T17:31:08.391] [DEBUG] debug-file - Incremental task entry:default@GeneratePkgModuleJson post-execution cost:1 ms .
+[2026-06-24T17:31:08.291] [DEBUG] debug-file - Update task entry:default@PreBuild input file:D:\codes\CSDI\OHAgent\hvigor\hvigor-config.json5 cache by regenerate.
+[2026-06-24T17:31:08.228] [INFO] debug-file - Finished :entry:default@CollectDebugSymbol... after 16 ms 
+[2026-06-24T17:31:08.397] [DEBUG] debug-file - Update task entry:default@PackageHap input file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\stripped_native_libs\default cache by regenerate.
+[2026-06-24T17:31:08.292] [DEBUG] debug-file - Update task entry:default@PreBuild input file:D:\codes\CSDI\OHAgent\entry\oh-package.json5 cache by regenerate.
+[2026-06-24T17:31:08.191] [DEBUG] debug-file - entry : default@SignHap cost memory 0.10135650634765625
+[2026-06-24T17:31:08.398] [DEBUG] debug-file - Update task entry:default@PackageHap input file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\res\default\module.json cache from map.
+[2026-06-24T17:31:08.292] [DEBUG] debug-file - Update task entry:default@PreBuild input file:D:\codes\CSDI\OHAgent\oh-package.json5 cache by regenerate.
+[2026-06-24T17:31:08.191] [DEBUG] debug-file - runTaskFromQueue task cost before running: 42 s 287 ms 
+[2026-06-24T17:31:08.398] [DEBUG] debug-file - Update task entry:default@PackageHap input file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\res\default\resources cache by regenerate.
+[2026-06-24T17:31:08.293] [DEBUG] debug-file - Incremental task entry:default@PreBuild post-execution cost:10 ms .
+[2026-06-24T17:31:08.192] [INFO] debug-file - Finished :entry:default@SignHap... after 7 ms 
+[2026-06-24T17:31:08.402] [DEBUG] debug-file - Update task entry:default@PackageHap input file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\res\default\resources.index cache by regenerate.
+[2026-06-24T17:31:08.294] [DEBUG] debug-file - Update task entry:default@GenerateMetadata input file:D:\codes\CSDI\OHAgent\entry\src\main\module.json5 cache from map.
+[2026-06-24T17:31:08.403] [DEBUG] debug-file - Update task entry:default@PackageHap input file:D:\codes\CSDI\OHAgent\entry\build\default\outputs\default\pack.info cache by regenerate.
+[2026-06-24T17:31:08.294] [DEBUG] debug-file - Update task entry:default@GenerateMetadata output file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\hap_metadata\default\output_metadata.json cache.
+[2026-06-24T17:31:08.403] [DEBUG] debug-file - Update task entry:default@PackageHap input file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\syscap\default\rpcid.sc cache by regenerate.
+[2026-06-24T17:31:08.295] [DEBUG] debug-file - Incremental task entry:default@GenerateMetadata post-execution cost:1 ms .
+[2026-06-24T17:31:08.404] [DEBUG] debug-file - Update task entry:default@PackageHap input file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\loader_out\default\ets cache by regenerate.
+[2026-06-24T17:31:08.295] [DEBUG] debug-file - Update task entry:default@MergeProfile input file:D:\codes\CSDI\OHAgent\AppScope\app.json5 cache by regenerate.
+[2026-06-24T17:31:08.406] [DEBUG] debug-file - Update task entry:default@PackageHap input file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\loader_out\default\ets\sourceMaps.map cache by regenerate.
+[2026-06-24T17:31:08.296] [DEBUG] debug-file - Update task entry:default@MergeProfile input file:D:\codes\CSDI\OHAgent\build-profile.json5 cache by regenerate.
+[2026-06-24T17:31:08.407] [DEBUG] debug-file - Update task entry:default@PackageHap input file:D:\codes\CSDI\OHAgent\entry\build\default\generated\profile\default\BuildProfile.ets cache by regenerate.
+[2026-06-24T17:31:08.296] [DEBUG] debug-file - Update task entry:default@MergeProfile input file:D:\codes\CSDI\OHAgent\entry\src\main\module.json5 cache from map.
+[2026-06-24T17:31:08.409] [DEBUG] debug-file - Update task entry:default@PackageHap output file:D:\codes\CSDI\OHAgent\entry\build\default\outputs\default\entry-default-unsigned.hap cache.
+[2026-06-24T17:31:08.297] [DEBUG] debug-file - Update task entry:default@MergeProfile output file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\merge_profile\default\module.json cache.
+[2026-06-24T17:31:08.410] [DEBUG] debug-file - Update task entry:default@PackageHap output file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\source_map\default\sourceMaps.map cache.
+[2026-06-24T17:31:08.297] [DEBUG] debug-file - Incremental task entry:default@MergeProfile post-execution cost:3 ms .
+[2026-06-24T17:31:08.411] [DEBUG] debug-file - Update task entry:default@PackageHap output file:D:\codes\CSDI\OHAgent\entry\build\default\outputs\default\mapping\sourceMaps.map cache.
+[2026-06-24T17:31:08.298] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@CreateBuildProfile is up-to-date.
+[2026-06-24T17:31:08.412] [DEBUG] debug-file - Incremental task entry:default@PackageHap post-execution cost:21 ms .
+[2026-06-24T17:31:08.298] [DEBUG] debug-file - Update task entry:default@GeneratePkgContextInfo output file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\loader\default\pkgContextInfo.json cache.
+[2026-06-24T17:31:08.412] [DEBUG] debug-file - Update task entry:default@SignHap input file:D:\codes\CSDI\OHAgent\entry\build\default\outputs\default\entry-default-unsigned.hap cache from map.
+[2026-06-24T17:31:08.298] [DEBUG] debug-file - Incremental task entry:default@GeneratePkgContextInfo post-execution cost:1 ms .
+[2026-06-24T17:31:08.413] [DEBUG] debug-file - Update task entry:default@SignHap output file:D:\codes\CSDI\OHAgent\entry\build\default\outputs\default\entry-default-signed.hap cache.
+[2026-06-24T17:31:08.300] [DEBUG] debug-file - Update task entry:default@ProcessIntegratedHsp output file:D:\codes\CSDI\OHAgent\build\cache\default\integrated_hsp\integratedHspCache.json cache.
+[2026-06-24T17:31:08.413] [DEBUG] debug-file - Incremental task entry:default@SignHap post-execution cost:2 ms .
+[2026-06-24T17:31:08.300] [DEBUG] debug-file - Incremental task entry:default@ProcessIntegratedHsp post-execution cost:2 ms .
+[2026-06-24T17:31:08.420] [DEBUG] debug-file - Update task entry:default@CollectDebugSymbol input file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\loader_out\default\ets\sourceMaps.map cache by regenerate.
+[2026-06-24T17:31:08.301] [DEBUG] debug-file - Update task entry:default@MakePackInfo input file:D:\codes\CSDI\OHAgent\AppScope\app.json5 cache by regenerate.
+[2026-06-24T17:31:08.421] [DEBUG] debug-file - Update task entry:default@CollectDebugSymbol input file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\libs\default cache by regenerate.
+[2026-06-24T17:31:08.302] [DEBUG] debug-file - Update task entry:default@MakePackInfo input file:D:\codes\CSDI\OHAgent\entry\src\main\module.json5 cache from map.
+[2026-06-24T17:31:08.421] [DEBUG] debug-file - Update task entry:default@CollectDebugSymbol output file:D:\codes\CSDI\OHAgent\entry\build\default\outputs\default\symbol cache.
+[2026-06-24T17:31:08.302] [DEBUG] debug-file - Update task entry:default@MakePackInfo input file:D:\codes\CSDI\OHAgent\build-profile.json5 cache by regenerate.
+[2026-06-24T17:31:08.422] [DEBUG] debug-file - Incremental task entry:default@CollectDebugSymbol post-execution cost:9 ms .
+[2026-06-24T17:31:08.305] [DEBUG] debug-file - Update task entry:default@MakePackInfo output file:D:\codes\CSDI\OHAgent\entry\build\default\outputs\default\pack.info cache.
+[2026-06-24T17:31:08.501] [DEBUG] debug-file - Current worker pool is stopped or closed.
+[2026-06-24T17:31:08.306] [DEBUG] debug-file - Incremental task entry:default@MakePackInfo post-execution cost:6 ms .
+[2026-06-24T17:31:08.502] [DEBUG] debug-file - Clear worker 0.
+[2026-06-24T17:31:08.306] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@SyscapTransform is up-to-date.
+[2026-06-24T17:31:08.503] [DEBUG] debug-file - Worker 0 has been cleared.
+[2026-06-24T17:31:08.306] [DEBUG] debug-file - Update task entry:default@ProcessProfile input file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\merge_profile\default\module.json cache from map.
+[2026-06-24T17:31:08.503] [DEBUG] debug-file - Current idle worker size: 3.
+[2026-06-24T17:31:08.306] [DEBUG] debug-file - Update task entry:default@ProcessProfile output file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\process_profile\default\module.json cache.
+[2026-06-24T17:31:08.503] [DEBUG] debug-file - Current busy worker size: 0.
+[2026-06-24T17:31:08.307] [DEBUG] debug-file - Incremental task entry:default@ProcessProfile post-execution cost:1 ms .
+[2026-06-24T17:31:08.503] [DEBUG] debug-file - Clear worker 1.
+[2026-06-24T17:31:08.308] [DEBUG] debug-file - Update task entry:default@ProcessRouterMap input file:D:\codes\CSDI\OHAgent\entry\oh-package.json5 cache by regenerate.
+[2026-06-24T17:31:08.503] [DEBUG] debug-file - Worker 1 has been cleared.
+[2026-06-24T17:31:08.309] [DEBUG] debug-file - Update task entry:default@ProcessRouterMap input file:D:\codes\CSDI\OHAgent\oh-package.json5 cache by regenerate.
+[2026-06-24T17:31:08.503] [DEBUG] debug-file - Current idle worker size: 2.
+[2026-06-24T17:31:08.310] [DEBUG] debug-file - Update task entry:default@ProcessRouterMap input file:D:\codes\CSDI\OHAgent\entry\src\main\module.json5 cache from map.
+[2026-06-24T17:31:08.503] [DEBUG] debug-file - Current busy worker size: 0.
+[2026-06-24T17:31:08.310] [DEBUG] debug-file - Update task entry:default@ProcessRouterMap output file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\router_map\default\temp-router-map.json cache.
+[2026-06-24T17:31:08.503] [DEBUG] debug-file - Clear worker 4.
+[2026-06-24T17:31:08.310] [DEBUG] debug-file - Update task entry:default@ProcessRouterMap output file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\router_map\default\loader-router-map.json cache.
+[2026-06-24T17:31:08.504] [DEBUG] debug-file - Worker 4 has been cleared.
+[2026-06-24T17:31:08.311] [DEBUG] debug-file - Incremental task entry:default@ProcessRouterMap post-execution cost:5 ms .
+[2026-06-24T17:31:08.504] [DEBUG] debug-file - Current idle worker size: 1.
+[2026-06-24T17:31:08.311] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@ProcessResource is up-to-date.
+[2026-06-24T17:31:08.504] [DEBUG] debug-file - Current busy worker size: 0.
+[2026-06-24T17:31:08.318] [DEBUG] debug-file - Update task entry:default@GenerateLoaderJson input file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\router_map\default\temp-router-map.json cache from map.
+[2026-06-24T17:31:08.504] [DEBUG] debug-file - Clear worker 10.
+[2026-06-24T17:31:08.318] [DEBUG] debug-file - Update task entry:default@GenerateLoaderJson output file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\loader\default\loader.json cache.
+[2026-06-24T17:31:08.504] [DEBUG] debug-file - Worker 10 has been cleared.
+[2026-06-24T17:31:08.319] [DEBUG] debug-file - Incremental task entry:default@GenerateLoaderJson post-execution cost:9 ms .
+[2026-06-24T17:31:08.504] [DEBUG] debug-file - Current idle worker size: 0.
+[2026-06-24T17:31:08.319] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@ProcessLibs is up-to-date.
+[2026-06-24T17:31:08.504] [DEBUG] debug-file - Current busy worker size: 0.
+[2026-06-24T17:31:08.323] [DEBUG] debug-file - Update task entry:default@CompileResource input file:D:\codes\CSDI\OHAgent\entry\src\main\resources cache by regenerate.
+[2026-06-24T17:31:08.507] [DEBUG] debug-file - hvigor build process will be closed.
+[2026-06-24T17:31:08.330] [DEBUG] debug-file - Update task entry:default@CompileResource input file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\process_profile\default\module.json cache from map.
+[2026-06-24T17:31:08.513] [DEBUG] debug-file - worker[0] exits with exit code 1.
+[2026-06-24T17:31:08.330] [DEBUG] debug-file - Update task entry:default@CompileResource input file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\res\default\resConfig.json cache by regenerate.
+[2026-06-24T17:31:08.514] [DEBUG] debug-file - worker[1] exits with exit code 1.
+[2026-06-24T17:31:08.331] [DEBUG] debug-file - Update task entry:default@CompileResource output file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\res\default cache.
+[2026-06-24T17:31:08.516] [DEBUG] debug-file - Current worker pool is terminated.
+[2026-06-24T17:31:08.343] [DEBUG] debug-file - Update task entry:default@CompileResource output file:D:\codes\CSDI\OHAgent\entry\build\default\generated\r\default\ResourceTable.h cache.
+[2026-06-24T17:31:08.521] [DEBUG] debug-file - worker[10] exits with exit code 1.
+[2026-06-24T17:31:08.344] [DEBUG] debug-file - Update task entry:default@CompileResource output file:D:\codes\CSDI\OHAgent\entry\build\default\generated\r\default cache.
+[2026-06-24T17:31:08.346] [DEBUG] debug-file - Incremental task entry:default@CompileResource post-execution cost:27 ms .
+[2026-06-24T17:31:08.346] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@DoNativeStrip is up-to-date.
+[2026-06-24T17:31:08.352] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\loader\default cache from map.
+[2026-06-24T17:31:08.353] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\res\default\ResourceTable.txt cache by regenerate.
+[2026-06-24T17:31:08.353] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\res\default\ark_module.json cache by regenerate.
+[2026-06-24T17:31:08.354] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\res\default\resources\base\profile cache by regenerate.
+[2026-06-24T17:31:08.356] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:D:\codes\CSDI\OHAgent\entry\src\main\ets cache by regenerate.
+[2026-06-24T17:31:08.367] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:D:\codes\CSDI\OHAgent\entry\build\default\generated\profile\default\BuildProfile.ets cache by regenerate.
+[2026-06-24T17:31:08.584] [DEBUG] debug-file - worker[4] exits with exit code 1.
+[2026-06-24T21:00:39.587] [DEBUG] debug-file - env: nodejsVersion=v18.20.1
+[2026-06-24T21:00:40.771] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: true,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: false,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' }
+}
+[2026-06-24T21:00:40.807] [DEBUG] debug-file - hvigorfile, resolving D:\codes\CSDI\OHAgent\hvigorfile.js
+[2026-06-24T21:00:45.615] [DEBUG] debug-file - hvigorfile, require result:  [Function: appTasks]
+[2026-06-24T21:00:45.824] [DEBUG] debug-file - Start initialize project's product build option map with build mode debug.
+[2026-06-24T21:00:45.832] [DEBUG] debug-file - Product 'default' using build option: {
+  "debuggable": true
+} in this build.
+[2026-06-24T21:00:45.870] [DEBUG] debug-file - Start recording SDK configuration permission data.
+[2026-06-24T21:00:45.943] [DEBUG] debug-file - Project task initialization takes 43 ms 
+[2026-06-24T21:00:45.959] [DEBUG] debug-file - hvigorfile, resolving D:\codes\CSDI\OHAgent\entry\hvigorfile.js
+[2026-06-24T21:00:45.978] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=entry, buildMode=debug
+[2026-06-24T21:00:45.989] [DEBUG] debug-file - Module entry task initialization takes 5 ms 
+[2026-06-24T21:00:45.996] [DEBUG] debug-file - project has submodules:entry
+[2026-06-24T21:00:46.027] [DEBUG] debug-file - Configuration task cost before running: 5 s 285 ms 
+[2026-06-24T21:00:46.031] [DEBUG] debug-file - Since there is no instance or instance is terminated, create a new worker pool.
+[2026-06-24T21:00:46.034] [DEBUG] debug-file - Create  resident worker with id: 0.
+[2026-06-24T21:00:46.047] [DEBUG] debug-file - Executing task :entry:default@PreBuild
+[2026-06-24T21:00:46.073] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.085] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.075] [DEBUG] debug-file - Executing task :entry:default@GenerateMetadata
+[2026-06-24T21:00:46.107] [DEBUG] debug-file - Executing task :entry:default@CreateBuildProfile
+[2026-06-24T21:00:46.093] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.114] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.105] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.116] [DEBUG] debug-file - Executing task :entry:default@PreCheckSyscap
+[2026-06-24T21:00:46.122] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.133] [DEBUG] debug-file - Executing task :entry:default@GeneratePkgContextInfo
+[2026-06-24T21:00:46.144] [DEBUG] debug-file - Executing task :entry:default@ProcessIntegratedHsp
+[2026-06-24T21:00:46.140] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.156] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.159] [DEBUG] debug-file - Executing task :entry:default@BuildNativeWithCmake
+[2026-06-24T21:00:46.180] [DEBUG] debug-file - Executing task :entry:default@MakePackInfo
+[2026-06-24T21:00:46.176] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.193] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.196] [DEBUG] debug-file - Executing task :entry:default@SyscapTransform
+[2026-06-24T21:00:46.248] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.251] [DEBUG] debug-file - Executing task :entry:default@ProcessRouterMap
+[2026-06-24T21:00:46.264] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.269] [DEBUG] debug-file - Executing task :entry:default@BuildNativeWithNinja
+[2026-06-24T21:00:46.278] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.300] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.306] [DEBUG] debug-file - Executing task :entry:default@GenerateLoaderJson
+[2026-06-24T21:00:46.331] [DEBUG] debug-file - Incremental task entry:default@GenerateLoaderJson pre-execution cost: 14 ms .
+[2026-06-24T21:00:46.346] [DEBUG] debug-file - Executing task :entry:default@ProcessLibs
+[2026-06-24T21:00:46.340] [INFO] debug-file - UP-TO-DATE :entry:default@GenerateLoaderJson...  
+[2026-06-24T21:00:46.344] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.238] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.357] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.363] [DEBUG] debug-file - Executing task :entry:default@CompileResource
+[2026-06-24T21:00:46.440] [DEBUG] debug-file - Use tool [D:\codes\CSDI\SDK\windows\13\toolchains\restool.exe]
+ [
+  'D:\\codes\\CSDI\\SDK\\windows\\13\\toolchains\\restool.exe',
+  '-l',
+  'D:\\codes\\CSDI\\OHAgent\\entry\\build\\default\\intermediates\\res\\default\\resConfig.json'
+]
+[2026-06-24T21:00:39.593] [DEBUG] debug-file - env: hvigor-config.json5 content = { modelVersion: '5.0.0', dependencies: {} }
+[2026-06-24T21:00:40.780] [DEBUG] debug-file - Cache service initialization finished in 8 ms 
+[2026-06-24T21:00:45.616] [DEBUG] debug-file - hvigorfile, binding system plugins [Function: appTasks]
+[2026-06-24T21:00:45.824] [DEBUG] debug-file - Picking option from product 'default' with build mode 'debug'.
+[2026-06-24T21:00:45.834] [DEBUG] debug-file - not found resModel json file in : D:\codes\CSDI\OHAgent\entry\src\ohosTest\module.json5
+[2026-06-24T21:00:45.892] [DEBUG] debug-file - Sdk init in 48 ms 
+[2026-06-24T21:00:45.943] [DEBUG] debug-file - hvigorfile, resolve finished D:\codes\CSDI\OHAgent\hvigorfile.js
+[2026-06-24T21:00:45.961] [DEBUG] debug-file - hvigorfile, require result:  [Function: hapTasks]
+[2026-06-24T21:00:45.978] [DEBUG] debug-file - Target 'default' config: {}
+[2026-06-24T21:00:45.990] [DEBUG] debug-file - hvigorfile, resolve finished D:\codes\CSDI\OHAgent\entry\hvigorfile.js
+[2026-06-24T21:00:45.999] [DEBUG] debug-file - start to load updatedOhPackageInfo to the disk
+[2026-06-24T21:00:46.032] [DEBUG] debug-file - Worker pool is initialized with config:  {
+  minPoolNum: 2,
+  maxPoolNum: undefined,
+  maxCoreSize: undefined,
+  cacheCapacity: undefined,
+  cacheTtl: undefined
+}
+[2026-06-24T21:00:46.063] [DEBUG] debug-file - Incremental task entry:default@PreBuild pre-execution cost: 11 ms .
+[2026-06-24T21:00:46.073] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.037] [DEBUG] debug-file - Create  resident worker with id: 1.
+[2026-06-24T21:00:46.085] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.108] [DEBUG] debug-file - Task 'entry:default@CreateBuildProfile' cost while wrapping incremental declarations: 2 ms 
+[2026-06-24T21:00:46.076] [DEBUG] debug-file - Task 'entry:default@GenerateMetadata' cost while wrapping incremental declarations: 2 ms 
+[2026-06-24T21:00:46.093] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.114] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.116] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.105] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.122] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.133] [DEBUG] debug-file - Task 'entry:default@GeneratePkgContextInfo' cost while wrapping incremental declarations: 1 ms 
+[2026-06-24T21:00:46.146] [DEBUG] debug-file - entry:default@ProcessIntegratedHsp is not up-to-date, since the output file 'D:\codes\CSDI\OHAgent\build\cache\default\integrated_hsp\integratedHspCache.json' does not exist.
+[2026-06-24T21:00:46.140] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.156] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.159] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.186] [DEBUG] debug-file - Incremental task entry:default@MakePackInfo pre-execution cost: 4 ms .
+[2026-06-24T21:00:46.176] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.193] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.196] [DEBUG] debug-file - File: 'D:\codes\CSDI\OHAgent\entry\src\main\syscap.json' from 'sysCapJsonPath' is not exists, just ignore.
+[2026-06-24T21:00:46.248] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.257] [DEBUG] debug-file - Incremental task entry:default@ProcessRouterMap pre-execution cost: 5 ms .
+[2026-06-24T21:00:46.264] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.269] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.279] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.300] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.331] [DEBUG] debug-file - entry : default@GenerateLoaderJson cost memory 0.5680389404296875
+[2026-06-24T21:00:46.352] [DEBUG] debug-file - Incremental task entry:default@ProcessLibs pre-execution cost: 3 ms .
+[2026-06-24T21:00:46.344] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.238] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.357] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.371] [DEBUG] debug-file - entry:default@CompileResource is not up-to-date, since the input file 'D:\codes\CSDI\OHAgent\entry\src\main\resources' has been changed.
+[2026-06-24T21:00:46.446] [DEBUG] debug-file - current process  memoryUsage: {
+  rss: 225460224,
+  heapTotal: 146321408,
+  heapUsed: 105959728,
+  external: 3147254,
+  arrayBuffers: 133316
+} os memoryUsage :11.913562774658203
+[2026-06-24T21:00:39.596] [DEBUG] debug-file - env: daemon=false
+[2026-06-24T21:00:45.824] [DEBUG] debug-file - Product 'default' build option: {}
+[2026-06-24T21:00:45.843] [DEBUG] debug-file - No signingConfig found, initRemoteHspCache failed.
+[2026-06-24T21:00:45.961] [DEBUG] debug-file - hvigorfile, binding system plugins [Function: hapTasks]
+[2026-06-24T21:00:45.979] [DEBUG] debug-file - Target 'ohosTest' config: {}
+[2026-06-24T21:00:46.008] [DEBUG] debug-file - load to the disk finished
+[2026-06-24T21:00:46.063] [DEBUG] debug-file - entry : default@PreBuild cost memory 0.5154190063476562
+[2026-06-24T21:00:46.073] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T21:00:46.039] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.085] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T21:00:46.110] [DEBUG] debug-file - Incremental task entry:default@CreateBuildProfile pre-execution cost: 2 ms .
+[2026-06-24T21:00:46.078] [DEBUG] debug-file - Incremental task entry:default@GenerateMetadata pre-execution cost: 2 ms .
+[2026-06-24T21:00:46.093] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T21:00:46.114] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T21:00:46.116] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.105] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T21:00:46.122] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T21:00:46.134] [DEBUG] debug-file - entry : default@GeneratePkgContextInfo cost memory 0.02854156494140625
+[2026-06-24T21:00:46.146] [DEBUG] debug-file - Incremental task entry:default@ProcessIntegratedHsp pre-execution cost: 2 ms .
+[2026-06-24T21:00:46.140] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T21:00:46.156] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T21:00:46.159] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.186] [DEBUG] debug-file - entry : default@MakePackInfo cost memory 0.1253204345703125
+[2026-06-24T21:00:46.176] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T21:00:46.193] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T21:00:46.248] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T21:00:46.198] [DEBUG] debug-file - Task 'entry:default@SyscapTransform' cost while wrapping incremental declarations: 2 ms 
+[2026-06-24T21:00:46.257] [DEBUG] debug-file - entry : default@ProcessRouterMap cost memory 0.13730621337890625
+[2026-06-24T21:00:46.264] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T21:00:46.270] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.279] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T21:00:46.300] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T21:00:46.352] [DEBUG] debug-file - entry : default@ProcessLibs cost memory 0.11083984375
+[2026-06-24T21:00:46.344] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T21:00:46.238] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T21:00:46.357] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T21:00:46.372] [DEBUG] debug-file - Incremental task entry:default@CompileResource pre-execution cost: 7 ms .
+[2026-06-24T21:00:39.596] [DEBUG] debug-file - no-daemon, use the parent process.execArgv --max-old-space-size=8192,--expose-gc
+[2026-06-24T21:00:45.824] [DEBUG] debug-file - End initialize project's product build option map with build mode 'debug'.
+[2026-06-24T21:00:45.979] [DEBUG] debug-file - Module 'entry' target 'default' build option: {
+  "debuggable": true,
+  "copyFrom": "default"
+}
+[2026-06-24T21:00:46.013] [DEBUG] debug-file - Module OHAgent Collected Dependency: 
+[2026-06-24T21:00:46.068] [INFO] debug-file - UP-TO-DATE :entry:default@PreBuild...  
+[2026-06-24T21:00:46.039] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.085] [DEBUG] debug-file - Executing task :entry:default@ConfigureCmake
+[2026-06-24T21:00:46.110] [DEBUG] debug-file - entry : default@CreateBuildProfile cost memory 0.09117889404296875
+[2026-06-24T21:00:46.078] [DEBUG] debug-file - entry : default@GenerateMetadata cost memory 0.0835418701171875
+[2026-06-24T21:00:46.094] [DEBUG] debug-file - Executing task :entry:default@MergeProfile
+[2026-06-24T21:00:46.116] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T21:00:46.134] [DEBUG] debug-file - runTaskFromQueue task cost before running: 5 s 392 ms 
+[2026-06-24T21:00:46.146] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.159] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T21:00:46.187] [INFO] debug-file - UP-TO-DATE :entry:default@MakePackInfo...  
+[2026-06-24T21:00:46.232] [DEBUG] debug-file - Incremental task entry:default@SyscapTransform pre-execution cost: 34 ms .
+[2026-06-24T21:00:46.259] [INFO] debug-file - UP-TO-DATE :entry:default@ProcessRouterMap...  
+[2026-06-24T21:00:46.270] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T21:00:46.281] [DEBUG] debug-file - restool module names: entry; moduleName=entry, taskName=default@ProcessResource
+[2026-06-24T21:00:46.352] [INFO] debug-file - UP-TO-DATE :entry:default@ProcessLibs...  
+[2026-06-24T21:00:46.241] [DEBUG] debug-file - Executing task :entry:default@ProcessProfile
+[2026-06-24T21:00:46.359] [DEBUG] debug-file - restool module names: entry; moduleName=entry, taskName=default@CompileResource
+[2026-06-24T21:00:45.979] [DEBUG] debug-file - Module 'entry' target 'ohosTest' build option: {
+  "debuggable": true
+}
+[2026-06-24T21:00:46.013] [DEBUG] debug-file - Module OHAgent's total dependency: 0
+[2026-06-24T21:00:46.039] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T21:00:46.110] [INFO] debug-file - UP-TO-DATE :entry:default@CreateBuildProfile...  
+[2026-06-24T21:00:46.079] [INFO] debug-file - UP-TO-DATE :entry:default@GenerateMetadata...  
+[2026-06-24T21:00:46.086] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.099] [DEBUG] debug-file - Incremental task entry:default@MergeProfile pre-execution cost: 4 ms .
+[2026-06-24T21:00:46.117] [DEBUG] debug-file - entry : default@PreCheckSyscap cost memory 0.034149169921875
+[2026-06-24T21:00:46.134] [INFO] debug-file - Finished :entry:default@GeneratePkgContextInfo... after 2 ms 
+[2026-06-24T21:00:46.146] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.160] [DEBUG] debug-file - entry : default@BuildNativeWithCmake cost memory 0.03098297119140625
+[2026-06-24T21:00:46.232] [DEBUG] debug-file - entry : default@SyscapTransform cost memory 0.11728668212890625
+[2026-06-24T21:00:46.271] [DEBUG] debug-file - entry : default@BuildNativeWithNinja cost memory 0.046112060546875
+[2026-06-24T21:00:46.286] [DEBUG] debug-file - Executing task :entry:default@ProcessResource
+[2026-06-24T21:00:46.243] [DEBUG] debug-file - Incremental task entry:default@ProcessProfile pre-execution cost: 2 ms .
+[2026-06-24T21:00:45.979] [DEBUG] debug-file - End initialize module-target build option map, moduleName=entry
+[2026-06-24T21:00:46.016] [DEBUG] debug-file - Module entry Collected Dependency: 
+[2026-06-24T21:00:46.086] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.099] [DEBUG] debug-file - entry : default@MergeProfile cost memory 0.09986114501953125
+[2026-06-24T21:00:46.117] [DEBUG] debug-file - runTaskFromQueue task cost before running: 5 s 375 ms 
+[2026-06-24T21:00:46.146] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T21:00:46.160] [DEBUG] debug-file - runTaskFromQueue task cost before running: 5 s 418 ms 
+[2026-06-24T21:00:46.233] [INFO] debug-file - UP-TO-DATE :entry:default@SyscapTransform...  
+[2026-06-24T21:00:46.272] [DEBUG] debug-file - runTaskFromQueue task cost before running: 5 s 529 ms 
+[2026-06-24T21:00:46.289] [DEBUG] debug-file - Incremental task entry:default@ProcessResource pre-execution cost: 3 ms .
+[2026-06-24T21:00:46.243] [DEBUG] debug-file - entry : default@ProcessProfile cost memory 0.0537261962890625
+[2026-06-24T21:00:45.979] [DEBUG] debug-file - Module 'entry' target 'default' using build option: {
+  "debuggable": true,
+  "copyFrom": "default"
+} in this build.
+[2026-06-24T21:00:46.016] [DEBUG] debug-file - Module entry's total dependency: 0
+[2026-06-24T21:00:46.086] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T21:00:46.099] [INFO] debug-file - UP-TO-DATE :entry:default@MergeProfile...  
+[2026-06-24T21:00:46.117] [INFO] debug-file - Finished :entry:default@PreCheckSyscap... after 1 ms 
+[2026-06-24T21:00:46.146] [DEBUG] debug-file - entry : default@ProcessIntegratedHsp cost memory 0.09102630615234375
+[2026-06-24T21:00:46.161] [INFO] debug-file - Finished :entry:default@BuildNativeWithCmake... after 2 ms 
+[2026-06-24T21:00:46.273] [INFO] debug-file - Finished :entry:default@BuildNativeWithNinja... after 3 ms 
+[2026-06-24T21:00:46.289] [DEBUG] debug-file - entry : default@ProcessResource cost memory 0.12981414794921875
+[2026-06-24T21:00:46.243] [INFO] debug-file - UP-TO-DATE :entry:default@ProcessProfile...  
+[2026-06-24T21:00:46.023] [DEBUG] debug-file - Configuration phase cost:5 s 232 ms 
+[2026-06-24T21:00:46.086] [DEBUG] debug-file - entry : default@ConfigureCmake cost memory 0.02959442138671875
+[2026-06-24T21:00:46.146] [DEBUG] debug-file - runTaskFromQueue task cost before running: 5 s 404 ms 
+[2026-06-24T21:00:46.294] [INFO] debug-file - UP-TO-DATE :entry:default@ProcessResource...  
+[2026-06-24T21:00:46.086] [DEBUG] debug-file - runTaskFromQueue task cost before running: 5 s 344 ms 
+[2026-06-24T21:00:46.147] [INFO] debug-file - Finished :entry:default@ProcessIntegratedHsp... after 3 ms 
+[2026-06-24T21:00:46.087] [INFO] debug-file - Finished :entry:default@ConfigureCmake... after 1 ms 
+[2026-06-24T21:00:46.627] [DEBUG] debug-file - Warning: 'extensionPath' value cannot be empty.
+at D:\codes\CSDI\OHAgent\entry\build\default\intermediates\res\default\opt-compression.json
+
+[2026-06-24T21:00:46.736] [DEBUG] debug-file - Info: scale icon is not enable.
+
+[2026-06-24T21:00:46.749] [DEBUG] debug-file - Info: restool resources compile success.
+
+[2026-06-24T21:00:46.759] [DEBUG] debug-file - entry : default@CompileResource cost memory -6.652458190917969
+[2026-06-24T21:00:46.759] [DEBUG] debug-file - runTaskFromQueue task cost before running: 6 s 17 ms 
+[2026-06-24T21:00:46.767] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.771] [DEBUG] debug-file - Executing task :entry:default@DoNativeStrip
+[2026-06-24T21:00:46.778] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.798] [DEBUG] debug-file - entry:default@CompileArkTS is not up-to-date, since the input file 'D:\codes\CSDI\OHAgent\entry\build\default\intermediates\res\default\ResourceTable.txt' has been changed.
+[2026-06-24T21:00:46.784] [DEBUG] debug-file - Executing task :entry:default@CompileArkTS
+[2026-06-24T21:00:46.817] [DEBUG] debug-file - build config:
+[2026-06-24T21:00:46.821] [DEBUG] debug-file - default@CompileArkTS work[0] is pushed to ready queue.
+[2026-06-24T21:00:46.826] [DEBUG] debug-file - default@CompileArkTS work[1] is pushed to ready queue.
+[2026-06-24T21:00:46.832] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.837] [DEBUG] debug-file - Executing task :entry:default@BuildJS
+[2026-06-24T21:00:46.845] [DEBUG] debug-file - entry : default@BuildJS cost memory 0.37644195556640625
+[2026-06-24T21:00:46.762] [INFO] debug-file - Finished :entry:default@CompileResource... after 397 ms 
+[2026-06-24T21:00:46.768] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.778] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.772] [DEBUG] debug-file - Task 'entry:default@DoNativeStrip' cost while wrapping incremental declarations: 1 ms 
+[2026-06-24T21:00:46.798] [DEBUG] debug-file - Incremental task entry:default@CompileArkTS pre-execution cost: 8 ms .
+[2026-06-24T21:00:46.817] [DEBUG] debug-file - {
+  moduleType: 'entry',
+  perf: 0,
+  targetName: '.default',
+  packageManagerType: 'ohpm',
+  localPropertiesPath: 'D:\\codes\\CSDI\\OHAgent\\local.properties',
+  isPreview: false,
+  isOhosTest: false,
+  isLocalTest: false,
+  buildMode: 'Debug',
+  watchMode: 'false',
+  aceProfilePath: 'D:\\codes\\CSDI\\OHAgent\\entry\\build\\default\\intermediates\\res\\default\\resources\\base\\profile',
+  etsLoaderPath: 'D:\\codes\\CSDI\\SDK\\windows\\ets\\build-tools\\ets-loader',
+  modulePath: 'D:\\codes\\CSDI\\OHAgent\\entry',
+  testFrameworkPar: {
+    testMode: undefined,
+    coveragePathFilter: undefined,
+    coverageMode: undefined
+  },
+  needCoverageInsert: false,
+  debugLine: false,
+  projectTopDir: 'D:\\codes\\CSDI\\OHAgent',
+  compileSdkVersion: 13,
+  compatibleSdkVersion: 13,
+  compatibleSdkVersionStage: undefined,
+  bundleName: 'e***t',
+  etsLoaderVersion: '5.0.1.115',
+  etsLoaderReleaseType: 'Release',
+  aotCompileMode: 'type',
+  apPath: 'D:\\codes\\CSDI\\OHAgent\\entry\\modules.ap',
+  entryModuleName: 'entry',
+  entryModuleVersion: '1.0.0',
+  entryPackageName: 'entry',
+  allModuleNameHash: '3498074db07490a97c4f75199492b018',
+  externalApiPaths: [],
+  compilerTypes: undefined,
+  isCrossplatform: false,
+  hvigorPluginFile: undefined,
+  compilePluginPath: undefined,
+  buildGeneratedProfilePath: 'D:\\codes\\CSDI\\OHAgent\\entry\\build\\default\\generated\\profile\\default',
+  bundleType: 'app',
+  arkTSVersion: undefined,
+  apiVersion: 13,
+  needCompleteSourcesMap: false,
+  isFaMode: false,
+  strictMode: undefined,
+  buildDir: 'D:\\codes\\CSDI\\OHAgent\\entry\\build',
+  deviceTypes: [ 'default' ],
+  useNormalizedOHMUrl: false,
+  pkgContextInfo: undefined,
+  ohPackagePathMap: {},
+  dependencyAliasMap: {},
+  permission: {
+    requestPermissions: [ [Object], [Object], [Object], [Object] ],
+    definePermissions: undefined
+  },
+  integratedHsp: false,
+  projectArkOption: undefined,
+  sourceMapDir: undefined,
+  branchElimination: false,
+  transformLib: undefined,
+  caseSensitiveCheck: false,
+  tsImportSendable: false,
+  resolveConflictMode: true,
+  depName2RootPath: {},
+  depName2DepInfo: {},
+  rootPathSet: [ 'D:\\codes\\CSDI\\OHAgent' ],
+  useNativeResolver: true,
+  shouldEmitJs: true,
+  autoLazyImport: undefined,
+  aceModuleJsonPath: 'D:\\codes\\CSDI\\OHAgent\\entry\\build\\default\\intermediates\\res\\default\\ark_module.json',
+  appResource: 'D:\\codes\\CSDI\\OHAgent\\entry\\build\\default\\intermediates\\res\\default\\ResourceTable.txt',
+  rawFileResource: 'D:\\codes\\CSDI\\OHAgent\\entry\\build\\default\\intermediates\\res\\default\\resources\\rawfile',
+  resourceTableHash: '148b654b12aad927d1774edc09566e2f',
+  runtimeOS: 'OpenHarmony',
+  sdkInfo: 'true:13:5.0.1.115:Release',
+  aceModuleRoot: 'D:\\codes\\CSDI\\OHAgent\\entry\\src\\main\\ets',
+  compileMode: 'esmodule',
+  aceSuperVisualPath: 'D:\\codes\\CSDI\\OHAgent\\entry\\src\\main\\supervisual',
+  aceBuildJson: 'D:\\codes\\CSDI\\OHAgent\\entry\\build\\default\\intermediates\\loader\\default\\loader.json',
+  cachePath: 'D:\\codes\\CSDI\\OHAgent\\entry\\build\\default\\cache\\default\\default@CompileArkTS\\esmodule\\debug',
+  aceModuleBuild: 'D:\\codes\\CSDI\\OHAgent\\entry\\build\\default\\intermediates\\loader_out\\default\\ets',
+  supportChunks: true,
+  declaredFilesPath: undefined,
+  pkgNameToPkgBriefInfo: {
+    entry: {
+      pkgRoot: 'D:\\codes\\CSDI\\OHAgent\\entry',
+      originalSourceRoots: undefined,
+      sourceRoots: [Array],
+      pkgName: 'entry'
+    }
+  },
+  projectModel: {
+    'D:\\codes\\CSDI\\OHAgent\\entry\\src\\main': {
+      moduleName: 'entry',
+      modulePkgPath: 'D:\\codes\\CSDI\\OHAgent\\entry',
+      belongProjectPath: 'D:\\codes\\CSDI\\OHAgent'
+    },
+    'D:\\codes\\CSDI\\OHAgent\\entry\\build\\default\\intermediates\\src\\ohosTest\\ets': {
+      moduleName: 'entry',
+      modulePkgPath: 'D:\\codes\\CSDI\\OHAgent\\entry',
+      belongProjectPath: 'D:\\codes\\CSDI\\OHAgent'
+    },
+    'D:\\codes\\CSDI\\OHAgent\\entry\\src\\ohosTest': {
+      moduleName: 'entry',
+      modulePkgPath: 'D:\\codes\\CSDI\\OHAgent\\entry',
+      belongProjectPath: 'D:\\codes\\CSDI\\OHAgent'
+    },
+    'D:\\codes\\CSDI\\OHAgent\\entry': {
+      moduleName: 'entry',
+      modulePkgPath: 'D:\\codes\\CSDI\\OHAgent\\entry',
+      belongProjectPath: 'D:\\codes\\CSDI\\OHAgent'
+    },
+    'D:\\codes\\CSDI\\OHAgent': {
+      moduleName: 'OHAgent',
+      modulePkgPath: 'D:\\codes\\CSDI\\OHAgent',
+      belongProjectPath: 'D:\\codes\\CSDI\\OHAgent'
+    }
+  },
+  pkgJsonFileHash: '93321d2e4afa7b04c40eaba398e5d0fd',
+  allModulePaths: [ 'D:\\codes\\CSDI\\OHAgent\\entry' ],
+  routerMap: {},
+  obfuscationOptions: undefined,
+  compileBlockPkg: [],
+  mockParams: {
+    decorator: '@MockSetup',
+    packageName: '@ohos/hamock',
+    etsSourceRootPath: 'src/main/ets',
+    mockConfigPath: undefined,
+    mockConfigKey2ModuleInfo: {}
+  },
+  otherPaths: {
+    'entry/*': [
+      '..\\*',
+      '..\\..\\..\\build\\default\\generated\\profile\\default\\*'
+    ]
+  },
+  collectImportersConfig: undefined
+}
+[2026-06-24T21:00:46.821] [DEBUG] debug-file - A work dispatched to worker[11] failed because unable to get work from ready queue.
+[2026-06-24T21:00:46.826] [DEBUG] debug-file - A work dispatched to worker[11] failed because unable to get work from ready queue.
+[2026-06-24T21:00:46.832] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.846] [DEBUG] debug-file - runTaskFromQueue task cost before running: 6 s 104 ms 
+[2026-06-24T21:00:46.768] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T21:00:46.773] [DEBUG] debug-file - Incremental task entry:default@DoNativeStrip pre-execution cost: 2 ms .
+[2026-06-24T21:00:46.778] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T21:00:46.819] [DEBUG] debug-file - default@CompileArkTS work[0] is submitted.
+[2026-06-24T21:00:46.821] [DEBUG] debug-file - A work dispatched to worker[10] failed because unable to get work from ready queue.
+[2026-06-24T21:00:46.826] [DEBUG] debug-file - Create  resident worker with id: 10.
+[2026-06-24T21:00:46.851] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.832] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T21:00:46.856] [DEBUG] debug-file - Executing task :entry:default@CacheNativeLibs
+[2026-06-24T21:00:46.846] [INFO] debug-file - Finished :entry:default@BuildJS... after 9 ms 
+[2026-06-24T21:00:46.773] [DEBUG] debug-file - entry : default@DoNativeStrip cost memory 0.06943511962890625
+[2026-06-24T21:00:46.821] [DEBUG] debug-file - A work dispatched to worker[9] failed because unable to get work from ready queue.
+[2026-06-24T21:00:46.827] [DEBUG] debug-file - default@CompileArkTS work[1] has been dispatched to worker[10].
+[2026-06-24T21:00:46.851] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:46.856] [DEBUG] debug-file - Task 'entry:default@CacheNativeLibs' cost while wrapping incremental declarations: 1 ms 
+[2026-06-24T21:00:46.773] [INFO] debug-file - UP-TO-DATE :entry:default@DoNativeStrip...  
+[2026-06-24T21:00:46.821] [DEBUG] debug-file - A work dispatched to worker[8] failed because unable to get work from ready queue.
+[2026-06-24T21:00:46.827] [DEBUG] debug-file - default@CompileArkTS work[1] is dispatched.
+[2026-06-24T21:00:46.851] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T21:00:46.859] [DEBUG] debug-file - Incremental task entry:default@CacheNativeLibs pre-execution cost: 3 ms .
+[2026-06-24T21:00:46.821] [DEBUG] debug-file - A work dispatched to worker[7] failed because unable to get work from ready queue.
+[2026-06-24T21:00:46.827] [DEBUG] debug-file - entry : default@CompileArkTS cost memory 1.5502777099609375
+[2026-06-24T21:00:46.859] [DEBUG] debug-file - entry : default@CacheNativeLibs cost memory 0.079437255859375
+[2026-06-24T21:00:46.821] [DEBUG] debug-file - A work dispatched to worker[6] failed because unable to get work from ready queue.
+[2026-06-24T21:00:46.859] [INFO] debug-file - UP-TO-DATE :entry:default@CacheNativeLibs...  
+[2026-06-24T21:00:46.821] [DEBUG] debug-file - A work dispatched to worker[5] failed because unable to get work from ready queue.
+[2026-06-24T21:00:46.822] [DEBUG] debug-file - Create  resident worker with id: 4.
+[2026-06-24T21:00:46.861] [DEBUG] debug-file - hvigor start cli arguments:{
+  prop: [ 'product=default' ],
+  mode: 'module',
+  daemon: false,
+  _: [ 'assembleHap' ],
+  env: {
+    ALLUSERSPROFILE: 'C:\\ProgramData',
+    APPDATA: 'C:\\Users\\23788\\AppData\\Roaming',
+    ARMCONF: 'D:\\ARM\\ADSv1_2\\BIN',
+    ARMDLL: 'D:\\ARM\\ADSv1_2\\BIN',
+    ARMHOME: 'D:\\ARM\\ADSv1_2',
+    ARMINC: 'D:\\ARM\\ADSv1_2\\INCLUDE',
+    ARMLIB: 'D:\\ARM\\ADSv1_2\\LIB',
+    CCHZPATH: 'E:\\CTEX\\CTeX\\cct\\fonts',
+    CCPKPATH: 'E:\\CTEX\\CTeX\\fonts\\pk\\modeless\\cct\\dpi$d',
+    ChocolateyInstall: 'C:\\ProgramData\\chocolatey',
+    ChocolateyLastPathUpdate: '133692499014146608',
+    CHROME_CRASHPAD_PIPE_NAME: '\\\\.\\pipe\\crashpad_30180_FFPEYSNLOGJHZSCG',
+    CODEX_INTERNAL_ORIGINATOR_OVERRIDE: 'codex_vscode',
+    CODEX_THREAD_ID: '019eceef-3739-77d3-aefd-7c92cfcbb0bc',
+    CommonProgramFiles: 'C:\\Program Files\\Common Files',
+    'CommonProgramFiles(x86)': 'C:\\Program Files (x86)\\Common Files',
+    CommonProgramW6432: 'C:\\Program Files\\Common Files',
+    COMPUTERNAME: 'LAPTOP-K613AKU3',
+    ComSpec: 'C:\\WINDOWS\\system32\\cmd.exe',
+    CONDA_DEFAULT_ENV: 'base',
+    CONDA_EXE: 'C:\\Users\\23788\\miniconda3\\Scripts\\conda.exe',
+    CONDA_PREFIX: 'C:\\Users\\23788\\miniconda3',
+    CONDA_PROMPT_MODIFIER: '(base) ',
+    CONDA_PYTHON_EXE: 'C:\\Users\\23788\\miniconda3\\python.exe',
+    CONDA_SHLVL: '1',
+    config: '{"product":"default"}',
+    CUDA_PATH: 'C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v11.2',
+    CUDA_PATH_V11_2: 'C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v11.2',
+    CUDA_PATH_V12_6: 'C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6',
+    DEBUG: 'release',
+    DriverData: 'C:\\Windows\\System32\\Drivers\\DriverData',
+    EFC_13232_1592913036: '1',
+    EFC_13232_4126798990: '1',
+    ELECTRON_RUN_AS_NODE: '1',
+    GOPATH: 'C:\\Users\\23788\\go',
+    HDC_SERVER_PORT: '65037',
+    HOMEDRIVE: 'C:',
+    HOMEPATH: '\\Users\\23788',
+    HTTPS_PROXY: 'http://127.0.0.1:7890',
+    HTTP_PROXY: 'http://127.0.0.1:7890',
+    'IntelliJ IDEA': 'D:\\JetBrains\\IntelliJ IDEA 2024.1.4\\bin;',
+    KMP_DUPLICATE_LIB_OK: 'TRUE',
+    LOCALAPPDATA: 'C:\\Users\\23788\\AppData\\Local',
+    LOGONSERVER: '\\\\LAPTOP-K613AKU3',
+    MinGW_HOME: 'C:\\MinGW\\mingw64',
+    MKL_SERIAL: 'YES',
+    MYSQL_HOME: 'D:\\MySQL\\Files\\MySQL\\MySQL Server 8.0',
+    NIEXTCCOMPILERSUPP: 'C:\\Program Files (x86)\\National Instruments\\Shared\\ExternalCompilerSupport\\C\\',
+    NODE_PATH: 'C:\\Users\\23788\\.hvigor\\project_caches\\83fa63e2e15e8eba285c324d67b6a9a2\\workspace\\node_modules',
+    'npm_config_auto-install-peers': 'false',
+    'npm_config_update-notifier': 'false',
+    NUMBER_OF_PROCESSORS: '12',
+    NVCUDASAMPLES11_2_ROOT: 'C:\\ProgramData\\NVIDIA Corporation\\CUDA Samples\\v11.2',
+    NVCUDASAMPLES_ROOT: 'C:\\ProgramData\\NVIDIA Corporation\\CUDA Samples\\v11.2',
+    NVM_HOME: 'C:\\Users\\23788\\AppData\\Roaming\\nvm',
+    NVM_SYMLINK: 'C:\\Program Files\\nodejs',
+    NVTOOLSEXT_PATH: 'C:\\Program Files\\NVIDIA Corporation\\NvToolsExt\\',
+    OHOS_SDK_NATIVE: 'D:\\codes\\CSDI\\SDK\\windows\\13\\native',
+    ohpmBin: 'D:\\Program Files\\DevEco Studio\\tools\\ohpm\\bin\\ohpm.bat',
+    OneDrive: 'C:\\Users\\23788\\OneDrive',
+    OneDriveConsumer: 'C:\\Users\\23788\\OneDrive',
+    OS: 'Windows_NT',
+    PATH: 'C:\\Users\\23788\\miniconda3;C:\\Users\\23788\\miniconda3\\Library\\mingw-w64\\bin;C:\\Users\\23788\\miniconda3\\Library\\usr\\bin;C:\\Users\\23788\\miniconda3\\Library\\bin;C:\\Users\\23788\\miniconda3\\Scripts;C:\\Users\\23788\\miniconda3\\bin;C:\\Users\\23788\\miniconda3\\condabin;C:\\Users\\23788\\.codex\\tmp\\arg0\\codex-arg03yS5Dp;C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v11.2\\bin;C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v11.2\\libnvvp;C:\\Program Files\\NVIDIA\\CUDNN\\v9.6\\bin;C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\bin;C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\libnvvp;C:\\Program Files\\Common Files\\Oracle\\Java\\javapath;D:\\ARM\\ADSv1_2\\bin;C:\\Program Files\\ARM\\ADSv1_2\\bin;C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath;D:\\VMware\\bin;C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0;C:\\Windows\\System32\\OpenSSH;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0;C:\\WINDOWS\\System32\\OpenSSH;C:\\Program Files\\MEGA11;C:\\Program Files\\Graphviz\\bin;C:\\ProgramData\\chocolatey\\bin;C:\\Users\\23788\\AppData\\Roaming\\nvm;C:\\Program Files\\nodejs;C:\\Program Files\\Git\\cmd;C:\\Program Files\\TortoiseGit\\bin;C:\\MinGW\\mingw64\\bin;D:\\tools\\win_flex_bison-latest;D:\\MySQL\\Files\\MySQL\\MySQL Server 8.0\\bin;E:\\CTEX\\UserData\\miktex\\bin;E:\\CTEX\\MiKTeX\\miktex\\bin\\x64;E:\\CTEX\\CTeX\\ctex\\bin;E:\\CTEX\\CTeX\\cct\\bin;E:\\CTEX\\CTeX\\ty\\bin;E:\\CTEX\\Ghostscript\\gs10.01.1\\bin;E:\\CTEX\\WinEdt;C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn;C:\\minikube;C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2020.3.1;E:\\MATLAB\\R2024a\\runtime\\win64;E:\\MATLAB\\R2024a\\bin;C:\\Program Files\\WireGuard;C:\\Program Files\\dotnet;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0;C:\\WINDOWS\\System32\\OpenSSH;C:\\Program Files\\PuTTY;C:\\Program Files\\Go\\bin;C:\\Users\\23788\\AppData\\Local\\Microsoft\\WindowsApps;D:\\PyCharm Community Edition 2023.3.2\\bin;.;C:\\Users\\23788\\AppData\\Local\\Programs\\Microsoft VS Code\\bin;C:\\Users\\23788\\AppData\\Roaming\\nvm;C:\\Program Files\\nodejs;C:\\Users\\23788\\AppData\\Roaming\\nvm\\v18.19.0\\node_modules\\vite;C:\\Program Files (x86)\\Nmap;D:\\JetBrains\\IntelliJ IDEA 2024.1.4\\bin;.;C:\\Users\\23788\\miniconda3;C:\\Users\\23788\\miniconda3\\Scripts;C:\\Users\\23788\\miniconda3\\Library\\bin;C:\\Program Files\\Multipass\\bin;E:\\w64devkit\\w64devkit\\bin;C:\\Users\\23788\\go\\bin;C:\\Users\\23788\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Ngrok.Ngrok_Microsoft.Winget.Source_8wekyb3d8bbwe;.;c:\\Users\\23788\\.vscode\\extensions\\openai.chatgpt-26.616.81150-win32-x64\\bin\\windows-x86_64',
+    PATHEXT: '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL',
+    PROCESSOR_ARCHITECTURE: 'AMD64',
+    PROCESSOR_IDENTIFIER: 'AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD',
+    PROCESSOR_LEVEL: '25',
+    PROCESSOR_REVISION: '5000',
+    ProgramData: 'C:\\ProgramData',
+    ProgramFiles: 'C:\\Program Files',
+    'ProgramFiles(x86)': 'C:\\Program Files (x86)',
+    ProgramW6432: 'C:\\Program Files',
+    PSModulePath: 'C:\\Users\\23788\\Documents\\WindowsPowerShell\\Modules;C:\\Program Files\\WindowsPowerShell\\Modules;C:\\WINDOWS\\system32\\WindowsPowerShell\\v1.0\\Modules',
+    PUBLIC: 'C:\\Users\\Public',
+    'PyCharm Community Edition': 'D:\\PyCharm Community Edition 2023.3.2\\bin;',
+    PYENV: '%USERPROFILE%\\.pyenv\\pyenv-win\\',
+    PYENV_VERSION: '3.9.7',
+    RUST_LOG: 'warn',
+    SESSIONNAME: 'Console',
+    SSL_CERT_DIR: 'C:\\Users\\23788\\miniconda3\\Library\\ssl\\certs',
+    SSL_CERT_FILE: 'C:\\Users\\23788\\miniconda3\\Library\\ssl\\cacert.pem',
+    SystemDrive: 'C:',
+    SystemRoot: 'C:\\WINDOWS',
+    TEMP: 'C:\\Users\\23788\\AppData\\Local\\Temp',
+    TMP: 'C:\\Users\\23788\\AppData\\Local\\Temp',
+    USERDOMAIN: 'LAPTOP-K613AKU3',
+    USERDOMAIN_ROAMINGPROFILE: 'LAPTOP-K613AKU3',
+    USERNAME: '23788',
+    USERPROFILE: 'C:\\Users\\23788',
+    VBOX_MSI_INSTALL_PATH: 'C:\\Program Files\\Oracle\\VirtualBox\\',
+    VSCODE_CODE_CACHE_PATH: 'C:\\Users\\23788\\AppData\\Roaming\\Code\\CachedData\\fcf604774b9f2674b473065736ee75077e256353',
+    VSCODE_CRASH_REPORTER_PROCESS_TYPE: 'extensionHost',
+    VSCODE_CWD: 'C:\\Users\\23788\\AppData\\Local\\Programs\\Microsoft VS Code',
+    VSCODE_ESM_ENTRYPOINT: 'vs/workbench/api/node/extensionHostProcess',
+    VSCODE_HANDLES_UNCAUGHT_ERRORS: 'true',
+    VSCODE_IPC_HOOK: '\\\\.\\pipe\\0f47b70e-1.125.1-main-sock',
+    VSCODE_NLS_CONFIG: '{"userLocale":"en","osLocale":"zh-cn","resolvedLanguage":"en","defaultMessagesFile":"C:\\\\Users\\\\23788\\\\AppData\\\\Local\\\\Programs\\\\Microsoft VS Code\\\\fcf604774b\\\\resources\\\\app\\\\out\\\\nls.messages.json","locale":"en","availableLanguages":{}}',
+    VSCODE_PID: '30180',
+    windir: 'C:\\WINDOWS',
+    WORKSPACE_DIR: 'C:\\Users\\23788\\.hvigor\\project_caches\\83fa63e2e15e8eba285c324d67b6a9a2\\workspace',
+    _CONDA_EXE: 'C:\\Users\\23788\\miniconda3\\Scripts\\conda.exe',
+    _CONDA_ROOT: 'C:\\Users\\23788\\miniconda3',
+    __CONDA_OPENSSL_CERT_DIR_SET: '1',
+    __CONDA_OPENSSL_CERT_FILE_SET: '1'
+  }
+}
+[2026-06-24T21:00:46.823] [DEBUG] debug-file - default@CompileArkTS work[0] has been dispatched to worker[4].
+[2026-06-24T21:00:46.823] [DEBUG] debug-file - default@CompileArkTS work[0] is dispatched.
+[2026-06-24T21:00:46.824] [DEBUG] debug-file - CopyResources startTime: 737964232900
+[2026-06-24T21:00:46.824] [DEBUG] debug-file - default@CompileArkTS work[1] is submitted.
+[2026-06-24T21:00:48.196] [DEBUG] debug-file - worker[10] has one work done.
+[2026-06-24T21:00:48.196] [DEBUG] debug-file - CopyResources is end, endTime: 739336081700
+[2026-06-24T21:00:48.196] [DEBUG] debug-file - default@CompileArkTS work[1] done.
+[2026-06-24T21:00:48.196] [DEBUG] debug-file - A work dispatched to worker[10] failed because unable to get work from ready queue.
+[2026-06-24T21:00:57.269] [INFO] debug-file - [33mWARN: [33mArkTS:WARN File: D:/codes/CSDI/OHAgent/entry/src/main/ets/common/ActionExecutor.ets:111:5
+ 'inputEventClient' is system api
+[39m
+[33mWARN: [33mArkTS:WARN File: D:/codes/CSDI/OHAgent/entry/src/main/ets/common/ActionExecutor.ets:111:22
+ 'injectTouchEvent' is system api
+[39m
+[33mWARN: [33mArkTS:WARN File: D:/codes/CSDI/OHAgent/entry/src/main/ets/common/ActionExecutor.ets:124:5
+ 'inputEventClient' is system api
+[39m
+[33mWARN: [33mArkTS:WARN File: D:/codes/CSDI/OHAgent/entry/src/main/ets/common/ActionExecutor.ets:124:22
+ 'injectKeyEvent' is system api
+[39m
+[33mWARN: [33mArkTS:WARN File: D:/codes/CSDI/OHAgent/entry/src/main/ets/common/ActionExecutor.ets:132:5
+ 'inputEventClient' is system api
+[39m
+[33mWARN: [33mArkTS:WARN File: D:/codes/CSDI/OHAgent/entry/src/main/ets/common/ActionExecutor.ets:132:22
+ 'injectKeyEvent' is system api
+[39m
+[33mWARN: [33mArkTS:WARN File: D:/codes/CSDI/OHAgent/entry/src/main/ets/common/ObservationProvider.ets:8:39
+ 'save' is system api
+[39m
+
+[2026-06-24T21:00:57.271] [DEBUG] debug-file - Ark compile task finished.finished time is 748410430900
+[2026-06-24T21:00:57.271] [DEBUG] debug-file - worker[4] has one work done.
+[2026-06-24T21:00:57.291] [DEBUG] debug-file - default@CompileArkTS work[0] done.
+[2026-06-24T21:00:57.296] [INFO] debug-file - Finished :entry:default@CompileArkTS... after 6 s 869 ms 
+[2026-06-24T21:00:57.301] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:57.313] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:57.322] [DEBUG] debug-file - Executing task :entry:default@PackageHap
+[2026-06-24T21:00:57.331] [DEBUG] debug-file - entry:default@PackageHap is not up-to-date, since the input file 'D:\codes\CSDI\OHAgent\entry\build\default\intermediates\res\default\module.json' has been changed.
+[2026-06-24T21:00:57.337] [DEBUG] debug-file - Use tool [D:\codes\CSDI\SDK\windows\13\toolchains\lib\app_packing_tool.jar]
+ [
+  'java',
+  '-Dfile.encoding=GBK',
+  '-jar',
+  'D:\\codes\\CSDI\\SDK\\windows\\13\\toolchains\\lib\\app_packing_tool.jar',
+  '--mode',
+  'hap',
+  '--force',
+  'true',
+  '--lib-path',
+  'D:\\codes\\CSDI\\OHAgent\\entry\\build\\default\\intermediates\\stripped_native_libs\\default',
+  '--json-path',
+  'D:\\codes\\CSDI\\OHAgent\\entry\\build\\default\\intermediates\\package\\default\\module.json',
+  '--resources-path',
+  'D:\\codes\\CSDI\\OHAgent\\entry\\build\\default\\intermediates\\res\\default\\resources',
+  '--index-path',
+  'D:\\codes\\CSDI\\OHAgent\\entry\\build\\default\\intermediates\\res\\default\\resources.index',
+  '--pack-info-path',
+  'D:\\codes\\CSDI\\OHAgent\\entry\\build\\default\\outputs\\default\\pack.info',
+  '--out-path',
+  'D:\\codes\\CSDI\\OHAgent\\entry\\build\\default\\outputs\\default\\entry-default-unsigned.hap',
+  '--rpcid-path',
+  'D:\\codes\\CSDI\\OHAgent\\entry\\build\\default\\intermediates\\syscap\\default\\rpcid.sc',
+  '--ets-path',
+  'D:\\codes\\CSDI\\OHAgent\\entry\\build\\default\\intermediates\\loader_out\\default\\ets'
+]
+[2026-06-24T21:00:57.291] [DEBUG] debug-file - A work dispatched to worker[4] failed because unable to get work from ready queue.
+[2026-06-24T21:00:57.341] [DEBUG] debug-file - default@PackageHap work[2] is submitted.
+[2026-06-24T21:00:57.301] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:57.313] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:57.331] [DEBUG] debug-file - Incremental task entry:default@PackageHap pre-execution cost: 7 ms .
+[2026-06-24T21:00:57.344] [DEBUG] debug-file - default@PackageHap work[2] is pushed to ready queue.
+[2026-06-24T21:00:57.301] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T21:00:57.313] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T21:00:57.331] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:57.344] [DEBUG] debug-file - A work dispatched to worker[11] failed because unable to get work from ready queue.
+[2026-06-24T21:00:57.302] [DEBUG] debug-file - Executing task :entry:default@GeneratePkgModuleJson
+[2026-06-24T21:00:57.331] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:57.345] [DEBUG] debug-file - default@PackageHap work[2] has been dispatched to worker[10].
+[2026-06-24T21:00:57.302] [DEBUG] debug-file - Task 'entry:default@GeneratePkgModuleJson' cost while wrapping incremental declarations: 1 ms 
+[2026-06-24T21:00:57.331] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T21:00:57.345] [DEBUG] debug-file - default@PackageHap work[2] is dispatched.
+[2026-06-24T21:00:57.303] [DEBUG] debug-file - entry:default@GeneratePkgModuleJson is not up-to-date, since the input file 'D:\codes\CSDI\OHAgent\entry\build\default\intermediates\res\default\module.json' has been changed.
+[2026-06-24T21:00:57.352] [DEBUG] debug-file - entry : default@PackageHap cost memory 0.17003631591796875
+[2026-06-24T21:00:57.303] [DEBUG] debug-file - Incremental task entry:default@GeneratePkgModuleJson pre-execution cost: 1 ms .
+[2026-06-24T21:00:57.303] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:57.303] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:57.303] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T21:00:57.305] [DEBUG] debug-file - entry : default@GeneratePkgModuleJson cost memory 0.09294891357421875
+[2026-06-24T21:00:57.305] [DEBUG] debug-file - runTaskFromQueue task cost before running: 16 s 563 ms 
+[2026-06-24T21:00:57.305] [INFO] debug-file - Finished :entry:default@GeneratePkgModuleJson... after 4 ms 
+[2026-06-24T21:00:57.584] [DEBUG] debug-file - current process  memoryUsage: {
+  rss: 580517888,
+  heapTotal: 46915584,
+  heapUsed: 43979280,
+  external: 2134531,
+  arrayBuffers: 83344
+} os memoryUsage :12.347400665283203
+[2026-06-24T21:00:58.115] [DEBUG] debug-file - worker[10] has one work done.
+[2026-06-24T21:00:58.115] [DEBUG] debug-file - default@PackageHap work[2] done.
+[2026-06-24T21:00:58.122] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:58.127] [DEBUG] debug-file - Executing task :entry:default@SignHap
+[2026-06-24T21:00:58.134] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:58.136] [DEBUG] debug-file - Executing task :entry:default@CollectDebugSymbol
+[2026-06-24T21:00:58.146] [DEBUG] debug-file - Executing task :entry:assembleHap
+[2026-06-24T21:00:58.185] [DEBUG] debug-file - Update task entry:default@CompileArkTS output file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\loader_out\default\ets cache.
+[2026-06-24T21:00:58.164] [DEBUG] debug-file - BUILD SUCCESSFUL in 17 s 421 ms 
+[2026-06-24T21:00:58.191] [DEBUG] debug-file - Update task entry:default@BuildJS output file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\loader_out\default\js cache.
+[2026-06-24T21:00:58.115] [DEBUG] debug-file - A work dispatched to worker[10] failed because unable to get work from ready queue.
+[2026-06-24T21:00:58.122] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:58.128] [WARN] debug-file - No signingConfig found for product default
+[2026-06-24T21:00:58.134] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:58.141] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:58.147] [DEBUG] debug-file - entry : assembleHap cost memory 0.00986480712890625
+[2026-06-24T21:00:58.186] [DEBUG] debug-file - Incremental task entry:default@CompileArkTS post-execution cost:12 ms .
+[2026-06-24T21:00:58.165] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@PreBuild is up-to-date.
+[2026-06-24T21:00:58.191] [DEBUG] debug-file - Incremental task entry:default@BuildJS post-execution cost:6 ms .
+[2026-06-24T21:00:58.118] [INFO] debug-file - Finished :entry:default@PackageHap... after 564 ms 
+[2026-06-24T21:00:58.122] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T21:00:58.129] [DEBUG] debug-file - entry:default@SignHap is not up-to-date, since the input file 'D:\codes\CSDI\OHAgent\entry\build\default\outputs\default\entry-default-unsigned.hap' has been changed.
+[2026-06-24T21:00:58.134] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T21:00:58.141] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:58.147] [DEBUG] debug-file - runTaskFromQueue task cost before running: 17 s 405 ms 
+[2026-06-24T21:00:58.187] [DEBUG] debug-file - Update task entry:default@BuildJS input file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\loader\default cache by regenerate.
+[2026-06-24T21:00:58.165] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@GenerateMetadata is up-to-date.
+[2026-06-24T21:00:58.191] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@CacheNativeLibs is up-to-date.
+[2026-06-24T21:00:58.129] [DEBUG] debug-file - Incremental task entry:default@SignHap pre-execution cost: 1 ms .
+[2026-06-24T21:00:58.141] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T21:00:58.147] [INFO] debug-file - Finished :entry:assembleHap... after 1 ms 
+[2026-06-24T21:00:58.188] [DEBUG] debug-file - Update task entry:default@BuildJS input file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\res\default\ResourceTable.txt cache by regenerate.
+[2026-06-24T21:00:58.165] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@MergeProfile is up-to-date.
+[2026-06-24T21:00:58.191] [DEBUG] debug-file - Update task entry:default@GeneratePkgModuleJson input file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\res\default\module.json cache from map.
+[2026-06-24T21:00:58.129] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:58.142] [DEBUG] debug-file - entry : default@CollectDebugSymbol cost memory 0.1825103759765625
+[2026-06-24T21:00:58.188] [DEBUG] debug-file - Update task entry:default@BuildJS input file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\res\default\ark_module.json cache by regenerate.
+[2026-06-24T21:00:58.165] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@CreateBuildProfile is up-to-date.
+[2026-06-24T21:00:58.191] [DEBUG] debug-file - Update task entry:default@GeneratePkgModuleJson output file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\package\default\module.json cache.
+[2026-06-24T21:00:58.129] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2026-06-24T21:00:58.142] [DEBUG] debug-file - runTaskFromQueue task cost before running: 17 s 400 ms 
+[2026-06-24T21:00:58.189] [DEBUG] debug-file - Update task entry:default@BuildJS input file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\res\default\resources\base\profile cache by regenerate.
+[2026-06-24T21:00:58.165] [DEBUG] debug-file - Update task entry:default@GeneratePkgContextInfo output file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\loader\default\pkgContextInfo.json cache.
+[2026-06-24T21:00:58.192] [DEBUG] debug-file - Incremental task entry:default@GeneratePkgModuleJson post-execution cost:1 ms .
+[2026-06-24T21:00:58.129] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Entry module for OpenHarmony Local Agent.","dependencies":{},"devDependencies":{}} at undefined
+[2026-06-24T21:00:58.142] [INFO] debug-file - Finished :entry:default@CollectDebugSymbol... after 6 ms 
+[2026-06-24T21:00:58.165] [DEBUG] debug-file - Incremental task entry:default@GeneratePkgContextInfo post-execution cost:1 ms .
+[2026-06-24T21:00:58.193] [DEBUG] debug-file - Update task entry:default@PackageHap input file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\stripped_native_libs\default cache by regenerate.
+[2026-06-24T21:00:58.129] [DEBUG] debug-file - entry : default@SignHap cost memory 0.10054779052734375
+[2026-06-24T21:00:58.166] [DEBUG] debug-file - Update task entry:default@ProcessIntegratedHsp output file:D:\codes\CSDI\OHAgent\build\cache\default\integrated_hsp\integratedHspCache.json cache.
+[2026-06-24T21:00:58.193] [DEBUG] debug-file - Update task entry:default@PackageHap input file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\res\default\module.json cache from map.
+[2026-06-24T21:00:58.130] [DEBUG] debug-file - runTaskFromQueue task cost before running: 17 s 387 ms 
+[2026-06-24T21:00:58.166] [DEBUG] debug-file - Incremental task entry:default@ProcessIntegratedHsp post-execution cost:1 ms .
+[2026-06-24T21:00:58.193] [DEBUG] debug-file - Update task entry:default@PackageHap input file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\res\default\resources cache by regenerate.
+[2026-06-24T21:00:58.130] [INFO] debug-file - Finished :entry:default@SignHap... after 3 ms 
+[2026-06-24T21:00:58.166] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@MakePackInfo is up-to-date.
+[2026-06-24T21:00:58.195] [DEBUG] debug-file - Update task entry:default@PackageHap input file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\res\default\resources.index cache by regenerate.
+[2026-06-24T21:00:58.166] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@SyscapTransform is up-to-date.
+[2026-06-24T21:00:58.196] [DEBUG] debug-file - Update task entry:default@PackageHap input file:D:\codes\CSDI\OHAgent\entry\build\default\outputs\default\pack.info cache by regenerate.
+[2026-06-24T21:00:58.166] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@ProcessProfile is up-to-date.
+[2026-06-24T21:00:58.196] [DEBUG] debug-file - Update task entry:default@PackageHap input file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\syscap\default\rpcid.sc cache by regenerate.
+[2026-06-24T21:00:58.166] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@ProcessRouterMap is up-to-date.
+[2026-06-24T21:00:58.196] [DEBUG] debug-file - Update task entry:default@PackageHap input file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\loader_out\default\ets cache by regenerate.
+[2026-06-24T21:00:58.166] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@ProcessResource is up-to-date.
+[2026-06-24T21:00:58.197] [DEBUG] debug-file - Update task entry:default@PackageHap input file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\loader_out\default\ets\sourceMaps.map cache by regenerate.
+[2026-06-24T21:00:58.166] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@GenerateLoaderJson is up-to-date.
+[2026-06-24T21:00:58.198] [DEBUG] debug-file - Update task entry:default@PackageHap input file:D:\codes\CSDI\OHAgent\entry\build\default\generated\profile\default\BuildProfile.ets cache by regenerate.
+[2026-06-24T21:00:58.166] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@ProcessLibs is up-to-date.
+[2026-06-24T21:00:58.198] [DEBUG] debug-file - Update task entry:default@PackageHap output file:D:\codes\CSDI\OHAgent\entry\build\default\outputs\default\entry-default-unsigned.hap cache.
+[2026-06-24T21:00:58.168] [DEBUG] debug-file - Update task entry:default@CompileResource input file:D:\codes\CSDI\OHAgent\entry\src\main\resources cache from map.
+[2026-06-24T21:00:58.199] [DEBUG] debug-file - Update task entry:default@PackageHap output file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\source_map\default\sourceMaps.map cache.
+[2026-06-24T21:00:58.168] [DEBUG] debug-file - Update task entry:default@CompileResource input file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\process_profile\default\module.json cache by regenerate.
+[2026-06-24T21:00:58.199] [DEBUG] debug-file - Update task entry:default@PackageHap output file:D:\codes\CSDI\OHAgent\entry\build\default\outputs\default\mapping\sourceMaps.map cache.
+[2026-06-24T21:00:58.168] [DEBUG] debug-file - Update task entry:default@CompileResource input file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\res\default\resConfig.json cache by regenerate.
+[2026-06-24T21:00:58.199] [DEBUG] debug-file - Incremental task entry:default@PackageHap post-execution cost:8 ms .
+[2026-06-24T21:00:58.169] [DEBUG] debug-file - Update task entry:default@CompileResource output file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\res\default cache.
+[2026-06-24T21:00:58.200] [DEBUG] debug-file - Update task entry:default@SignHap input file:D:\codes\CSDI\OHAgent\entry\build\default\outputs\default\entry-default-unsigned.hap cache from map.
+[2026-06-24T21:00:58.173] [DEBUG] debug-file - Update task entry:default@CompileResource output file:D:\codes\CSDI\OHAgent\entry\build\default\generated\r\default\ResourceTable.h cache.
+[2026-06-24T21:00:58.200] [DEBUG] debug-file - Update task entry:default@SignHap output file:D:\codes\CSDI\OHAgent\entry\build\default\outputs\default\entry-default-signed.hap cache.
+[2026-06-24T21:00:58.173] [DEBUG] debug-file - Update task entry:default@CompileResource output file:D:\codes\CSDI\OHAgent\entry\build\default\generated\r\default cache.
+[2026-06-24T21:00:58.200] [DEBUG] debug-file - Incremental task entry:default@SignHap post-execution cost:1 ms .
+[2026-06-24T21:00:58.174] [DEBUG] debug-file - Incremental task entry:default@CompileResource post-execution cost:8 ms .
+[2026-06-24T21:00:58.203] [DEBUG] debug-file - Update task entry:default@CollectDebugSymbol input file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\loader_out\default\ets\sourceMaps.map cache by regenerate.
+[2026-06-24T21:00:58.174] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@DoNativeStrip is up-to-date.
+[2026-06-24T21:00:58.203] [DEBUG] debug-file - Update task entry:default@CollectDebugSymbol input file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\libs\default cache by regenerate.
+[2026-06-24T21:00:58.176] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\loader\default cache by regenerate.
+[2026-06-24T21:00:58.203] [DEBUG] debug-file - Update task entry:default@CollectDebugSymbol output file:D:\codes\CSDI\OHAgent\entry\build\default\outputs\default\symbol cache.
+[2026-06-24T21:00:58.177] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\res\default\ResourceTable.txt cache from map.
+[2026-06-24T21:00:58.204] [DEBUG] debug-file - Incremental task entry:default@CollectDebugSymbol post-execution cost:4 ms .
+[2026-06-24T21:00:58.177] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\res\default\ark_module.json cache by regenerate.
+[2026-06-24T21:00:58.239] [DEBUG] debug-file - Current worker pool is stopped or closed.
+[2026-06-24T21:00:58.177] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:D:\codes\CSDI\OHAgent\entry\build\default\intermediates\res\default\resources\base\profile cache by regenerate.
+[2026-06-24T21:00:58.240] [DEBUG] debug-file - Clear worker 0.
+[2026-06-24T21:00:58.178] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:D:\codes\CSDI\OHAgent\entry\src\main\ets cache by regenerate.
+[2026-06-24T21:00:58.240] [DEBUG] debug-file - Worker 0 has been cleared.
+[2026-06-24T21:00:58.183] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:D:\codes\CSDI\OHAgent\entry\build\default\generated\profile\default\BuildProfile.ets cache by regenerate.
+[2026-06-24T21:00:58.240] [DEBUG] debug-file - Current idle worker size: 3.
+[2026-06-24T21:00:58.240] [DEBUG] debug-file - Current busy worker size: 0.
+[2026-06-24T21:00:58.240] [DEBUG] debug-file - Clear worker 1.
+[2026-06-24T21:00:58.240] [DEBUG] debug-file - Worker 1 has been cleared.
+[2026-06-24T21:00:58.240] [DEBUG] debug-file - Current idle worker size: 2.
+[2026-06-24T21:00:58.240] [DEBUG] debug-file - Current busy worker size: 0.
+[2026-06-24T21:00:58.240] [DEBUG] debug-file - Clear worker 4.
+[2026-06-24T21:00:58.241] [DEBUG] debug-file - Worker 4 has been cleared.
+[2026-06-24T21:00:58.241] [DEBUG] debug-file - Current idle worker size: 1.
+[2026-06-24T21:00:58.241] [DEBUG] debug-file - Current busy worker size: 0.
+[2026-06-24T21:00:58.241] [DEBUG] debug-file - Clear worker 10.
+[2026-06-24T21:00:58.241] [DEBUG] debug-file - Worker 10 has been cleared.
+[2026-06-24T21:00:58.241] [DEBUG] debug-file - Current idle worker size: 0.
+[2026-06-24T21:00:58.241] [DEBUG] debug-file - Current busy worker size: 0.
+[2026-06-24T21:00:58.242] [DEBUG] debug-file - hvigor build process will be closed.
+[2026-06-24T21:00:58.244] [DEBUG] debug-file - worker[0] exits with exit code 1.
+[2026-06-24T21:00:58.244] [DEBUG] debug-file - worker[1] exits with exit code 1.
+[2026-06-24T21:00:58.245] [DEBUG] debug-file - Current worker pool is terminated.
+[2026-06-24T21:00:58.250] [DEBUG] debug-file - worker[10] exits with exit code 1.
+[2026-06-24T21:00:58.289] [DEBUG] debug-file - worker[4] exits with exit code 1.

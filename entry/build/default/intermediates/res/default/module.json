@@ -30,6 +30,8 @@
 				"name":	"ohos.permission.CAPTURE_SCREEN"
 			}, {
 				"name":	"ohos.permission.INJECT_INPUT_EVENT"
+			}, {
+				"name":	"ohos.permission.START_ABILITIES_FROM_BACKGROUND"
 			}],
 		"deliveryWithInstall":	true,
 		"installationFree":	false,
